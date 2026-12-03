@@ -116,7 +116,7 @@
     "category": "Spotlight",
     "source": "Spotlight 原創",
     "is_pinned": false,
-    "is_hidden": true,
+    "is_hidden": false,
     "is_manual": true,
     "link": "manual_2026-09-12--2.md",
     "_archive_key": "manual:data/spotlight_manual_articles/2026-09-12--2",
