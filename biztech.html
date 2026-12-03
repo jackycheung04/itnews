@@ -303,7 +303,7 @@ License: You must have a valid license from official store to legally use the th
     }
 
     function isBizTechArticle(item) {
-      return item && typeof item.category === 'string' && item.category.trim().toLowerCase() === 'biztech';
+      return item && typeof item.category === 'string' && item.category.trim().toLowerCase() === 'biztech' && !item.is_hidden;
     }
 
     async function initNews() {
