@@ -337,6 +337,7 @@ def get_archive_metadata(item):
         "author": str(item.get("author") or ""),
         "source": str(item.get("source") or ""),
         "is_manual": bool(item.get("is_manual")),
+        "is_hidden": bool(item.get("is_hidden")),
         "link": str(item.get("link") or ""),
         # Store the CMS source path so future deletions can be identified exactly.
         "source_path": str(item.get("_source_path") or "")
@@ -1064,6 +1065,7 @@ for file_path in manual_files:
                 "category": data.get("category", "BizTech"),
                 "source": f"{data.get('category', 'BizTech')} 原創",
                 "is_pinned": str(data.get("is_pinned", "")).lower() == "true",
+                "is_hidden": str(data.get("is_hidden", "")).lower() == "true",
                 "is_manual": True,
                 "link": f"manual_{os.path.basename(file_path)}",
                 "_archive_key": "manual:" + os.path.splitext(os.path.relpath(file_path).replace("\\", "/"))[0],
