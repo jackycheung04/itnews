@@ -302,7 +302,7 @@ License: You must have a valid license from official store to legally use the th
     }
 
     function isPulseArticle(item) {
-      return item && typeof item.category === 'string' && item.category.trim().toLowerCase() === 'pulse';
+      return item && typeof item.category === 'string' && item.category.trim().toLowerCase() === 'pulse' && !item.is_hidden;
     }
 
     async function initNews() {
