@@ -303,7 +303,7 @@ License: You must have a valid license from official store to legally use the th
     }
 
     function isEcosystemArticle(item) {
-      return item && typeof item.category === 'string' && item.category.trim().toLowerCase() === 'ecosystem';
+      return item && typeof item.category === 'string' && item.category.trim().toLowerCase() === 'ecosystem' && !item.is_hidden;
     }
 
     // 以文章日期由新至舊排序。永久索引中「不在最新 50 篇」不代表一定最舊，
