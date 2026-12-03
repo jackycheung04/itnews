@@ -6058,10 +6058,10 @@
     "date": "2026-09-12",
     "category": "Spotlight",
     "permalink": "/articles/a-63d0aa37b40c911034e5.html",
-    "author": "Cathy Yu",
+    "author": "Patrick Cheung",
     "source": "Spotlight 原創",
     "is_manual": true,
-    "is_hidden": false,
+    "is_hidden": true,
     "link": "manual_2026-09-12--2.md",
     "source_path": "data/spotlight_manual_articles/2026-09-12--2.md"
   },
