@@ -1,0 +1,187 @@
+media:
+  input: src/img
+  output: src/img
+content:
+  - name: biztech_manual
+    label: "BizTech 原創文章"
+    type: collection
+    path: "data/manual_articles"
+    filename: "{slug}.json"
+    format: json
+    fields:
+      - name: is_pinned
+        label: "是否置頂 (欄位卡片置頂)"
+        type: boolean
+        default: false
+      - name: is_hidden
+        label: "是否隱藏 (不在網站列表顯示，網址仍可打開)"
+        type: boolean
+        default: false
+      - name: category
+        label: "文章分類"
+        type: string
+        default: "BizTech"
+        hidden: true
+      - name: title
+        label: "文章標題"
+        type: string
+        required: true
+      - name: subtitle
+        label: "文章小標題 / 摘要"
+        type: string
+      - name: author
+        label: "作者"
+        type: string
+        default: "Patrick Cheung"
+      - name: date
+        label: "發布日期"
+        type: date
+      - name: image
+        label: "封面圖片"
+        type: image
+      - name: image_caption
+        label: "封面圖片註明"
+        type: string
+      - name: content
+        label: "文章內文"
+        type: rich-text
+
+  - name: insights_manual
+    label: "Insights 原創文章"
+    type: collection
+    path: "data/insights_manual_articles"
+    filename: "{slug}.json"
+    format: json
+    fields:
+      - name: is_pinned
+        label: "是否置頂 (欄位卡片置頂)"
+        type: boolean
+        default: false
+      - name: is_hidden
+        label: "是否隱藏 (不在網站列表顯示，網址仍可打開)"
+        type: boolean
+        default: false
+      - name: category
+        label: "文章分類"
+        type: string
+        default: "Insights"
+        hidden: true
+      - name: title
+        label: "文章標題"
+        type: string
+        required: true
+      - name: subtitle
+        label: "文章小標題 / 摘要"
+        type: string
+      - name: author
+        label: "作者"
+        type: string
+        default: "Patrick Cheung"
+      - name: date
+        label: "發布日期"
+        type: date
+      - name: image
+        label: "封面圖片"
+        type: image
+      - name: image_caption
+        label: "封面圖片註明"
+        type: string
+      - name: content
+        label: "文章內文"
+        type: rich-text
+
+  - name: spotlight_manual
+    label: Spotlight 專題採訪
+    type: collection
+    path: "data/spotlight_manual_articles"
+    format: yaml-frontmatter
+    extension: md
+    fields:
+      - name: is_pinned
+        label: "是否置頂 (欄位卡片置頂)"
+        type: boolean
+        default: false
+      - name: is_hidden
+        label: "是否隱藏 (不在網站列表顯示，網址仍可打開)"
+        type: boolean
+        default: false
+      - name: category
+        label: "文章分類"
+        type: string
+        default: "Spotlight"
+        hidden: true
+      - name: title
+        label: "文章標題"
+        type: string
+        required: true
+      - name: subtitle
+        label: "文章小標題 / 摘要"
+        type: string
+      - name: author
+        label: "作者"
+        type: string
+        default: "Patrick Cheung"
+      - name: date
+        label: "發布日期"
+        type: date
+      - name: image
+        label: "封面圖片"
+        type: image
+      - name: image_caption
+        label: "封面圖片註明"
+        type: string
+      - name: body
+        label: "文章內文"
+        type: rich-text
+        
+      - name: body
+        label: "文章內文"
+        type: rich-text
+        
+  - name: legal_pages
+    label: "Legal 法律條款"
+    type: collection
+    path: "data/legal"
+    format: yaml-frontmatter
+    extension: md
+    fields:
+      - name: title
+        label: "頁面標題"
+        type: string
+        required: true
+      - name: body
+        label: "條款內文"
+        type: rich-text
+  - name: contact_page
+    label: "Contact 聯絡我們"
+    type: collection
+    path: "data/contact"
+    format: yaml-frontmatter
+    extension: md
+    fields:
+      - name: title
+        label: "頁面標題"
+        type: string
+        required: true
+      - name: email
+        label: "聯絡 Email"
+        type: string
+      - name: phone
+        label: "聯絡電話"
+        type: string
+      - name: body
+        label: "頁面內容"
+        type: rich-text
+  - name: about_page
+    label: "About EPICReach 關於我們"
+    type: file
+    path: "data/about/about.md"
+    format: yaml-frontmatter
+    fields:
+      - name: title
+        label: "頁面標題"
+        type: string
+        required: true
+      - name: body
+        label: "頁面內容"
+        type: rich-text  
