@@ -1024,6 +1024,7 @@ License: You must have a valid license from official store to legally use the th
       })
       .then(newsList => {
         if (!newsList || newsList.length === 0) return;
+        newsList = newsList.filter(item => !item.is_hidden);
 
         // 0. 首頁左側 Hero Spotlight 大卡片
         renderHeroSpotlight(newsList);

@@ -301,7 +301,7 @@ License: You must have a valid license from official store to legally use the th
   }
 
   function isInsightsArticle(item) {
-    return item && typeof item.category === 'string' && item.category.trim().toLowerCase() === 'insights';
+    return item && typeof item.category === 'string' && item.category.trim().toLowerCase() === 'insights' && !item.is_hidden;
   }
 
   function sortArticlesNewestFirst(items) {

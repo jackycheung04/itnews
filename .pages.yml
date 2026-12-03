@@ -13,6 +13,10 @@ content:
         label: "是否置頂 (欄位卡片置頂)"
         type: boolean
         default: false
+      - name: is_hidden
+        label: "是否隱藏 (不在網站列表顯示，網址仍可打開)"
+        type: boolean
+        default: false
       - name: category
         label: "文章分類"
         type: string
@@ -53,6 +57,10 @@ content:
         label: "是否置頂 (欄位卡片置頂)"
         type: boolean
         default: false
+      - name: is_hidden
+        label: "是否隱藏 (不在網站列表顯示，網址仍可打開)"
+        type: boolean
+        default: false
       - name: category
         label: "文章分類"
         type: string
@@ -91,6 +99,10 @@ content:
     fields:
       - name: is_pinned
         label: "是否置頂 (欄位卡片置頂)"
+        type: boolean
+        default: false
+      - name: is_hidden
+        label: "是否隱藏 (不在網站列表顯示，網址仍可打開)"
         type: boolean
         default: false
       - name: category
