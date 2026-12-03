@@ -1,7 +1,10 @@
 {
+  "is_pinned": false,
+  "is_hidden": false,
+  "category": "BizTech",
   "title": "新一代重塑創意未來 釋放 AIGC 跨領域潛力",
   "subtitle": "AIGC 技術推動影視與營銷產業轉型，香港小學生憑作品奪得亞軍",
-  "author": "Patrick Cheung",
+  "author": "Oliver",
   "date": "2026-09-05",
   "image": "src/img/20260326cyberport_aigc4-1.webp",
   "image_caption": "數碼港與FizzDragon主辦的「AIGC創意電影及數碼營銷比賽」圓滿落幕，吸引了海外專家、大專生及各界精英參與，充分展現 AIGC 跨領域的商業潛力與創新活力",
