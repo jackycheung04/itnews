@@ -765,6 +765,58 @@ def get_article_text(article_url):
 
 
 
+# ----------------------------------------------------------------
+# 保險清理：移除 AI 改寫內容中以記者／編輯身份發言的段落
+# 只處理兩種情況，避免誤傷正文：
+# 1. 以「【…觀點】」為標題的整節（該標題及其後全部內容）；
+# 2. 以記者口吻字句開頭的段落。
+# ----------------------------------------------------------------
+_REPORTER_HEADING_RE = re.compile(r"^【[^】]*(記者|編輯)[^】]*觀點[^】]*】")
+_REPORTER_OPENERS = (
+    "從記者的角度來看",
+    "從記者角度來看",
+    "從記者的角度",
+    "從記者角度",
+    "資深科技記者分析指出",
+    "資深科技記者認為",
+    "資深記者分析指出",
+    "記者分析指出",
+    "記者分析認為",
+    "記者觀點",
+    "編輯觀點",
+    "筆者認為",
+    "筆者分析",
+    "本報記者",
+    "本報分析",
+)
+
+
+def strip_reporter_commentary(content):
+    """移除改寫內容中的記者觀點段落；如清理後變空則回傳原文。"""
+    if not content:
+        return content
+
+    # 1. 「【…觀點】」標題出現後，視為記者觀點專欄，整節移除
+    lines = content.split("\n")
+    for i, line in enumerate(lines):
+        if _REPORTER_HEADING_RE.match(line.strip()):
+            lines = lines[:i]
+            break
+    text = "\n".join(lines)
+
+    # 2. 移除以記者口吻字句（或觀點標題）開頭的段落
+    paragraphs = [p.strip() for p in re.split(r"\n\s*\n", text)]
+    kept = [
+        p
+        for p in paragraphs
+        if p
+        and not _REPORTER_HEADING_RE.match(p)
+        and not any(p.startswith(opener) for opener in _REPORTER_OPENERS)
+    ]
+    cleaned = "\n\n".join(kept)
+    return cleaned if cleaned else content
+
+
 def translate_text(title, summary, article_url="", article_text=""):
     if not api_key:
         return None, None, None
@@ -818,17 +870,18 @@ RSS 原始摘要：
 
 寫作要求：
 1. 使用繁體中文，全文約 600–900 字。
-2. 以資深科技記者的口吻重新組織報導，不要逐句翻譯。
+2. 以專業、客觀的新聞口吻重新組織報導，不要逐句翻譯。
 3. 不使用固定的四段式標題，也不要硬套「事件背景」「技術解析」「產業影響」「未來展望」等模板。
 4. 讓文章按新聞本身的發展脈絡自然分段。
 5. 清楚交代最重要的事件、人物、技術或商業背景，以及仍需留意的限制。
-6. 最後可以加入一段記者分析，但必須由原文的事實合理推導，不能把推測寫成既定事實。
+6. 文章最後以新聞事實作結，不要另加記者分析或觀點段落；如有分析性內容，必須由原文的事實合理推導，融入正文相關位置，不能把推測寫成既定事實。
 7. 公司名稱、融資金額、日期、技術規格、人物職銜及計劃時間必須以原文為依據。
 8. 不得自行添加原文沒有提及的投資者、競爭對手、市場規模、數據、引述或未來計劃。
 9. 如果原文沒有足夠資料支持某項分析，就省略該分析，不要猜測或補造資料。
-10. 清楚區分已發生的事實、公司的預測及記者的分析。
+10. 清楚區分已發生的事實、公司的預測及分析性推論，推論必須有原文依據並以中立語氣表達。
 11. 標題要準確、自然、有新聞吸引力，不要誇大成果。
 12. 摘要約 50 字，準確概括事件。
+13. 全文（包括標題及摘要）不得出現以記者或編輯身份發言的字句，例如「從記者的角度來看」、「資深科技記者分析指出」、「記者分析」、「記者觀點」、「編輯觀點」、「【EPICReach 記者觀點】」、「本報記者」等，也不要使用第一人稱；分析性內容一律以中立第三人稱敘述。
 
 【第三部分：輸出格式】
 
@@ -908,10 +961,16 @@ RSS 原始摘要：
                             f"生成文章：{result['title']}"
                         )
 
+                        cleaned_content = strip_reporter_commentary(
+                            result["content"].strip()
+                        )
+                        if cleaned_content != result["content"].strip():
+                            print("🧹 已移除文章中的記者觀點段落")
+
                         return (
                             result["title"].strip(),
                             result["summary"].strip(),
-                            result["content"].strip()
+                            cleaned_content
                         )
 
                     except json.JSONDecodeError:
