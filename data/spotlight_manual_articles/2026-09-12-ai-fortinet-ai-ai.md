@@ -1,12 +1,14 @@
 ---
 is_pinned: false
+is_hidden: false
 category: Spotlight
 title: AI 攻防進入「機器速度」時代　Fortinet：企業須兼顧 AI 賦能保安與 AI 保安管治
 subtitle: 探討 AI 對網絡安全的影響，Fortinet 強調企業需兼顧 AI 賦能防禦與 AI 應用管治，以應對機器速度的攻擊挑戰。
-author: Patrick Cheung
+author: Cathy Yu
 date: 2026-09-12
 image: src/img/spotlight_5.png
-image_caption: Fortinet 香港及蒙古區總經理馮家健指出，近年企業積極採用生成式 AI、AI agent 及自動化工具，攻擊者同樣利用 AI
+image_caption: >-
+  Fortinet 香港及蒙古區總經理馮家健指出，近年企業積極採用生成式 AI、AI agent 及自動化工具，攻擊者同樣利用 AI
   提升攻擊速度、規模與精準度，令傳統防禦模式面對前所未有的壓力。
 ---
 隨着生成式 AI、AI agent 及自動化工具普及，攻擊者正以更快速度發動釣魚、漏洞利用及數據外洩攻擊。Fortinet (Ticker: FTNT, Exchange: NASDAQ) 認為，企業須一方面以 AI 強化防禦，另一方面為 AI 應用、數據及權限建立可視化管治。
