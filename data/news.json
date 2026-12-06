@@ -315,6 +315,132 @@
     "id": 14
   },
   {
+    "title": "OpenAI與Anthropic發布聯合聲明：新發現密碼學漏洞非即時威脅",
+    "summary": "OpenAI與Anthropic針對近期引發聯邦機構關注的密碼學研究發布聯合聲明，強調相關漏洞非即時威脅，並正加速推動後量子密碼學轉型。",
+    "content": "OpenAI與Anthropic近日針對一項引發美國聯邦安全機構關注的密碼學研究，罕見地發布了聯合聲明。這起事件源於美國國家安全局（NSA）與其他安全機構在本週稍早發布的聲明，內容提及「超級智能」（川普政府對人工智慧的慣用稱呼）的最新進展，並指出這些發展對現有密碼學「尚未構成直接且廣泛的威脅」。\n\n儘管官方認為威脅並非迫在眉睫，但相關機構對加密技術的長期有效性仍存有疑慮，並表示產業與政府有責任攜手合作，迅速升級數位基礎設施及網路安全防護能力。隨後，包括亞馬遜、Anthropic、蘋果、Cloudflare、谷歌、微軟、OpenAI及甲骨文在內的科技巨頭，也發表了簡短聲明，表態強烈支持川普政府的指導方針，並致力於加速過渡至後量子密碼學。\n\n然而，究竟有哪些系統面臨風險？Cloudflare執行長馬修·普林斯（Matthew Prince）在社群平台X上的發言推升了市場臆測，他當時暗示外界應假設任何使用RSA或橢圓曲線密碼學（Elliptic Curve cryptography）的系統都可能受影響。隨後更引發比特幣與其他加密貨幣的廣泛拋售潮，交易員擔憂這些資產可能因AI網路攻擊而出現新漏洞。\n\n這場風波再次點燃了外界對最新AI模型潛在風險的辯論。社會學家澤伊內普·圖菲克奇（Zeynep Tufekci）將這場騷動形容為一場基於層層假設的「虛假恐慌」，但同時也強調產業界仍需建立問責機制、標準、監督與責任歸屬。面對外界的疑慮，Anthropic與OpenAI在最新的聯合聲明中做出回應，證實兩家公司的研究人員「各自發現了保護網際網路的某些密碼學機制中的弱點」。\n\n不過，兩家公司澄清，這些弱點「存在於底層數學中，且一直以來都存在」，其研究發現「對公眾而言並非即時威脅」。兩家公司並指出，雙方一直與美國政府保持緊密合作，這呼應了本週稍早官方聲明中的內容。OpenAI與Anthropic表示：「我們強烈支持政府加速轉向後量子密碼學的呼籲——新標準依賴不同的數學原理，不會共享相同的弱點。」\n\n為了確保安全，兩家公司已採取限制存取這些研究發現、加強最強大模型周邊安全等措施，並選擇不公開研究方法或確切的發現時間軸。他們補充說明，這是密碼學的最佳實踐：系統透過歷經多次嘗試破解來建立信任。正如圖靈獎得主、密碼學家紹菲·戈德瓦瑟（Shafi Goldwasser）本週所言，放慢合法研究的速度並不會阻止敵對勢力做出類似的發現。這顯示相關企業正試圖在「放慢合法研究」（他們所反對的）與「推進前端進展」（他們所支持的）之間劃清界線。",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+    "date": "Sat, 05 Dec 2026 20:22:40 +0000",
+    "category": "Pulse",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "stable_id": "a-c76e90ec881e413943e5",
+    "permalink": "/articles/a-c76e90ec881e413943e5.html",
+    "id": 15
+  },
+  {
+    "title": "YouTube 祭出新規：全面排除「純AI生成」音樂訂閱分潤，防堵侵權並維護真人音樂人權益",
+    "summary": "YouTube 宣佈調整政策，未來將把完全由人工智慧生成的音樂排除在訂閱收益分潤之外，並推出聲音模擬偵測工具，協助音樂人維護版權。",
+    "content": "影音平台 YouTube 於週五（5日）宣佈一項旨在保護人類音樂人免受人工智慧衝擊的新措施。根據新規，平台在向創作者發放訂閱收益時，將不再把完全由人工智慧生成的音樂（fully AI tracks）納入計算範圍。YouTube 表示，當粉絲支付 YouTube 音樂訂閱費用時，這些資金應該回饋給實際創作音樂的人。\n\n這項針對全 AI 生成音樂的政策，呼應了其他音樂串流平台的作法。上個月，音樂串流服務 Tidal 也採取了類似行動，全面禁止這類純 AI 軌道。不過，YouTube 此次新規目前僅針對訂閱收入分潤，並未擴及廣告收益。根據率先報導此事的媒體《Variety》指出，YouTube 現有的廣告營收獲利政策雖然要求營銷頻道的內容必須具備「原創性」與「真實性」，但並未明確禁止人工智慧內容。\n\n除了調整分潤機制作為，YouTube 同時宣佈將推出一項全新工具。這項工具將允許音樂人主動掃描 YouTube 平台，尋找疑似使用 AI 模擬其聲音的歌曲，並直接提出移除請求。此外，YouTube 也透露，未來將持續在演算法推薦中優先推廣「由人類創作的高品質音樂」。\n\n這項政策調整反映出串流媒體平台在 AI 生成內容迅速崛起之際，正面臨版權與創作者權益的平衡壓力。儘管 YouTube 並未選擇將 AI 生成的音樂全面下架或完全剝奪其廣告變現能力，但透過調整訂閱分潤與提供聲音防護工具，已為平台上的 AI 音樂創作劃出更明確的權益界線。",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+    "date": "Sat, 05 Dec 2026 18:51:03 +0000",
+    "category": "Pulse",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "stable_id": "a-62f132a3082adfa30d77",
+    "permalink": "/articles/a-62f132a3082adfa30d77.html",
+    "id": 16
+  },
+  {
+    "title": "極米推出 Elfin Flip 4K 輕巧三色雷射投影機：主打高畫質與便攜性",
+    "summary": "極米推出售價 999 美元的 Elfin Flip 4K 雷射投影機，結合 4K 解析度、三色雷射技術與 Google TV，重量僅 3.4 磅，提供大螢幕觀影新選擇。",
+    "content": "隨著投影技術不斷進步，傳統投影機笨重且畫質顆粒感明顯的印象正在改變。投影機品牌極米（XGIMI）近期推出全新旗艦級的 Elfin Flip 4K 雷射投影機，定價為 999 美元。這款產品主打便攜性與大螢幕觀影體驗，重量僅 3.4 磅，機身輕巧，設計如同大型書籍般大小，方便使用者在不同房間之間隨時移動，且收納時不佔過多空間。\n\n在規格方面，Elfin Flip 4K 採用 RGB 三色雷射技術，具備 4K UHD 解析度（3840 x 2160）以及 1,600 ISO 流明的亮度，並支援 HDR10 與 HLG 格式。其實際表現呈現出色彩豐富、清晰且平衡的視覺效果，在觀賞如《沙丘：第二部》或《龍族前傳》等影視作品時，能展現自然且不失真的色彩。\n\n除了畫質表現，該投影機在實用性與操作上也有所著墨。內建 Harman-Kardon 擴音喇叭，並搭載 Google TV 系統，讓使用者無需額外連接串流裝置，即可直接觀看 Netflix、Prime Video 與 YouTube 等熱門平台的內容。安裝過程相當便捷，內建自動對焦與影像調整功能，大約五分鐘內即可完成設定；機身更配置一體成型的可調式支架，使用者無需額外搭配三腳架，便能輕易將投射角度調整至牆面甚至天花板。\n\n在連接埠方面，Elfin Flip 4K 提供兩個 HDMI 連接埠（其中一個支援 eARC 以方便外接音響系統）、兩個 USB 2.0 連接埠、3.5mm 音訊輸出及直流電源輸入，並支援 Wi-Fi 6 與 Bluetooth 5.2。\n\n儘管這款投影機在畫質與便攜性上表現出色，但其亮度與價格仍有一定的定位限制。在明亮的日間環境或光線充足的空間下，其表現無法取代傳統電視，仍較適合在昏暗或全黑的房間中使用。整體而言，Elfin Flip 4K 相較於市面上多數同類型的 4K 三色雷射投影機更具價格優勢，為空間有限、無法安裝傳統電視，卻又渴望享受大螢幕觀影體驗的使用者提供了一項全新的入門選擇。",
+    "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902",
+    "date": "Sat, 05 Dec 2026 17:00:00 +0000",
+    "category": "Pulse",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+    "stable_id": "a-7a18b49a0b3e59135232",
+    "permalink": "/articles/a-7a18b49a0b3e59135232.html",
+    "id": 17
+  },
+  {
+    "title": "獲 Sequoia 與 Index 7500 萬美元注資，新創 Ora 致力為 AI 代理打造「網路準備度」",
+    "summary": "由 Sequoia 等頂級創投支持的新創 Ora 宣佈獲得 7500 萬美元融資，公司估值達 4.35 億美元。Ora 旨在協助企業最佳化網站，降低 AI 代理操作時的高額「代理稅」。",
+    "content": "隨著矽谷積極開發能力更強的 AI 代理（AI agents），網際網路的架構本身也面臨調整需求，以便讓這些代理更流暢地代為完成任務。總部位於舊金山的新創公司 Ora 正是在此背景下浮上檯面，宣佈獲得總計 7500 萬美元的融資，投資陣營包含 Sequoia Capital、Index Ventures 以及 Bessemer Venture Partners 等知名機構。\n\n這筆資金由 Sequoia 與 Index 領投的種子輪，以及 Bessemer 領投的 A 系列輪次組成，現有投資者在後續輪次中持續加碼。此外，包括吳恩達（Andrew Ng）、Marc Benioff、Dharmesh Shah、Aravind Srinivas 與 Guillermo Rauch 等知名企業家也參與了投資。共同創辦人兼執行長阿薩夫·埃洛維奇（Assaf Elovic）在接受採訪時透露，在完成這輪融資後，Ora 的估值已達到 4.35 億美元。\n\n在過去幾十年中，線上服務的設計始終圍繞著人類的瀏覽、產品探索與購物行為。然而，當 AI 代理逐漸接手這些任務時，往往必須模仿人類行為，透過開啟瀏覽器、點擊按鈕與導覽網頁來完成操作。埃洛維奇將這種效率低落的現象稱為「代理稅」（agent tax）。他指出，AI 代理單純為了以人類的方式執行任務，就必須消耗大量的運算能力與資料 Token。根據 Ora 的內部研究，代理在導覽為人類設計的網站時，所消耗的 Token 數量可能是使用針對代理優化網站的 45 倍。\n\n為了協助企業解決這項挑戰，Ora 提供了一套線上評估工具。企業只需輸入網站地址，即可獲得一份評估分數，了解 AI 代理使用其服務的流暢度，並針對需要改善的領域提供反饋。對於企業級客戶，Ora 還能根據其具體目標（例如提高註冊率或協助代理更快速找到準確資訊）提供基準評估。創辦人埃洛維奇過去曾共同創辦 AI 代理搜尋引擎 Tavily（該公司於 2 億美元收購案中被 Nebius 收購），並在過程中深刻體會到代理在尋找資訊後，往往難以順利使用發現的服務。\n\n今年 5 月，埃洛維奇與莉亞德·約瑟夫（Liad Yosef）共同創辦了 Ora。約瑟夫先前曾領導 Shopify 的代理商務（agentic commerce）業務，並共同創建了讓企業在 AI 助理中提供互動體驗的開放標準 MCP Apps，同時也是模型上下文協議（MCP）指導委員會成員以及全球資訊網協會（W3C）Agentic Web 工作組的主席。在成立僅六個月內，Ora 已經累積了包括 MongoDB 與 Vercel 在內的數十家付費客戶並開始創造營收，同時有超過 16 萬家企業曾使用其評估工具來改善服務對 AI 代理的友善度。\n\n除了商業工具之外，Ora 也正與 Google、Anthropic 和 OpenAI 合作，共同研究 AI 代理與線上服務互動的研究與標準。同時，該公司也與 Stripe、Auth0 及 Cloudflare 等企業合作，協助建立共通標準或控制代理存取權限。以資料庫公司 MongoDB 為例，自從與 Ora 合作以來，其獲得 AI 代理推薦的比例增加了 25%，代理轉化為註冊與產品使用的比例更是大幅提升了 270%。Ora 目前在舊金山和特拉維夫兩地設有辦公室，團隊共有 25 名員工，主要市場則聚焦於美國。",
+    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
+    "date": "Wed, 02 Dec 2026 13:00:00 +0000",
+    "category": "Ecosystem",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "stable_id": "a-7738e66da252da8f7f5c",
+    "permalink": "/articles/a-7738e66da252da8f7f5c.html",
+    "id": 18
+  },
+  {
+    "title": "AI 數據新創 Eon 完成 2.5 億美元融資，估值在一年內飆升至 70 億美元",
+    "summary": "專注於數據備份與 AI 就緒上下文轉換的新創公司 Eon，近日宣佈完成 2.5 億美元融資，公司估值在短短一年內從 40 億美元攀升至 70 億美元。",
+    "content": "專門提供精細數據備份與恢復工具，並能將這些數據轉化為具備 AI 應用上下文能力的新創公司 Eon，於週二宣佈完成新一輪 2.5 億美元的融資，使公司估值達到 70 億美元。此輪融資由 Georgian 領投，該投資機構每年僅投資六家公司，並會為被投資企業提供內部的人工智慧與機器學習工程師及其他技術支援。\n\n除了領投的 Georgian 之外，參與此輪融資的現有投資者還包括紅杉資本（Sequoia Capital）、Lightspeed Venture Partners、Greenoaks 以及埃拉德·吉爾（Elad Gil）。Eon 共同創辦人兼執行長奧菲爾·埃利希（Ofir Ehrlich）在社群平台 X 發文透露，前 NBA 球員歐米·卡斯比（Omri Casspi）與伊凡卡·川普（Ivanka Trump）亦名列此輪融資的投資者之中。\n\n大約在一年前，Eon 才剛完成由 Georgian 領投、埃拉德·吉爾共同領投的 3 億美元 D 系列融資，當時的估值為 40 億美元。埃利希在 X 上的貼文中指出，在短短一年內，公司估值實現了 1.75 倍的增長，這項估值成長主要是基於年化經常性收入（ARR）達到 10 倍的增長所支撐，不過他並未在貼文中透露具體的營收金額。Eon 表示，公司自去年推出第一款產品以來，目前已有 500 家企業客戶使用。\n\n在此之前，Eon 的融資步伐一直相當迅速。該公司於 2024 年 11 月由 Bond 領投完成 70 億美元（編按：原文為 7000 萬美元）的 C 系列融資，估值達 14 億美元；而在 2024 年 10 月宣佈結束隱匿狀態（out of stealth）時，則由 Greenoaks 領投了 7700 萬美元的 B 系列融資，顯示該公司自創立以來持續以高額資金與不斷攀升的估值吸引市場目光。\n\n投資者對 Eon 展現高度熱情的原因之一，在於其創辦團隊的背景。共同創辦人埃利希、戈嫩·斯坦（Gonen Stein）與羅恩·金奇（Ron Kimchi）過去曾是雲端備份與災難恢復公司 CloudEndure 的核心團隊，該公司於 2019 年被亞馬遜（Amazon）以約 200 億美元（編按：原文為約 2 億美元）收購，隨後他們曾為 AWS 打造數據恢復服務。",
+    "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803",
+    "date": "Tue, 01 Dec 2026 19:38:52 +0000",
+    "category": "Ecosystem",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+    "stable_id": "a-513e488e713dc7d90e30",
+    "permalink": "/articles/a-513e488e713dc7d90e30.html",
+    "id": 19
+  },
+  {
+    "title": "獲 a16z 領投 1250 萬美元資金，新創 Pure 打造現代化貴金屬交易平台",
+    "summary": "新創公司 Pure 獲得由 Andreessen Horowitz 領投的 1250 萬美元 A 輪融資，致力於打造類似股票市場的現代化貴金屬線上交易平台。",
+    "content": "知名創投機構 Andreessen Horowitz（a16z）近日宣佈領投新創公司 Pure 的 1250 萬美元投資案，參與此輪融資的還包括 Ludlow Ventures 與 Y Combinator。隨著這筆資金到位，a16z 合夥人 Olivia Moore 也將加入該公司董事會。這項投資顯示出創投界正將目光投向黃金等歷史悠久的傳統市場。\n\n創辦人 Trey Benedict 指出，傳統的貴金屬基礎設施主要針對金幣與稀有收藏品設計，而 Pure 的核心定位則聚焦於金條與金塊等實體貴金屬，其金屬溢價低於底層金屬價值的 5%。這種模式讓使用者能以貼近金屬真實價值的價格進行交易，並享有較競爭對手更快的交割時間與更低的交易費率。他形容這就像是 80 年代撥打電話找經紀商的股票市場，在經過像 Robinhood 這類具備極低利潤空間的閃電般服務革新後，為既有商品開創了更大的市場。\n\n要建立這樣的現代化交易市場，背後需要大量的實體基礎設施支持。Pure 在洛杉磯設有一座 3 級保險庫設施，配備 X 光光譜儀用以檢驗金屬純度，確保每一塊 10 盎司的金條皆符合標準，並提供完善的保管服務。當買賣雙方進行交易時，未售出的金屬會存放在保險庫中；交易完成後，多數使用者也會選擇將金屬繼續寄存在 Pure 的高安全性保管庫裡。若日後使用者決定脫手，Pure 僅需在保險庫內將金屬從一個註冊帳戶轉移至另一個帳戶，金屬實體便不需移出保險庫。\n根據業務模式，Pure 會向每件售出的商品收取約 1% 的手續費，具體比例會依商品類型略有不同。雖然公司營收與貴金屬價值（特別是主導市場的黃金）高度連動，且今年面臨金價下跌 15% 的市場逆風，但 Pure 在過去三個月仍連續達成高達 10 億美元的年化銷售額。\n\n市場價格的波動反而吸引了大量新交易者湧入。Trey Benedict 表示，大眾的參與興趣非常高漲，目前的交易量已達到今年初的三倍之多。",
+    "link": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/gold-bars-doj.jpg?resize=1200,908",
+    "date": "Tue, 01 Dec 2026 14:21:59 +0000",
+    "category": "Ecosystem",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+    "stable_id": "a-664f8067387a658ceb56",
+    "permalink": "/articles/a-664f8067387a658ceb56.html",
+    "id": 20
+  },
+  {
+    "title": "生技與AI交會點迎來投資熱潮：早期創投看好跨界動能與大藥廠FOMO心態",
+    "summary": "隨著AI實驗室積極切入生物學領域，大藥廠與AI陣營的「錯失恐懼」（FOMO）心態正推動生技產業快速發展，吸引早期投資人重新回歸生技市場。",
+    "content": "生技與科技的交會點正掀起新一波投資熱潮。英國早期深科技基金 Empirical Ventures 創始合夥人 Ben Miles 指出，目前 AI 陣營與製藥陣營彼此高度關注，雙方產生的「錯失恐懼」（FOMO）心態，為早期生技投資人帶來了良好的市場機遇。大藥廠為了保持領先優勢，正加速收購並支持新藥開發。\n\n近年來，人工智慧技術在生物學領域的應用取得顯著進展。隨著像是 AlphaFold 等技術的出現，以及 AI 實驗室與大型製藥公司的跨界合作，生技領域的融資規模與交易頻繁度逐漸回溫。舉例來說，部分生技新創獲得了數億美元不等的資金挹注，顯示市場對結合 AI 與生物技術的新創企業信心正在恢復。\n\n然而，早期生技投資仍面臨獨特的挑戰。與一般軟體或 SaaS 新創能夠以較少資金快速驗證產品並實現獲利不同，生技領域涉及複雜的實驗、臨床前與臨床試驗，不僅需要龐大資本，更伴隨著高度的不確定性與長週期。投資人必須面對科學驗證的風險，以及從實驗室走向臨床應用時可能遭遇的重重關卡。\n\n儘管如此，AI 工具的導入正在改變傳統藥物研發的面貌。投資人觀察到，AI 不僅能提高藥物標的識別的效率，也讓新創公司有機會在早期階段建立更具競爭力的研發管線。不過，業內人士也強調，AI 雖然能加速部分研發流程，但生物系統的複雜性意味著實體實驗與臨床數據仍然不可或缺，技術的實際成效最終仍需通過嚴格的臨床試驗來檢驗。",
+    "link": "https://sifted.eu/articles/whats-next-in-biotech-and-why-investors-are-coming-back/",
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/02161525/Header-16-9-scaled.png",
+    "date": "Thu, 03 Dec 2026 05:00:36 GMT",
+    "category": "Insights",
+    "is_manual": false,
+    "_archive_key": "rss:https://sifted.eu/articles/whats-next-in-biotech-and-why-investors-are-coming-back/",
+    "stable_id": "a-3bbf125932df0b1acbe8",
+    "permalink": "/articles/a-3bbf125932df0b1acbe8.html",
+    "id": 21
+  },
+  {
+    "title": "歐洲各大城市求職熱度調查：巴黎最受矚目雇主由 Pigment 奪下",
+    "summary": "根據 StartupMap 最新數據，揭露歐洲 15 個城市最受求職者關注的頂尖新創公司，其中巴黎由 AI 財務規劃軟體 Pigment 奪下最熱門雇主寶座。",
+    "content": "歐洲知名 AI 公司 Mistral 於 9 月完成高達 30 億歐元的融資，創下歐洲科技公司史上第二大股權募資紀錄。然而，在巴黎的求職市場中，最吸引求職者目光的並非這家 AI 巨頭，而是開發 AI 財務規劃軟體的 Pigment。\n\n根據 StartupMap 針對歐洲 15 個城市的數據分析，揭露了各地最受點擊與關注的雇主面貌。以 Pigment 為例，該公司在巴黎吸引了大量求職者的目光。同時，整體歐洲新創就業市場也呈現出不同的區域特性與求職趨勢。\n\n調查顯示，歐洲科技求職市場在不同國家展現出各自的關注焦點。例如在倫敦、柏林與斯德哥爾摩等地，求職者對於特定規模與領域的新創公司展現出高度興趣。各家新創公司在吸引人才的策略上，也因應市場需求調整其招募步調與職缺釋出。\n\n隨著 StartupMap 公布這項覆蓋多個歐洲主要城市的數據，外界得以窺見歐洲科技人才在當前經濟環境下的流向與偏好。這項統計不僅反映了求職者對各家新創技術與發展潛力的評估，也凸顯出歐洲各地科技生態系的最新發展動態。",
+    "link": "https://sifted.eu/articles/most-in-demand-startups-2026/",
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=640,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/02101634/christina-wocintechchat-com-m-eF7HN40WbAQ-unsplash.jpg",
+    "date": "Wed, 02 Dec 2026 10:40:39 GMT",
+    "category": "Insights",
+    "is_manual": false,
+    "_archive_key": "rss:https://sifted.eu/articles/most-in-demand-startups-2026/",
+    "stable_id": "a-9915a49a8a83a4aef4b4",
+    "permalink": "/articles/a-9915a49a8a83a4aef4b4.html",
+    "id": 22
+  },
+  {
+    "title": "柏林創投 Planet A 完成 2 億歐元第二號基金募集，擴大投資深科技與氣候技術",
+    "summary": "柏林早期深科技創投 Planet A 成功募集 2 億歐元的第二號基金，未來將擴大投資範圍至太空、合成生物學及關鍵數位基礎設施等領域。",
+    "content": "總部位於柏林的早期深科技創投公司 Planet A 近日宣佈，已成功為其第二號基金完成 2 億歐元的募資。隨著新基金到位，Planet A 的投資雷達將跨出純粹的氣候技術，進一步擴展至太空科技、合成生物學（techbio）以及關鍵數位基礎設施等前沿領域。\n\n此次基金的投資者陣容包含多個歐洲重要機構與企業，如 European Investment Fund (EIF)、KfW Capital、SOPHA 及 VNT Land，同時也吸引了歐洲知名企業家的支持，其中包括 Spotify 創辦人 Daniel Ek 所創立的 Prima Materia。此外，該基金也迎來了一位新合夥人 Marie Ekeland，她曾創辦法國創投機構 2050。\n\nPlanet A 長期以來以嚴格的科學評估機制聞名，在投資前會對企業的環境影響進行生命週期評估（life-cycle assessment），涵蓋碳排放、資源節約、生物多樣性及廢棄物等指標。據創投合夥人表示，其第一號基金約有 50% 的投資標的已具備正面的財務獲利能力，顯示出深科技結合嚴謹科學審查的可行性。\n\n新基金的策略調整並非完全放棄氣候核心，而是反映出創投團隊認為氣候轉型的範疇正在擴大。Planet A 指出，許多傳統上被視為非氣候領域的技術——例如半導體製造、人工智慧與運算基礎設施——實際上對於實現整體經濟的脫碳轉型同樣至關重要。透過這筆 2 億歐元的新資金，該機構將持續在歐洲尋找具備實質環境效益與商業潛力的早期深科技新創。",
+    "link": "https://sifted.eu/articles/planet-a-second-fund-200m/",
+    "image": "https://content.sifted.eu/wp-content/uploads/2026/12/01205429/Screenshot-2026-12-01-at-20.54.18-1024x670.png",
+    "date": "Wed, 02 Dec 2026 08:00:18 GMT",
+    "category": "Insights",
+    "is_manual": false,
+    "_archive_key": "rss:https://sifted.eu/articles/planet-a-second-fund-200m/",
+    "stable_id": "a-101e6e0508a740a64e2a",
+    "permalink": "/articles/a-101e6e0508a740a64e2a.html",
+    "id": 23
+  },
+  {
     "title": "Nvidia 延遲提交財報並坦承內部管理疏失，執行長黃仁勳等人遭調查",
     "summary": "Nvidia 未能如期提交第 10-Q 季度財報，並在延期通知中揭露正對執行長黃仁勳等高層展開調查，同時坦承財務報告內部控制存在重大缺失。",
     "content": "Nvidia 於週五正式錯過了提交 10-Q 季度財務報告（公開上市公司向美國證券交易委員會 SEC 提交的常規季度財報）的例行截止期限。該公司財務長 Colette Kress 提交了一份「延遲提交通知」，申請延長提交時間。\n\n這份通知並未採用一般企業處理醜聞時常見的模糊措辭，而是直指 Nvidia 仍在積極調查執行長黃仁勳與一名據稱是中國間諜的前 Megaspeed 高層主管之間的關係。Megaspeed 是一家正因涉嫌將 Nvidia 晶片走私至中國而接受調查的公司。通知指出，調查內容包含該關係是否違反美國法律或公司政策。\n\n此外，Nvidia 也在調查前銷售主管 Ajay Puri 與 Super Micro Computer, Inc. 一名前銷售主管的關係。Super Micro 的其中一位共同創辦人及其他相關人員，今年稍早亦被指控涉嫌將晶片走私至中國。報導指出，Puri 與該 Super Micro 前主管交往多年並於今年稍早結婚，已於 7 月辭職。\n\n除了高層關係調查，Nvidia 亦表示這項調查涵蓋可能違反出口管制規則的行為，即限制特定技術輸往中國等國家的法律。同時，公司也揭露其財務報告內部控制存在「重大缺失」，意味著其防範機制嚴重不足，可能無法及時攔截重大會計錯誤。通知指出原因之一在於高級管理層未能樹立適當的頂層基調（tone at the top），導致高層未依公司政策規定通報可能產生或實際存在利益衝突的關係，內部「Speak Up Hotline」針對前高層的舉報也未呈報給適當人員。\n\n在這些合規與內控問題之外，Nvidia 表示目前正重新評估台灣受管制產品的特定出貨量，以確認是否符合美國的規則與條例，並在美國國會委員會近期聽證會後，重新評估與審查其資訊揭露內容。\n\nNvidia 強調，這些內控缺失尚未對先前已發布的財務報表造成錯誤，但投資人不應再依賴先前關於財務報告控制有效的結論，也不應依賴會計師事務所 PwC 對這些控制措施的意見。公司警告，在問題解決之前，未來的季度或年度報告中可能會漏掉重大錯報。目前 Nvidia 正處於會計年度的第四季。\n\nNvidia 預期將在五天延長期限內（即 12 月 9 日星期三之前）提交該份 10-Q 財報。屆時，財報中詳細說明業務威脅的「風險因素」章節預計將備受市場關注。",
@@ -326,7 +452,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
     "stable_id": "a-012ddcc5920d4eb7f6a5",
     "permalink": "/articles/a-012ddcc5920d4eb7f6a5.html",
-    "id": 15
+    "id": 24
   },
   {
     "title": "OpenAI 年化營收傳維持 50 森美元，新旗艦模型發布初期成長動能暫緩",
@@ -340,7 +466,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "stable_id": "a-d4208c06bb9264ed8cea",
     "permalink": "/articles/a-d4208c06bb9264ed8cea.html",
-    "id": 16
+    "id": 25
   },
   {
     "title": "2014年爆紅單字通訊軟體 Yo 復活！升級端對端加密與開源架構重新上架",
@@ -354,7 +480,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
     "stable_id": "a-4ce89929b2681f0a4a28",
     "permalink": "/articles/a-4ce89929b2681f0a4a28.html",
-    "id": 17
+    "id": 26
   },
   {
     "title": "終結稅務疑慮：印度修訂海外投資稅務規則，明確化外資抵稅資格",
@@ -368,7 +494,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
     "stable_id": "a-76a5c49426ba9d90018d",
     "permalink": "/articles/a-76a5c49426ba9d90018d.html",
-    "id": 18
+    "id": 27
   },
   {
     "title": "印度政府主導 Soket AI 2,700 萬美元種子輪融資，推動主權 AI 發展",
@@ -382,7 +508,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
     "stable_id": "a-ded54192fc69a35f4faa",
     "permalink": "/articles/a-ded54192fc69a35f4faa.html",
-    "id": 19
+    "id": 28
   },
   {
     "title": "前以色列軍官創辦 Caelus Space，運用 AI 與衛星影像從太空中預測建物與橋樑結構損害",
@@ -396,7 +522,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
     "stable_id": "a-1af5a71b8ce0434f5492",
     "permalink": "/articles/a-1af5a71b8ce0434f5492.html",
-    "id": 20
+    "id": 29
   },
   {
     "title": "倫敦知名創投 Dawn Capital 據傳取消新基金募集計劃，將迎來人員異動",
@@ -410,7 +536,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/",
     "stable_id": "a-bdaa8f02fea4b7d816df",
     "permalink": "/articles/a-bdaa8f02fea4b7d816df.html",
-    "id": 21
+    "id": 30
   },
   {
     "title": "英國AI軟體收購巨頭Aries Global完成5億美元融資，正積極進軍美國市場並聚焦資安",
@@ -424,7 +550,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
     "stable_id": "a-fd38db09165db9548114",
     "permalink": "/articles/a-fd38db09165db9548114.html",
-    "id": 22
+    "id": 31
   },
   {
     "title": "資安新創調查：逾 70 家英國 FCA 授權創投面臨電郵偽造風險",
@@ -438,7 +564,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/vc-firms-email-spoofing/",
     "stable_id": "a-5cb7d4d00d8086114d03",
     "permalink": "/articles/a-5cb7d4d00d8086114d03.html",
-    "id": 23
+    "id": 32
   },
   {
     "title": "立陶宛舊紡織廠華麗變身，Tech Zity Vilnius 企圖打造歐洲最大科技園區",
@@ -452,7 +578,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
     "stable_id": "a-fbb8eb064a5f3800dce9",
     "permalink": "/articles/a-fbb8eb064a5f3800dce9.html",
-    "id": 24
+    "id": 33
   },
   {
     "title": "老牌資產管理巨頭 T. Rowe Price 首次設立專屬基金，募資 8.8 億美元押注後期新創",
@@ -466,7 +592,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
     "stable_id": "a-58a67a021dbff09a9b5c",
     "permalink": "/articles/a-58a67a021dbff09a9b5c.html",
-    "id": 25
+    "id": 34
   },
   {
     "title": "Nvidia 執行長黃仁勳出席參議院聽證會 晶片走私與國安疑慮成焦點",
@@ -480,7 +606,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
     "stable_id": "a-ebb636e040ee45cff90e",
     "permalink": "/articles/a-ebb636e040ee45cff90e.html",
-    "id": 26
+    "id": 35
   },
   {
     "title": "AI 推論新創 Baseten 完成 30 億美元 G 輪融資 估值飆升至 300 億美元",
@@ -494,7 +620,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
     "stable_id": "a-49b46dfa98a29f39389a",
     "permalink": "/articles/a-49b46dfa98a29f39389a.html",
-    "id": 27
+    "id": 36
   },
   {
     "title": "印度航太新創 Astrobase 完成 7500 萬美元 A 輪融資，目標打造 SpaceX 風格可回收火箭",
@@ -508,7 +634,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
     "stable_id": "a-a8c64414b4a6d552e93c",
     "permalink": "/articles/a-a8c64414b4a6d552e93c.html",
-    "id": 28
+    "id": 37
   },
   {
     "title": "從智慧隱形眼鏡到智慧繃帶：新創團隊正將科技帶向貼近人體的下一波前端",
@@ -522,7 +648,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
     "stable_id": "a-4d350bcfafc736acd286",
     "permalink": "/articles/a-4d350bcfafc736acd286.html",
-    "id": 29
+    "id": 38
   },
   {
     "title": "歐洲 AI 新創頻獲天價種子輪融資，市場能否承受「Neolabs」熱潮？",
@@ -536,7 +662,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
     "stable_id": "a-e86bd22524222cd44135",
     "permalink": "/articles/a-e86bd22524222cd44135.html",
-    "id": 30
+    "id": 39
   },
   {
     "title": "VC 鎖定 13 家網路安全新創：應對 AI 風險與加密需求激增",
@@ -550,7 +676,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/",
     "stable_id": "a-831ea743ded65f543467",
     "permalink": "/articles/a-831ea743ded65f543467.html",
-    "id": 31
+    "id": 40
   },
   {
     "title": "英國成長期創投市場盤點：深科技與AI備受青睞，舊世代企業面臨融資等待期",
@@ -564,7 +690,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/the-uk-growth-stage-market-mapped/",
     "stable_id": "a-cf99bef79219b671d8a9",
     "permalink": "/articles/a-cf99bef79219b671d8a9.html",
-    "id": 32
+    "id": 41
   },
   {
     "title": "Vibe Coding 平台轉向廣告變現：Emergent 與 Replit 整合 Google Ads 引發垃圾網站與詐欺隱憂",
@@ -578,7 +704,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
     "stable_id": "a-3f095fdd24dd4464e264",
     "permalink": "/articles/a-3f095fdd24dd4464e264.html",
-    "id": 33
+    "id": 42
   },
   {
     "title": "美多家銀行被指洩露用戶個資 申請貸款時SSN遭傳輸至Reddit與X",
@@ -592,7 +718,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
     "stable_id": "a-6287da578e921ba3b4d1",
     "permalink": "/articles/a-6287da578e921ba3b4d1.html",
-    "id": 34
+    "id": 43
   },
   {
     "title": "特斯拉與 SpaceX 暫無合併計畫 董事會主席：無法保證最終能達成協議",
@@ -606,7 +732,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
     "stable_id": "a-035ec24873e5d1becaf9",
     "permalink": "/articles/a-035ec24873e5d1becaf9.html",
-    "id": 35
+    "id": 44
   },
   {
     "title": "AI 程式碼代理商 Cognition 估值飆升至 780 億美元，三個月內再度完成巨額融資",
@@ -620,7 +746,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
     "stable_id": "a-aaf65a659b89fb0099c7",
     "permalink": "/articles/a-aaf65a659b89fb0099c7.html",
-    "id": 36
+    "id": 45
   },
   {
     "title": "估值狂飆四倍！比利時 AI 資安新創 Aikido 獲 3.7 億美元融資，躍升歐洲身價最高資安企業",
@@ -634,7 +760,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
     "stable_id": "a-6df1221acbac61fb5fc9",
     "permalink": "/articles/a-6df1221acbac61fb5fc9.html",
-    "id": 37
+    "id": 46
   },
   {
     "title": "致力物種復育，Colossal Biosciences 迎來兩隻全新培育的恐狼幼獸",
@@ -648,7 +774,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
     "stable_id": "a-7e79ed488eee7dc1e221",
     "permalink": "/articles/a-7e79ed488eee7dc1e221.html",
-    "id": 38
+    "id": 47
   },
   {
     "title": "歐洲二手交易巨頭 Vinted 傳進行新一輪融資 估值上看 160 歐億元",
@@ -662,7 +788,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/vinted-funding-valuation-raise-app/",
     "stable_id": "a-7ca7943d30ed5c838a35",
     "permalink": "/articles/a-7ca7943d30ed5c838a35.html",
-    "id": 39
+    "id": 48
   },
   {
     "title": "從兩人團隊到年處理千億歐元交易：OpenPayd 財務長剖析金融科技擴張之道",
@@ -676,132 +802,6 @@
     "_archive_key": "rss:https://sifted.eu/articles/blueprint-for-growth-a-cfos-lessons-on-scaling-brnd/",
     "stable_id": "a-7383df6eaa9339e827f1",
     "permalink": "/articles/a-7383df6eaa9339e827f1.html",
-    "id": 40
-  },
-  {
-    "title": "歐洲深科技公司 Suprema 獲 2,500 萬歐元種子輪融資，Balderton 與 Vsquared 共同領投",
-    "summary": "歐洲深科技新創 Suprema 獲得 2,500 萬歐元種子輪融資，由 Balderton Capital 與 Vsquared Ventures 共同領投，資金將用於推動高溫超導帶材的規模化生產。",
-    "content": "隨著核融合反應爐需要更強大的磁場、電網需要輸送比以往更多的電力，以及人工智慧資料中心必須在更小空間內容納更多電力，歐洲深科技新創 Suprema 正在切入這項關鍵硬體市場。該公司於近日宣佈獲得 2,500 萬歐元（約 2,650 萬美元）的種子輪融資，由知名創投 Balderton Capital 與 Vsquared Ventures 共同領投。\n\n本輪融資的投資陣容還包括 CDP Venture Capital 旗下基金、Connect Ventures、United Ventures 以及 Vento 等機構。 Suprema 成立於 2021 年，旨在解決高溫超導帶材（HTS tape）的量產問題，而這項材料正是核融合反應爐、能源電網與 AI 資料中心不可或缺的核心零組件。公司執行長兼聯合創辦人西蒙尼·切爾蘇斯（Simone Celsus）表示，團隊最初便將目標鎖定在解決這項全球性挑戰。\n\n高溫超導帶材的製造過程極具挑戰性。業內人士指出，這種材料的生產涉及複雜的薄膜沉積技術，屬於先進製造領域。切爾蘇斯指出，高溫超導帶材的生產規模至今仍然相對較小，這是供應鏈中的一大瓶頸。為了突破產能限制，Suprema 計劃擴大其位於羅馬的產能。目前該公司在羅馬設有一座實驗室，並已累積約 1400 萬歐元的營收，這些資金有助於支援未來的產能擴充。\n\n除了技術與生產挑戰，Suprema 也正積極應對地緣政治與供應鏈的變化。切爾蘇斯提到，隨著歐洲供應鏈的重塑，將關鍵技術根植於歐洲本土變得至關重要。同時，該公司也看好歐洲科技產業與亞洲市場在未來幾年內的合作將更加緊密，特別是大型投資者與亞洲企業對歐洲新創的關注日益增加。\n\n在未來的發展規劃方面，Suprema 預計在未來 36 到 48 個月內，進一步擴大高溫超導帶材的生產規模與商業化應用。切爾蘇斯強調，隨著生產設施的擴建與技術成熟，團隊將持續推動高溫超導技術在各大核心產業中的落地應用。",
-    "link": "https://sifted.eu/articles/suprema-25m-seed-round-balderton/",
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=1920,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/02171414/Insieme-orizz-orange.jpg",
-    "date": "Thu, 03 Dec 2026 05:00:27 GMT",
-    "category": "Insights",
-    "is_manual": false,
-    "_archive_key": "rss:https://sifted.eu/articles/suprema-25m-seed-round-balderton/",
-    "stable_id": "a-6b21ae0efc37e37a68a0",
-    "permalink": "/articles/a-6b21ae0efc37e37a68a0.html",
-    "id": 41
-  },
-  {
-    "title": "Tiger Global 據報擬領投印度金融科技獨角獸 BharatPe，估值較巔峰期大幅縮水",
-    "summary": "知名投資機構 Tiger Global 正洽談領投印度金融科技新創 BharatPe 的新一輪融資，其估值較 2021 年的巔峰期大幅下滑。",
-    "content": "知情人士透露，紐約投資巨頭 Tiger Global 正在進行洽談，準備領投印度金融科技新創 BharatPe 的新一輪融資。這將是該風險投資公司近年來在印度新創市場罕見的重大出手。\n\n根據知情人士指出，總部位於新德里的 BharatPe 計劃在此輪融資中籌集約 1 億美元。針對現有投資者（包含 Tiger Global），該公司的估值約為 9 億美元；而針對新進投資者，估值則約為 15 億美元。其中，Mirae Asset Venture Investments 預計將成為新進投資者之一。不過，四位知情人士也提醒，目前的談判仍處於早期階段，最終的融資規模與交易條款仍有可能調整，其中一位消息人士透露，Tiger Global 近期已向 BharatPe 提交了一份條款清單，並在董事會會議上進行討論。針對此消息，BharatPe 與 Tiger Global 皆拒絕發表評論，Mirae Asset Venture Investments 則未回應置評請求。\n\n若以擬議中的估值來看，相比 BharatPe 在 2021 年 8 月疫情期間融資熱潮達到頂峰時的 28.5 億美元，已出現顯著的估值下調。即使是針對新投資者較高的估值計算，該公司的身價也大約僅剩巔峰时期的一半。\n\n成立於 2018 年的 BharatPe，最初透過協助印度小商家免手續費接受數位支付起家，隨後將業務拓展至信貸領域。公司公開數據顯示，其註冊網路涵蓋超過 450 個城市的 1,700 萬名商家，並透過與非銀行貸款機構合作，促成了超過 20 億美元的貸款。然而，該公司在 2022 年經歷了高層動盪，共同創辦人 Ashneer Grover 捲入公開爭議並在財務違規指控中離職，雖然他對此提出抗爭，雙方最終於 2024 年達成和解。另一位共同創辦人 Bhavik Koladiya 也在 2022 年離職，而第三位共同創辦人 Shashvat Nakrani 則於今年 5 月卸任營運長，但仍保留董事會席位。2024 年 4 月，BharatPe 正式任命前財務長 Nalin Negi 為執行長，此前他已擔任代理執行長超過一年。\n\n過去三年來，管理層與董事會持續重整業務，包括清理客戶驗證漏洞及移除休眠帳戶，藉此改善商家的營收與信貸表現。BharatPe 於 10 月公布的數據顯示，截至 2026 年 3 月的財政年度中，營業收入較前一年同期成長 11%，達到 186.2 億盧比（約 2,000 萬美元），調整後的 EBITDA 則成長 20% 至 14.6 億盧比（約 1,570 萬美元），商家貸款撥款額亦增加 23%。\n\n此次擬議的投資案發生在 Tiger Global 逐漸淡出印度新創市場之際。該機構曾在 2021 年參與至少 55 筆印度投資，但在今年前 11 個月僅參與了一筆。在印度市場的其他佈局方面，Tiger Global 曾尋求在 PhonePe 的首次公開募股中售出其全數持股，並持續出清其他印度企業的股份，例如線上券商 Groww 上市後已出售約 60% 的售前持股。此外，Tiger Global 今年 1 月亦遭遇印度最高法院裁定其 2018 年出售 Flipkart 股權的收益需在印度納稅，駁回了該公司依據模里西斯稅收協定提出的免稅主張。",
-    "link": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/bharatpe-app.jpg?resize=1200,800",
-    "date": "Thu, 03 Dec 2026 05:00:00 +0000",
-    "category": "Pulse",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
-    "stable_id": "a-4e0bf7996673901d1f93",
-    "permalink": "/articles/a-4e0bf7996673901d1f93.html",
-    "id": 42
-  },
-  {
-    "title": "OpenAI 逆轉政策！與 SpaceX 達成新協議，保留 Grok Build 模型的存取權",
-    "summary": "歷經數月的法律訴訟與斷供威脅，OpenAI 宣佈與 SpaceX 達成新協議，不僅撤回切斷 Cursor（現改名為 Grok Build）存取權的決定，更將擴大 Astra 模型的合作。",
-    "content": "OpenAI 於週三宣佈政策大轉彎，決定撤回先前針對 AI 程式碼編輯產品 Cursor 的斷供計畫。雙方已達成全新協議，將確保 OpenAI 模型繼續在該產品（現已更名為 Grok Build）中提供支援，同時也計畫將 Astra 模型的存取權限擴大至更多開發人員與企業。\n\n回顧今年 8 月，OpenAI 曾公開宣告，由於 SpaceX 收購了該款 AI 程式碼產品，將於 11 月 12 日起切斷 Cursor 對其模型的存取權。這項衝突的背景源於 2026 年初，OpenAI 與 SpaceX 執行長伊隆・馬斯克（Elon Musk）之間激烈的法庭攻防戰，雙方當時曾有過不少公開口角與惡言相向。身為 OpenAI 共同創辦人的馬斯克，過去在離開該公司後曾提起訴訟但最終敗訴。\n\n隨著原定斷供日 11 月 12 日到來，OpenAI 當時僅表示將延後截止日期，直到週三才正式宣佈改變心意。根據雙方新達成的協議，內容除了維持 OpenAI 模型在 Grok Build 中的可用性外，還針對模型及其輸出的使用方式設定了更嚴格的保護措施，並結合了 OpenAI 自身在安全防護上的持續改進與投入。\n\n儘管兩家公司領導層之間有著漫長且坎坷的歷史，但在 OpenAI 積極尋求在首次公開募股（IPO）前推動營收成長之際，顯然不希望忽視這款極受歡迎的程式碼開發產品。另一方面，SpaceX 砸下高達 60 美元購買該產品後，或許也認為保留 OpenAI 模型作為選項是最佳策略。正如社群平台 X 上部分人士所揣測，SpaceX 或許也期待 OpenAI 能成為像 Anthropic 那樣的龐大新雲端客戶——後者目前每月支付 SpaceX 高達 12.5 億美元。無論如何，訪問權限最終並未遭到切斷。",
-    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
-    "date": "Thu, 03 Dec 2026 02:10:36 +0000",
-    "category": "Pulse",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "stable_id": "a-b195e6911afa58d82bc0",
-    "permalink": "/articles/a-b195e6911afa58d82bc0.html",
-    "id": 43
-  },
-  {
-    "title": "AI 新創 Manifest 收購紐約老牌律師事務所，開創美國法律界收購整併新趨勢",
-    "summary": "AI 法律新創 Manifest 宣布收購成立 14 年的紐約移民律師事務所，企圖從技術供應商轉型為真正的律師事務所，並可能掀起美國 AI 法律界的併購浪潮。",
-    "content": "人工智慧技術近年在法律產業的應用日益普及，AI 法律新創 Manifest 日前正式宣布收購 DiRaimondo & Schroeder。這是一家在紐約成立達 14 年的移民法律事務所，此次併購是 Manifest 策略布局的一環，旨在擺脫單純的法律科技供應商角色，進一步轉型為實際營運的律師事務所。\n\n根據 Manifest 的說法，這項交易可能是美國首宗由 AI 原生驅動的律師事務所整併案。在此之前，英國的創投支持 AI 法律新創 Lawhive 曾於去年收購 Woodstock Legal Services，率先在英國完成類似模式。消息指出，DiRaimondo & Schroeder 的創辦合夥人先前曾評估來自私募股權公司的八位數收購報價，但最終選擇接受 Manifest 較低的價碼，交易金額大約落在 500 萬美元左右，且主要以股權形式支付。\n\n交易完成後，該事務所的員工將加入 Manifest 旗下的法律服務部門 Manifest Law。該部門採用 Manifest OS 的底層技術來自動化處理行政作業。總部位於紐約的 Manifest OS 成立將近三年，今年 4 月剛完成由 Menlo Ventures、Kleiner Perkins、First Round Capital 和 Quiet Capital 共同支持的 6,000 萬美元 A 輪融資。\n\n由 AI 新創直接營運律師事務所的概念並非首創，例如競爭對手 AI 律師事務所 Crosby 大約在兩年前就已展開布局。不過，隨著此類 AI 整合與收購策略在矽谷逐漸獲得市場關注與資金挹注，加上老牌大型律師事務所 Weil, Gotshal & Manges 上個月快速解體的警示，業界推測這類結合整併策略的 AI 法律事務所，未來可能在市場上形成更大的發展趨勢。",
-    "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-    "image": "https://techcrunch.com/wp-content/uploads/2023/09/GettyImages-1474442258.jpg?resize=1200,675",
-    "date": "Thu, 03 Dec 2026 01:44:59 +0000",
-    "category": "Pulse",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-    "stable_id": "a-90a92281aaca4d8ef785",
-    "permalink": "/articles/a-90a92281aaca4d8ef785.html",
-    "id": 44
-  },
-  {
-    "title": "前Google首席科學家 Jeff Dean 創辦 Discovery Loop，獲 12 億美元破紀錄種子輪融資",
-    "summary": "前 Google 首席科學家 Jeff Dean 結頂尖團隊成立 Discovery Loop，宣佈獲得 12 億美元種子輪融資，並透過 AI 代理從零打造全套基礎設施。",
-    "content": "Google 前首席科學家 Jeff Dean 於 8 月離開這家搜尋巨頭，並與多位頂尖研究人員創立新創公司 Discovery Loop。水到渠成的是，這家備受矚目的新創在週三宣佈，已成功完成高達 12 億美元的種子輪融資。\n\n本輪融資由 Radical Ventures 與 Khosla Ventures 領投。其他參與的投資機構還包括 Lightspeed、Kleiner Perkins、Doerr Capital 以及 Google 母公司 Alphabet。此外，本輪融資也吸引了超過 200 位天使投資人，陣容涵蓋 Geoffrey Hinton、Yann LeCun、John Hennessy、Jennifer Doudna、Fei-Fei Li、Raquel Urtasun 與 Vint Cerf 等科技與科學界重量級人物。\n\n在創立 Discovery Loop 時，Jeff Dean 的共同創辦人陣容包括 Google 前資深工程師與資深院士 Sanjay Ghemawat、Google Brain 創始成員兼關鍵 AI 研究員 Quoc Le，以及 Google DeepMind 資深研究科學家 Oriol Vinyals。Jeff Dean 回憶道，這支創辦團隊剛亮相時，便湧入數千份求職履歷。經過約 400 場主要在咖啡店進行的面試後，該公司目前已擴編至 43 人。早期加入的成員不乏 ACM 計算獎得主、國際資訊奧林匹亞競賽獎牌得主，以及前新創創辦人與團隊領導者。\n\n對於 Discovery Loop 未來打算銷售的產品，Jeff Dean 並未透露太多細節。他僅重申作為一家公益公司，該新創旨在「更快地將科學與技術的福祉帶給世界」。從行間意圖來看，該新創將利用 AI 來進行研究實驗，其成果推測有望轉化為商業產品。\n\n有趣的是，Jeff Dean 透露了團隊首要打造的成果：所有的內部基礎設施，包含其自身的「可擴展版本控制系統、分散式檔案系統、叢集排程系統，以及圍繞協作組織的程式碼框架」。這些項目通常是其他新創會直接購買或調整的現成產品或開源專案，而非從零開始建構。然而，自行在內打造所有基礎設施，讓 Discovery Loop 對想執行的實驗擁有更多控制權，並「能根據觀察結果自動改善我們的系統。基於各種指標，我們的人均生產力至少是其他地方見到水準的 10 倍」。\n\n這項成果暗示，運用 AI 顯著提升了這些經驗豐富的電腦工程師之產出。正如對 AI 研究實驗室的期待，Discovery Loop 透過代理自動改善其內部工具，涵蓋「我們模型的各個面向、基礎設施以及未來方向的子問題」。小型團隊沒有需要保護的現有營收，因此行動速度也更快。這種生產力的倍增，呼應微軟執行長 Satya Nadella 近期推測的觀點：程式設計師的工作不再是打造產品，而是建構能讓 AI 快速打造產品的系統。\n\nJeff Dean 同時表示，該新創已「開始與一小群對我們正在建造的內容表達興奮的公司分享一些早期成果」。至於這是否暗示該新創旨在銷售技術產品、科學發現的產品，或是兩者兼具，仍有待觀察。可以確定的是，這支團隊憑藉其深厚聲譽與龐大資金，已備妥足夠的資金與硬體來展開初期營運。",
-    "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
-    "date": "Wed, 02 Dec 2026 21:42:03 +0000",
-    "category": "Ecosystem",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-    "stable_id": "a-4c12461a07db313fcc0b",
-    "permalink": "/articles/a-4c12461a07db313fcc0b.html",
-    "id": 45
-  },
-  {
-    "title": "Khosla Ventures 提交 SEC 文件，計劃籌集逾 60 億美元三檔新基金",
-    "summary": "知名創投 Khosla Ventures 透過 SEC 文件披露，計劃籌集總額超過 60 億美元的三檔新基金，超越先前市場預期，聚焦於人工智慧等領域。",
-    "content": "知名創投機構 Khosla Ventures 近期向美國證券交易委員會（SEC）提交文件，計劃籌集總額達 6.2 億美元的三檔全新創投基金。根據提交的文件顯示，這波籌資計畫包含 40 億美元的第十號基金（Fund X）、1.5 億美元的第四號機會基金（Opportunity Fund IV），以及一檔規模達 7 億美元的種子基金。\n\n這項最新的融資規模，超越了《彭博社》今年夏天所報導、當時預估最高 5.5 億美元的目標。當時的報導指出，該筆總額將會是 Khosla 迄今規模最大的融資行動，且新基金將主要鎖定早期階段的新創公司。不過，從最新的官方文件來看，其資金分配策略略有調整。早先市場傳出該機構有意籌集 10 億美元用於種子企業、20 億美元用於創投及早期新創，並設立 2.5 億美元的機會基金；而對照實際文件，Khosla 似乎將原先預期的 20 億美元創投目標提高了一倍，同時將種子基金目標調整至 7 億美元，機會基金目標則設在 1.5 億美元。\n\n在當前的市場環境下，大型創投機構頻繁獲取龐大資金的現象並不罕見。業界專家指出，這反映了當前市場呈現兩極化的「槓桿市場」特徵。大型基金持續向人工智慧領域的公司投入大筆資金，加上諸如 Anthropic 以及 Khosla 作為首家創投投資者的 OpenAI 等企業，其首次公開募股（IPO）話題不斷或正逐漸成形，使得投資者在尋找人工智慧領域的下一個重大機會時，看到了廣闊的市場空間。\n\n除了備受矚目的 AI 領域投資，Khosla 過去也曾支持多家知名企業，包括 DoorDash、Stripe、Okta、Cognition、Rocket Lab 以及 Physical Intelligence 等。而在去年，該機構亦曾提交籌集 35 億美元三檔基金的文件，當時其中一半資金指定用於第九號基金，其餘則分配至成長型基金與種子期基金。",
-    "link": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/10/2243821602.jpg?resize=1200,800",
-    "date": "Tue, 01 Dec 2026 14:20:50 +0000",
-    "category": "Ecosystem",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-    "stable_id": "a-bf217133137bc192aa70",
-    "permalink": "/articles/a-bf217133137bc192aa70.html",
-    "id": 46
-  },
-  {
-    "title": "聚焦腸道微生態與AI應用，FoodMarble獲890萬美元A輪融資",
-    "summary": "消化健康新創 FoodMarble 獲得 890 萬美元 A 輪融資，將利用資金拓展美國市場，並升級基於呼吸測試與 AI 的腸道健康平台。",
-    "content": "專注於消化健康的科技新創 FoodMarble 於周二宣布，已在 A 輪融資中成功籌集 890 萬美元，這筆資金將用於擴展其腸道感測技術平台。該公司提供一款結合居家呼吸測試設備與專屬 App 的解決方案，讓使用者能夠在家中追蹤腸道對食物的反應，同時也為全美醫療專業人員提供臨床級的檢測設備。\n\n這項技術的起源可追溯至 2016 年。創辦人兼執行長 Aonghus Shortt 當時因為妻子飽受難以解釋的持續性消化症狀所苦，甚至影響了正常工作與社交生活，因而投入相關研究。在文獻中，他發現高發酵性碳水化合物可能會觸發敏感個體的不適，而呼吸分析則有助於檢測腸道發酵情況。由於當時愛爾蘭當地並無現成的呼吸分析工具，本身具備電力系統工程背景的 Shortt 便親手打造了原型機。透過讓妻子在進食後進行呼吸測試，他們不僅成功找出需避免的特定食物，也發現許多原本以為有問題的食物其實並不會引發症狀，最終讓妻子得以大幅擴展飲食多樣性。\n\nFoodMarble 推出的 AIRE 2 居家設備主要透過測量腸道微生物發酵未消化食物時所產生的氫氣與甲烷等生物標記，來評估腸道發酵狀況。搭配專屬 App，使用者能將呼吸測量數據與飲食、症狀紀錄相結合，建立個人化的消化健康檔案。此外，該公司也針對美國市場推出醫療專業人員使用的臨床設備 MedAIRE 2，讓患者在家完成處方呼吸測試後，醫師能透過線上儀表板檢視結果。\n\n目前，FoodMarble 的裝置已被超過 10 萬名用戶使用，累積進行了超過 1000 萬次呼吸測量。該公司表示，這些長期累積的數據已支援超過 30 項同行評審研究，合作對象包括史丹佛大學、約翰霍普金斯大學及麻省總醫院的腸胃科醫師。同時，美國也有超過 1,000 名醫療專業人員使用其臨床設備來協助患者調查消化問題。\n\n隨著新資金到位，FoodMarble 計劃強化其在美國的市場布局，推進感測與 AI 平台的技術能力，並擴大臨床研究，包括針對 GLP-1 使用及個人化微生態方案的相關研究。Shortt 指出，團隊正積極開發 AI 功能，希望讓 App 扮演類似教練或營養師的角色，提供更清晰的解釋與可行的見解，並透過語音輸入簡化飲食紀錄流程。這輪融資由 Kharis Capital 與食品科技投資者 Bramble Investments 共同領投，並有麒麟（Kirin）、Pixel Perfect Ventures，以及現有投資者 SOSV、Delta Partners 和 Enterprise Ireland 參與投資。",
-    "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/01.png?resize=1200,1200",
-    "date": "Tue, 01 Dec 2026 14:00:00 +0000",
-    "category": "Ecosystem",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-    "stable_id": "a-62e284344d0d04c7b46f",
-    "permalink": "/articles/a-62e284344d0d04c7b46f.html",
-    "id": 47
-  },
-  {
-    "title": "歐洲機器人新創面臨資金與政策困境，實體AI革命恐被甩在身後",
-    "summary": "歐洲機器人新創面臨資金不足與政策框架缺失的挑戰，若不改變對資本密集且進展緩慢基礎技術的支持，恐在全球實體AI與機器人革命中遭到孤立。",
-    "content": "十年前，歐洲將其最重要的機器人公司 KUKA 出售給中國買家時，當時歐洲科技界幾乎無人認為這有何影響。柏林方面雖有顧慮，但並未有歐洲本土買家提出強而有力的替代方案。然而回顧過去，這起事件反映出歐洲長期以來在資本密集、進展緩慢的基礎技術及硬體領域上，缺乏對長期投資的政策支持與戰略眼光。\n\n實體 AI 與機器人技術正迎來全新變革，然而歐洲新創在擴大營運規模時卻面臨嚴峻考驗。以軟體為主導的創投生態系習慣於快速回報與輕資產模式，對於需要長時間研發、資本密集且進展緩慢的機器人硬體、先進製造、自動駕駛等領域，往往難以提供持續且足夠的資金支持。數據顯示，歐洲雖然擁有強大的研發實力與人才庫，但在將技術商業化並擴大至全球市場的過程中，常常遭遇資金斷鏈或被外國資本收購的命運。\n\n實體 AI 公司 Yaak 的共同創辦人兼技術長 Harsimrat Singh Sandhawalia 指出，歐洲正陷入「矽谷模仿者」與「監管至上」的雙重困境。一方面，歐洲新創急於模仿美國的軟體商業模式；另一方面，過度繁複的監管框架也無形中增加了硬體與先進製造新創的營運成本與進入門檻。相較之下，美國與中國在機器人、自動駕駛及 AI 硬體領域投入了大量國家級或戰略性資本，使得歐洲企業在面對全球競爭時益發吃力。\n\n專家認為，歐洲若要避免在即將到來的機器人革命中被邊緣化，必須建立全新的政策框架，轉向支持資本密集、回報週期較長的基礎技術研發。這不僅涉及資金的重新分配，更需要調整整個創投與產業政策的方向，以確保歐洲本土的機器人與實體 AI 企業能夠在激烈的全球競賽中保留關鍵技術與自主發展能力。",
-    "link": "https://sifted.eu/articles/most-european-startups-will-be-locked-out-of-the-robotics-revolution/",
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=1463,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/02170152/Harsi_Headshot_Cropped.jpeg",
-    "date": "Thu, 03 Dec 2026 05:00:51 GMT",
-    "category": "Insights",
-    "is_manual": false,
-    "_archive_key": "rss:https://sifted.eu/articles/most-european-startups-will-be-locked-out-of-the-robotics-revolution/",
-    "stable_id": "a-686e064de4b9d0d2b018",
-    "permalink": "/articles/a-686e064de4b9d0d2b018.html",
-    "id": 48
-  },
-  {
-    "title": "向《魔戒》致敬的英國新創 Gondor Industries：用機器人重塑石造建築",
-    "summary": "受《魔戒》啟發的英國新創 Gondor Industries 透過機器人技術革新石造建築修復，近期獲得 Project A 等投資人資金支持，並計劃在 2027 年初再度募資。",
-    "content": "在 J·R·R·托爾金筆下、《魔戒》電影中閃耀著白光的堅固石城「米那斯提力斯」（Minas Tirith），如今成為一家英國科技新創的命名靈感來源。這家名為 Gondor Industries 的公司正致力於將機器人技術導入傳統的石造建築與城市重建領域，試圖改變仰賴大量手工勞動的建築產業。\n\nGondor Industries 由執行長 Tom Hardiman 領導，他在柏林及英國薩福克郡的伯德韋爾（Bardwell）均設有據點。該公司日前剛完成一筆 180 萬美元的融資，投資方包含 Project A 以及早期曾支持過 Kvaested 等企業的投資人。Gondor 指出，他們預計在 2027 年初再次向投資人募資，以加速公司的技術研發與市場拓展。\n\n在產業應用方面，Gondor 瞄準了歐洲龐大的石造建築修復與維護需求。該公司執行長 Hardiman 指出，歐洲有許多需要維護的老舊石造結構，但相關的熟練工匠與石匠正日益短缺，這使得傳統修復工作面臨成本高昂與進度緩慢的挑戰。Gondor 的目標是透過自動化技術，提升石造工程的效率與安全性。\n\n根據 Gondor 的規劃，其技術旨在處理傳統建築工法中耗時且具危險性的環節，例如石材的切割、搬運與精準砌築。該公司認為，透過機器人與自動化設備的輔助，不僅能降低工程對極度依賴人工的現狀，也能減少施工現場的職業傷害風險。不過，建築與機器人產業的結合仍面臨資本密集、發展步調較慢等挑戰，歐洲在推動這類深科技（deeptech）革命時，也正呼籲需要更多的政策框架與資金支持來協助新創跨越門檻。\n\n隨著最新一輪資金到位，Gondor Industries 正逐步將其機器人原型推進至實際應用階段。這家新創在資本市場與工程技術的雙重推進下，能否如其宏願般為古老石造建築產業帶來變革，將是未來幾年投資界與建築科技領域關注的焦點。",
-    "link": "https://sifted.eu/articles/gondor-stone-masonry-robot-rebuild-exclusive/",
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/02161223/Arka-sculpture-before-hand-finishing-landscape-scaled-e1796227984240.jpg",
-    "date": "Thu, 03 Dec 2026 05:00:37 GMT",
-    "category": "Insights",
-    "is_manual": false,
-    "_archive_key": "rss:https://sifted.eu/articles/gondor-stone-masonry-robot-rebuild-exclusive/",
-    "stable_id": "a-271133dc4852069e7bd8",
-    "permalink": "/articles/a-271133dc4852069e7bd8.html",
     "id": 49
   }
 ]
