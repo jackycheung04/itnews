@@ -315,6 +315,132 @@
     "id": 14
   },
   {
+    "title": "DoorDash 攜手 AI 新創 Instinct 推出代理式外送服務，用戶透過簡單對話即可完成點餐",
+    "summary": "外送平台 DoorDash 與 AI 新創 Instinct 合作，推出全新的代理式點餐服務。未來用戶只需透過文字指令，便能跨平台整合個人生活資訊完成訂單，進一步推動餐飲與零售外送的自動化應用。",
+    "content": "外送巨頭 DoorDash 近期宣布與備受矚目的 AI 代理新創公司 Instinct 展開合作，攜手將全新層次的自動化技術導入外送服務中。這項合作讓使用者未來不需開啟 DoorDash 應用程式，只要透過文字訊息與 AI 代理互動，就能直接向餐廳、雜貨店及零售商店訂購商品並送達府上。\n\nInstinct 執行長諾亞・希恩（Noah Shinn）於週一透過網路公開這項合作。他表示，用戶只需連結一次 DoorDash 帳號，接著就能直接發送文字告知需求。除了省去在 App 中點擊與捲動的時間，希恩也指出該系統能從使用者的數位生活中提取相關細節並整合至訂單。例如，當用戶要求送一瓶葡萄酒到朋友的節慶派對時，AI 代理會自動從邀請函中抓取日期與地址；用戶亦可直接傳送雜貨清單或食譜的截圖，讓代理根據圖片自動填滿購物車。\n\n在推動這項自動化功能的同時，DoorDash 也正積極擴展其整體業務的自動化佈局。就在宣佈與 Instinct 合作的同一天，該公司亦公開了與 Google 旗下無人機公司 Wing 更深度的合作計畫，擴大其無人機外送業務。\n\n不過，這項正面發展是在 DoorDash 經歷資安危機後不久公布。該公司上個月坦承遭受資料外洩，客戶的姓名、電子郵件地址、電話號碼甚至是實體地址皆因此曝光。根據外洩資料通知網站 Have I Been Pwned 的數據，超過 2.73 億名客戶受到影響。DoorDash 表示，駭客是利用「AI 工具來取得」用戶資訊。\n\n另一方面，Instinct 自今年 8 月以邀請制推出產品以來，藉著這波 AI 熱潮獲得了高達數十億美元的估值，但在大眾市場的實際應用與普及上仍在尋找定位。隨著過去一年來消費者端 AI 代理應用的興起，該公司正積極擴大受眾基礎。\n\n然而，目前市場對這類特定代理點餐服務的需求規模仍有疑問。根據 Uber 上個月公布的第三季財報會議，其財務長巴拉吉・克里希納穆爾蒂（Balaji Krishnamurthy）透露，在 Uber 與 Uber Eats 總計 3.2 億次的行程與訂單中，僅有 500 名客戶曾使用 AI 代理來下單。",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
+    "date": "Mon, 07 Dec 2026 23:21:34 +0000",
+    "category": "Pulse",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "stable_id": "a-b0f8c0dfa1e97e3ca05f",
+    "permalink": "/articles/a-b0f8c0dfa1e97e3ca05f.html",
+    "id": 15
+  },
+  {
+    "title": "Allstate 執行長坦言：長達數週的科技大癱瘓是「刻意且必要」的決定",
+    "summary": "保險巨頭 Allstate 經歷長達一週以上的系統癱瘓，執行長 Tom Wilson 在內部會議中坦承這是為了應對威脅而進行的刻意關機，但未證實是否遭到網路攻擊。",
+    "content": "美國保險巨頭 Allstate 日前經歷了一場長達一週以上的技術與營運大癱瘓。該公司執行長 Tom Wilson 在一場名為「Chat with the Chairs」的內部保險代理人 podcast 活動中坦承，這次系統中斷並非意外故障，而是公司刻意且迅速執行的關機決定。\n\n這場影響深遠的系統中斷始於 11 月 23 日，正好落在美國感恩節假期前夕。Wilson 在節目初期表示：「關於上週的技術與營運中斷，你們應該知道這是必要的。我們必須非常迅速地完成，而且是刻意執行的。這不是有人按錯按鈕導致系統癱瘓，我們清楚自己在做什麼、何時必須採取行動，這證明了我們的營運韌性計畫發揮了作用。」\n\n儘管 Wilson 強調這項舉措確保了關鍵時刻的顧客服務，但他並未進一步解釋究竟是什麼安全威脅或事件觸發了這項緊急措施，亦未證實公司是否遭受網路攻擊。他僅指出，分享特定細節可能會讓外界有機可乘，繞過公司的安全防護網。Allstate 對此未回應多次置評請求，不過該公司曾於 12 月 1 日向媒體表示，幾乎所有的客戶支援服務皆已恢復運作，並正處理積壓的客戶服務問題。\n\n這次系統關機對前線保險代理人造成了巨大的營運衝擊。由於系統癱瘓，代理人無法進行保險報價、核保、處理文件、存取紀錄或服務客戶，引發代理人對高層缺乏透明溝通的不滿。Wilson 在會議中承認，關機確實對代理人業務造成壓力與內部溝通不足，並坦言「並非一切完美」，導致部分客戶無法租車或如期繳費，公司目前正積極善後。\n\n截至 11 月 30 日，Allstate 優先恢復理賠業務，多數系統已重新上線。不過，多數消息來源指出，代理人專用的 eAgent 及其他內部系統截至 12 月 7 日仍然無法使用，或僅有零星運作問題。針對代理人營運期間產生的開銷，Allstate 根據每家代理機構的保單數量提供平均約 2,000 美元的財務協助。然而代理人代表指出，這筆補償無法完全彌補永久流失至其他競爭對手的客源損失。\n\n根據美國相關法規，公眾公司若遭遇重大網路安全事件，必須在確認其對投資人具備重大影響後的四個營業日內，向美國證券交易委員會（SEC）提交 8-K 表格進行揭露。截至目前，Allstate 尚未提出此類揭露。",
+    "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
+    "date": "Mon, 07 Dec 2026 21:52:18 +0000",
+    "category": "Pulse",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "stable_id": "a-69a32b08648b0c47dcd0",
+    "permalink": "/articles/a-69a32b08648b0c47dcd0.html",
+    "id": 16
+  },
+  {
+    "title": "Nvidia 昔日與北京協議意外曝光，助推中國 AI 實驗室突破晶片出口限制",
+    "summary": "Nvidia 執行長黃仁勳透露的非公開協議顯示，其 2019 年併購 Mellanox 時留下的技術條款，意外成為中國 AI 實驗室繞過晶片出口限制關鍵。",
+    "content": "Nvidia 執行長黃仁勳上週面對美國國會議員質詢時，曾解釋該公司與中國政府之間一項隱蔽協議並非「機密，而是一項非公開協議」。如今，這項協議正因可能涉及違反美國出口管制而引發外界高度審查。\n\n事件回溯至 2019 年，當時 Nvidia 欲以 69 億美元收購以色列公司 Mellanox，該公司擅長製造超高速網路設備，能以 InfiniBand 標準連接 GPU 伺服器。為了獲得中國反壟斷監管機構的批准，Nvidia 當時同意了數項非公開條款，確保中國企業能夠繼續存取相關技術。其中一項關鍵條款明定，Mellanox 的核心技術不得轉移至美國，以免美國監管機構透過本土管轄權阻止該網路技術出口海外。\n\n這項協議在 2024 年發揮了作用，特別對正在打造 ChatGPT 競品的中國 AI 實驗室 DeepSeek 產生深遠影響。當 DeepSeek 推出 V3 模型時，其開源權重模型的演進震動業界，AI 研究員 Andrej Karpathy 稱其為「以笑話般的預算訓練出的前沿級大語言模型」。該實驗室以不到 600 萬美元的訓練成本達成此能力，主因在於他們運用了被美國實驗室視為過時的硬體。當時美國實驗室主要使用 H100 加速器，而 DeepSeek 則使用經美國出口批准、通訊鏈路較慢的 H800 晶片；即便這些性能較弱的晶片，也已於 2023 年被禁止出口至中國。\n\n根據 DeepSeek 研究人員在說明 V3 模型建構過程的報告中指出，他們透過配置 InfiniBand 網路系統，來彌補 H800 晶片在 GPU 對 GPU 頻寬上的不足。他們寫道：「為了補償，每個節點配備了八個 400G InfiniBand CX7 網路介面卡（NIC），增強了規模擴展能力以緩解頻寬赤字。」換言之，未受限制的 Mellanox 技術讓中國實驗室得以繞過 Nvidia 晶片銷售的限制。CBS News 首先報導了 Mellanox 協議與 DeepSeek 使用 InfiniBand 網路技術之間的關聯，而 Nvidia 則尚未回應 TechCrunch 的置評請求。\n\n除了 Mellanox 的技術漏洞外，美國的晶片出口管制體制中還存在其他漏洞。直到上個月為止，中國實驗室仍能透過東南亞（特別是馬來西亞）建立的資料中心，遠端存取美國最先進的晶片。同時，也有報告指出，先進的 Nvidia GPU 可能已被轉移至中國的資料中心。上個月發布的一項針對中國前沿開源大語言模型的分析更發現，多數模型的特徵皆顯示其曾利用 Nvidia 先進的 GB200 晶片進行部分訓練。",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+    "date": "Mon, 07 Dec 2026 21:23:35 +0000",
+    "category": "Pulse",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "stable_id": "a-5ea6e4e75ba2164baea2",
+    "permalink": "/articles/a-5ea6e4e75ba2164baea2.html",
+    "id": 17
+  },
+  {
+    "title": "「Vibe Coding」新創尋求成長新出路：Emergent與Replit整合廣告工具，卻引發垃圾網頁與詐欺隱憂",
+    "summary": "以AI建構軟體聞名的「vibe-coding」新創如Emergent與Replit，正將Google Ads整合至平台，協助用戶投放廣告拓展業務，然而此舉也引發低品質內容氾濫及數位廣告詐欺的疑慮。",
+    "content": "近年興起的「vibe-coding」（直覺式AI編碼）新創不再滿足於單純協助用戶建立網站或軟體，開始將觸角延伸至協助企業尋找客戶的自動化廣告領域。獲得Google早期投資的Emergent於週四推出了一款AI代理，能夠自動建立、執行並優化Google Ads廣告活動。在此之前，矽谷新創Replit已於上個月開始允許用戶直接從其平台執行Google Ads廣告活動。\n\n這些整合顯示出「vibe-coding」平台的野心正在擴大，它們試圖透過協助用戶營運與發展業務來尋找新的收入來源，而不僅僅是停留在軟體開發階段。Emergent共同創辦人兼執行長Mukund Jha在受訪時表示，公司的目標是成為中小企業的「作業系統」。這家在印度創立、總部位於三藩市並在班加羅爾設有營運據點的新創，計劃向執行廣告活動的用戶收費，同時也透過AI代理分析廣告成效與優化網站所消耗的AI token來獲利。Jha預期，這些AI代理將佔Emergent未來營收的顯著比例。\n\nJha向TechCrunch透露，在雙方合作的初期，Emergent不會與Google分享廣告營收，但Google仍能透過將更多廣告主帶入其平台而受益。雖然這項初始服務目前僅限於在Emergent平台上建立網站與網頁應用的客戶，但該公司計劃最快在2027年第一季將廣告工具推廣至平台外部的企業，目前仍在實驗定價策略。然而，降低網站建立與流量獲取的門檻，也可能導致低品質商業內容遭大量生產與推廣。\n支持這項說法的獨立廣告詐欺研究員、FouAnalytics創辦人Augustine Fou指出，諸如食譜網站等日益增加的低品質AI生成網站，已經消耗了大量的程式化廣告預算。他認為，在沒有新訊號或改善訊號的情況下自動化購買，只是在浪費金錢，且自動化廣告系統主要是為平台和供應商最大化收益而設計，Google本身缺乏加強詐欺防範機制的財務誘因。對此，Google與Replit均未回應置評請求。\n\n對Emergent而言，廣告自動化是從現有客戶身上賺取更多營收的方式，該公司也計劃在未來幾週推出更多產品，主要針對尚未在其平台上使用過服務的中小企業。這波推動浪費的背後，正逢「vibe-coding」新創面臨日益激烈的市場競爭以及驅動其平台的AI模型的高昂成本。Jha坦言，Emergent目前仍在消耗現金，預期短期內無法獲利，雖然營收持續成長，利潤率、客戶獲取成本與留存率也有所改善，但他未透露具體數字。\n\n成立於2024年的Emergent曾參與Y Combinator 2024年夏季梯次，投資者還包括軟銀、Khosla Ventures和Lightspeed Venture Partners。該公司在7月以15億美元估值融資1億3千萬美元，累計融資額達到2億3千萬美元。當時其宣佈的年化營收運作率（ARR）為1億2千萬美元，高於2月的1億美元。當時2月的數據曾引發審查爭議，因為該數據是將近期營收（包含依使用量計費的支出）年化計算，而非測量可預測的經常性營收，不過Jha曾為此辯護，稱其反映了實際的現金收款。與此同時，另一家印度「vibe-coding」新創Rocket.new則在日前宣佈，由於預期的融資輪次告吹，將於12月31日關閉。",
+    "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+    "date": "Thu, 03 Dec 2026 22:22:38 +0000",
+    "category": "Ecosystem",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "stable_id": "a-3f095fdd24dd4464e264",
+    "permalink": "/articles/a-3f095fdd24dd4464e264.html",
+    "id": 18
+  },
+  {
+    "title": "AI 程式碼代理商 Cognition 估值飆升至 780 億美元，三個月內完成逾 30 億美元融資",
+    "summary": "AI 程式碼代理商 Cognition 宣佈完成逾 30 億美元融資，估值在短短三個月內從 480 億美元飆升至 780 億美元，年化營收 Run Rate 達到 14 億美元。",
+    "content": "以開發 AI 程式碼代理商 Devin 聞名的人工智慧新創公司 Cognition 於週四宣布，已完成超過 30 億美元的新一輪融資，公司估值達到 780 億美元。參與本輪融資的投資機構包括 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 以及 Avenir。\n\n這筆巨額融資距離 Cognition 上一次在 9 月份以 480 億美元估值籌集 20 億美元僅有三個月之隔。當時的 9 月融資由新投資者 Andreessen Horowitz 與 Accel 領投，並有 Founders Fund、General Catalyst 及 Avenir 參與。在此之前的 5 月份，這家總部位於舊金山的公司才剛以 26 億美元估值完成 10 億美元融資。這意味著該公司在短短半年左右的時間內，累計融資已超過 60 億美元，估值更是翻了三倍。\n\n針對短時間內估值的大幅躍升，Cognition 表示其合理性來自於營收的快速增長。其年化營收執行率（run rate）已從 9 月份的近 9 億美元，增長至如今超過 14 億美元。這家成立於 2023 年的舊金山新創公司，在短短數月內透過多次巨額融資展現出強勁的市場擴張速度與資本吸引力。",
+    "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+    "date": "Thu, 03 Dec 2026 21:43:28 +0000",
+    "category": "Ecosystem",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "stable_id": "a-aaf65a659b89fb0099c7",
+    "permalink": "/articles/a-aaf65a659b89fb0099c7.html",
+    "id": 19
+  },
+  {
+    "title": "估值飆升四倍達 40 億美元！比利時 AI 資安新創 Aikido 登歐洲最值錢資安企業",
+    "summary": "比利時 AI 資安新創 Aikido 獲得 3.7 億美元 C 輪融資，估值在 10 個月內翻倍達 40 億美元，一躍成為歐洲估值最高的資安新創企業。",
+    "content": "總部位於比利時的 AI 資安新創公司 Aikido Security 於週四宣布，在最新一輪融資中成功募得 3.7 億美元，將公司估值推升至 40 億美元，一舉成為歐洲估值最高的資安新創公司。這筆資金使得 Aikido 的估值在短短不到一年的時間內大幅躍升，其今年 1 月時的估值尚為 10 億美元，此次可說是在 10 個月內實現了估值翻四倍的成長。\n\n這輪 C 輪融資由現有投資者、美國私募股權公司 PSG Equity 領投，並吸引了阿布達比投資局旗下子公司、Teachers’ Venture Growth、Headline 以及 Macquarie Capital Venture Capital 等新投資者加入。根據該公司官方網站的資訊，Aikido 自創立至今累計募資金額已達到 4.5 億美元。\n\nAikido 於 2022 年創立，主打提供一個整合型平台，協助軟體開發人員在其程式碼、雲端基礎設施及應用程式中，檢測並修復資安漏洞。該公司旨在以單一平台取代多款獨立的資安工具，透過 AI 技術自動化漏洞的檢測、測試與修復流程。隨著人工智慧技術的快速進展，開發人員與攻擊者識別軟體漏洞的速度均有所加快，這也使得企業修復漏洞的時間窗口大幅縮小。\n\n在開發者導向的應用程式安全市場中，Aikido 的競爭對手包含 Snyk、Semgrep 與 Endor Labs 等企業。Aikido 選擇以「整合多種資安工具於單一平台」以及「自動化修復漏洞」作為市場區隔。聯合創始人兼首席成長官 Madeline Lawrence 在宣布融資的網誌文章中指出，隨著漏洞檢測逐漸走向商品化，唯一重要的指標是修復的速度。\n\n根據《金融時報》報導，Aikido 的營收自今年 1 月以來已大幅成長 400%，達到近 1 億美元規模。其平台在全球的使用團隊數量也從 1 月的 10 萬個成長至超過 20 萬個，知名客戶包含 Toyota、Revolut、Deel、Lovable 及 Niantic。\n\n在獲得這筆新資金後，Aikido 計劃擴展其企業雲端、端點及員工資安等產品線。同時，該公司也預計將員工規模從目前的 400 多人擴編至明年底的 700 人以上，並透過招募人才與企業併購來進一步擴大其技術專業能力。",
+    "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
+    "date": "Thu, 03 Dec 2026 16:27:49 +0000",
+    "category": "Ecosystem",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "stable_id": "a-6df1221acbac61fb5fc9",
+    "permalink": "/articles/a-6df1221acbac61fb5fc9.html",
+    "id": 20
+  },
+  {
+    "title": "歐洲新創成長榜揭曉：伊斯坦堡遊戲工作室 Grand Games 勇奪榜首",
+    "summary": "歐洲成長最快年輕新創榜單「Sifted Future 50」正式出爐，由土耳其伊斯坦堡的手遊工作室 Grand Games 奪下冠軍，展現強勁的營收成長動能。",
+    "content": "知名歐洲科技媒體 Sifted 近日公布最新「Sifted Future 50」排行榜，評選出歐洲成長最快的年輕新創公司。本屆榜單由總部位於土耳其伊斯坦堡的手遊工作室 Grand Games 奪得冠軍，展現出強勁的營收成長動能。緊隨其後的則是多家具備高成長潛力的企業，涵蓋法律人工智慧（Legal AI）、臨床語音助理以及現金管理金融科技等領域。\n\nGrand Games 成立於 2023 年，在過去幾年間實現了 3,477% 的驚人營收成長。該公司在融資方面同樣表現活躍，包括在 2024 年 5 月獲得由 Sparkle Ventures 領投的 630 萬美元種子輪融資，隨後於 2025 年 11 月獲得由 Lakestar 領投的 3,850萬美元 A 輪融資，並已完成一筆由 Atomico 領投的 B 輪融資。\n\n緊接在後的亞軍為英國 AI 新創 Wordsmith，其營收成長率高達 9,870%。該公司成立於 2020 年，曾於 2024 年獲得 2,100 萬美元（約 2,000 萬歐元）的 B 輪融資，投資者包含 Index Ventures 等知名機構。排名第三的則是瑞典永續食品技術公司 Lykke.ta，成長率達 4,862%，其技術專注於推動食品產業的永續生產解決方案。\n\n本次入選 Sifted Future 50 的新創涵蓋多個技術領域，其中法律 AI、醫療臨床輔助工具以及金融科技成為今年榜單的重要亮點。例如排名第四的法國法律 AI 新創 Lexroom、排名第五的法國現金管理新創 Spiko，以及排名第六的英國 AI 醫療助理 Tandem Health，均在各自的領域中取得顯著的融資與業務進展。這些企業的快速崛起，反映出歐洲年輕新創在應對市場需求與技術創新時的靈活性。\n\nSifted 此次排行榜是依據企業在過去幾年的營收複合年成長率（CAGR）進行排序，數據來源涵蓋 Sifted 的市場追蹤數據及 Sifted 250 資料庫。整體而言，今年的榜單不僅突顯了遊戲與 AI 技術在歐洲新創生態系統中的核心地位，也展現出跨國資本對早期高成長企業持續投入的信心。",
+    "link": "https://sifted.eu/articles/the-sifted-future-50-2026/",
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/07145936/grand-games-scaled.jpg",
+    "date": "Tue, 08 Dec 2026 05:00:34 GMT",
+    "category": "Insights",
+    "is_manual": false,
+    "_archive_key": "rss:https://sifted.eu/articles/the-sifted-future-50-2026/",
+    "stable_id": "a-264d320cf0a17ff9e97d",
+    "permalink": "/articles/a-264d320cf0a17ff9e97d.html",
+    "id": 21
+  },
+  {
+    "title": "華沙AI新創 Viktor 獲 1 億美元 B 輪融資，估值達 20 億美元",
+    "summary": "總部位於波蘭華沙的AI新創Viktor宣佈獲得由DST Global領投的1億美元B 輪融資，公司估值達到20億美元。距離其推出旗艦產品僅短短10個月，該公司曾於一年前面臨資金耗盡的困境。",
+    "content": "總部位於波蘭華沙的人工智慧新創公司 Viktor 宣佈完成 1 億美元的 B 輪融資。本輪融資由 DST Global 領投，並獲得 Accel、Balderton、Rot Capital、Almond Spth Investments、Blackpoint Capital 以及 Nvidia 等投資者參與，同時也吸引了 Datadog 創辦人 Pom Le Goff、ScaleAI、Stripe、Mercury Capital、R22 及 Pawel Fornalczyk 等業界人士跟投。此時距離該公司推出旗艦產品僅過去 10 個月，而公司在獲得這筆龐大資金前，於短短一年前甚至曾面臨資金耗盡的邊緣。\n\nViktor 的旗艦產品是一款基於網頁的 AI 代理（AI agent）工具，名為 Sift，旨在協助企業從日常工作流程中自動化處理繁複任務。這項產品於 2024 年 12 月問世，主打能夠執行跨應用程式的自動化操作。執行長兼共同創辦人 Maciej Staniszewski 在談及公司近期的劇烈轉變時指出，在 2024 年時公司曾一度瀕臨倒閉，但隨著產品推出與市場需求的爆發，業務發展取得了戲劇性的突破。\n\n隨著生成式 AI 技術迅速普及並朝向代理化（agentic）方向發展，市場對於能夠實際替人類執行任務的工具需求急遽攀升。Viktor 計劃利用這筆新資金進一步擴展其業務規模，深化技術研發，並招募更多人才以應對日益成長的市場競爭與企業需求。該公司的快速崛起反映出歐洲深科技（deeptech）領域在 AI 代理應用上獲得了資本市場的高度關注與青睞。",
+    "link": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2022,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/07165522/viktor-ai-founders.png",
+    "date": "Mon, 07 Dec 2026 16:55:35 GMT",
+    "category": "Insights",
+    "is_manual": false,
+    "_archive_key": "rss:https://sifted.eu/articles/viktor-ai-startup-funding-round/",
+    "stable_id": "a-2fafeeae915e7c8069c0",
+    "permalink": "/articles/a-2fafeeae915e7c8069c0.html",
+    "id": 22
+  },
+  {
+    "title": "遭控打壓內部告密者，Revolut 強力否認防制洗錢漏洞指控",
+    "summary": "金融科技巨頭 Revolut 近期遭前員工指控，刻意打壓內部針對反洗錢管控缺失提出的疑慮。Revolut 對此發聲明反駁，強調公司極度重視合規與法規遵循，並否認存在任何報復行為。",
+    "content": "數位銀行與金融科技巨頭 Revolut 近期捲入爭議。根據多家歐洲媒體的聯合調查報導指出，曾有前合規部門員工指控，該公司在推動業務成長的過程中，傾向於打壓員工針對其反洗錢（AML）控管缺失所提出的擔憂與警訊。\n\n這些指控的核心在於 Revolut 內部文化是否因過度追求市場擴張，而犧牲了金融犯罪防制措施的嚴謹度。相關爆料者聲稱，公司內部的管理機制不僅未能鼓勵合規意見，反而讓那些質疑公司防制洗錢流程的員工面臨壓力，甚至在反映問題後遭遇職業生涯的不利待遇。這些指控涉及 Revolut 如何處理內部監控系統的警報，以及在面對高風險交易時是否採取了適當的審查流程。\n\n針對上述報導，Revolut 採取了強硬的立場進行否認。公司發言人透過聲明指出，Revolut 對於反洗錢與合規標準設有嚴格的監控體系，並對任何指控予以駁斥。聲明中強調，公司鼓勵員工在發現潛在風險時提出報告，並設有相關通報機制，絕不會針對執行職責的合規人員進行打壓或報復。公司並重申其持續投入大量資源，以確保金融犯罪防制技術與流程符合各營運市場的監管要求。\n\n這並非 Revolut 首次面臨類似的外部審視。事實上，金融科技業者在快速擴張的同時，如何平衡業務增長與嚴格的監管法規，一直是市場高度關注的議題。Revolut 近年來致力於在歐洲及全球市場取得完整金融牌照，而各國監管機構對於其洗錢防制與內部風險管控的要求也日益提高。在此背景下，這類有關內部治理與員工告密機制的調查，往往會對公司的市場聲譽與監管進度產生潛在壓力。\n\n目前該事件的核心分歧在於，前員工的爆料內容與 Revolut 官方的說法完全背道而馳。爆料內容側重於企業文化與內部流程透明度的質疑，而 Revolut 則將這些指控定性為不實指控。截至目前，Revolut 仍持續強調其內控機制的有效性，並表示將繼續與各地監管機構維持透明溝通，以確保各項金融服務運作符合當地法律與審慎監管標準。隨著該調查的進展，外界將持續關注 Revolut 如何在擴張步伐與合規性之間，尋求具說服力的平衡點。",
+    "link": "https://sifted.eu/articles/revolut-money-laundering-report-denies/",
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/09/14213130/revolut-hack-scaled.png",
+    "date": "Mon, 07 Dec 2026 16:17:38 GMT",
+    "category": "Insights",
+    "is_manual": false,
+    "_archive_key": "rss:https://sifted.eu/articles/revolut-money-laundering-report-denies/",
+    "stable_id": "a-ecdd3066518e80f80abd",
+    "permalink": "/articles/a-ecdd3066518e80f80abd.html",
+    "id": 23
+  },
+  {
     "title": "估值曾達億美元！AI 應用開發平台 Anything 宣佈關閉，建議用戶遷移至 Replit",
     "summary": "以自然語言開發應用的新創 Anything 在獲得 1 億美元估值僅一年後宣佈關閉 AI 應用建構器，並建議用戶遷移至競爭對手 Replit。",
     "content": "總部位於舊金山的 AI 應用開發新創 Anything 於近日宣佈，將在其平台達到 1 億美元估值的一年多後，關閉旗下的 AI 應用建構器。該公司在週末透過電子郵件通知用戶，並在網站發布公告，指出將於 12 月 11 日停用應用程式編輯器，並於 2027 年 1 月 4 日終止主機託管服務，屆時運行於該平台上的應用程式將全面下線。\n\n根據 Anything 的規劃，用戶必須在 2027 年 3 月 4 日前匯出或遷移專案，否則其程式碼、資料庫及其他資產將被永久刪除。目前官方已建議用戶將應用程式遷移至競爭對手的「Vibe-coding」平台 Replit，用戶亦可選擇將程式碼、資料庫、資產及密碼以單一 ZIP 檔案匯出，並將域名轉移至其他註冊商。\n\nAnything 在競爭激烈的「Vibe-coding」市場中與 Lovable 和 Replit 等競爭對手並駕齊驅，允許用戶透過日常英語描述來建立應用程式。該新創由 Dhruv Amin 和 Marcus Lowe 創立，去年曾獲得 Footwork、Uncork Capital、Bessemer Venture Partners 及 M13 等投資者的 1,100 萬美元融資，當時估值達到 1,000 萬美元。當時該公司聲稱，在其平台推出後兩週內即達到了 200 萬美元的年度經常性收入規模（revenue run rate），甚至在去年 12 月斥資 200 萬美元收購 Anything.com 域名，作為協助用戶建立應用程式與在線上獲利計劃的一部分。\n\n然而，該公司今年面臨不少波折。年初時，Anything 曾與蘋果公司發生衝突，其應用程式兩度遭到 App Store 下架。經過數月未能解決爭端後，該新創於 4 月公開批評蘋果，並開始探索透過 iMessage 等替代方式讓用戶建構 iPhone 應用程式。隨後在 8 月，Anything 將業務擴展至 Vibe-coding 領域之外，推出了讓用戶建立與部署 AI 代理（AI agents）的平台 Skydive。不過，在 Skydive 於上週稍晚發布的獨立公告中，該平台決定轉向全新方向，並將於 1 月 4 日終止現有平台。Skydive 表示將在 1 月 4 日前退還所有未使用的預付點數，並給予用戶至 3 月 5 日的時間匯出代理，剩餘數據則將於 4 月 4 日永久刪除。\n\nAnything 在給用戶的電子郵件中表示：「我們做出了艱難的決定，將 Anything 推向全新的方向。它將不再是一個 AI 應用程式建構器。」該公司網站曾宣稱擁有 150 萬名建構者社群，但目前尚不清楚促使該新創關閉應用程式建構器及終止 Skydive 現有平台的確切原因，其下一步動向也尚未明朗。包括 Anything 共同創辦人以及投資者 Footwork 和 Bessemer Venture Partners 在內，目前均未對外媒的置評請求作出回應。\n\nAnything 的最新決定，是在印度 Vibe-coding 新創 Rocket 因一輪預定融資破局而宣佈關閉的幾天後做出。不過，與 Rocket 不同的是，Anything 並未透露財務壓力是否為此次關閉的原因之一。在此同時，Replit 與 Emergent 等其他兩家 Vibe-coding 平台近期也開始涉足廣告業務，允許用戶在不離開平台的情況下建立並運行 Google 廣告活動，顯示出 AI 新創正尋求新的營收來源以維持用戶黏著度。",
@@ -326,7 +452,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
     "stable_id": "a-551496a4b62e11278fa1",
     "permalink": "/articles/a-551496a4b62e11278fa1.html",
-    "id": 15
+    "id": 24
   },
   {
     "title": "《週末夜現場》惡搞黃仁勳參議院聽證會 邀請人氣老班底回歸客串",
@@ -340,7 +466,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
     "stable_id": "a-517f2bfb2f497eacaafe",
     "permalink": "/articles/a-517f2bfb2f497eacaafe.html",
-    "id": 16
+    "id": 25
   },
   {
     "title": "美司法部長力挺Nvidia：未見犯罪證據 視其為良好企業公民",
@@ -354,7 +480,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
     "stable_id": "a-4ccd9f87348d7bf05f93",
     "permalink": "/articles/a-4ccd9f87348d7bf05f93.html",
-    "id": 17
+    "id": 26
   },
   {
     "title": "AI 檢測工具 Pangram 執行長坦言系統非萬能：混合文本仍是目前最大挑戰",
@@ -368,7 +494,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
     "stable_id": "a-cf594a4985e3ba958bed",
     "permalink": "/articles/a-cf594a4985e3ba958bed.html",
-    "id": 18
+    "id": 27
   },
   {
     "title": "傳 Tiger Global 考慮折價重注印度金融科技巨頭 BharatPe，估值較巔峰期腰斬",
@@ -382,7 +508,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
     "stable_id": "a-4e0bf7996673901d1f93",
     "permalink": "/articles/a-4e0bf7996673901d1f93.html",
-    "id": 19
+    "id": 28
   },
   {
     "title": "AI法律新創Manifest收購紐約精品律師事務所 開啟美國AI原生律師事務所整併潮",
@@ -396,7 +522,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
     "stable_id": "a-90a92281aaca4d8ef785",
     "permalink": "/articles/a-90a92281aaca4d8ef785.html",
-    "id": 20
+    "id": 29
   },
   {
     "title": "歐洲機器人革命隱憂：新創企業恐被資本密集與緩慢成長的基礎困境拒於門外",
@@ -410,7 +536,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/most-european-startups-will-be-locked-out-of-the-robotics-revolution/",
     "stable_id": "a-686e064de4b9d0d2b018",
     "permalink": "/articles/a-686e064de4b9d0d2b018.html",
-    "id": 21
+    "id": 30
   },
   {
     "title": "向《魔戒》致敬的英國新創 Gondor：用機器人重修石造城市",
@@ -424,7 +550,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/gondor-stone-masonry-robot-rebuild-exclusive/",
     "stable_id": "a-271133dc4852069e7bd8",
     "permalink": "/articles/a-271133dc4852069e7bd8.html",
-    "id": 22
+    "id": 31
   },
   {
     "title": "歐洲深科技新創 Suprema 獲 2500 萬歐元種子輪融資，Balderton 與 Vsquared 共同領投",
@@ -438,7 +564,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/suprema-25m-seed-round-balderton/",
     "stable_id": "a-6b21ae0efc37e37a68a0",
     "permalink": "/articles/a-6b21ae0efc37e37a68a0.html",
-    "id": 23
+    "id": 32
   },
   {
     "title": "OpenAI與Anthropic發布聯合聲明：新發現密碼學漏洞非即時威脅",
@@ -452,7 +578,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "stable_id": "a-c76e90ec881e413943e5",
     "permalink": "/articles/a-c76e90ec881e413943e5.html",
-    "id": 24
+    "id": 33
   },
   {
     "title": "YouTube 祭出新規：全面排除「純AI生成」音樂訂閱分潤，防堵侵權並維護真人音樂人權益",
@@ -466,7 +592,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
     "stable_id": "a-62f132a3082adfa30d77",
     "permalink": "/articles/a-62f132a3082adfa30d77.html",
-    "id": 25
+    "id": 34
   },
   {
     "title": "極米推出 Elfin Flip 4K 輕巧三色雷射投影機：主打高畫質與便攜性",
@@ -480,7 +606,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
     "stable_id": "a-7a18b49a0b3e59135232",
     "permalink": "/articles/a-7a18b49a0b3e59135232.html",
-    "id": 26
+    "id": 35
   },
   {
     "title": "獲 Sequoia 與 Index 7500 萬美元注資，新創 Ora 致力為 AI 代理打造「網路準備度」",
@@ -494,7 +620,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
     "stable_id": "a-7738e66da252da8f7f5c",
     "permalink": "/articles/a-7738e66da252da8f7f5c.html",
-    "id": 27
+    "id": 36
   },
   {
     "title": "AI 數據新創 Eon 完成 2.5 億美元融資，估值在一年內飆升至 70 億美元",
@@ -508,7 +634,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
     "stable_id": "a-513e488e713dc7d90e30",
     "permalink": "/articles/a-513e488e713dc7d90e30.html",
-    "id": 28
+    "id": 37
   },
   {
     "title": "獲 a16z 領投 1250 萬美元資金，新創 Pure 打造現代化貴金屬交易平台",
@@ -522,7 +648,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
     "stable_id": "a-664f8067387a658ceb56",
     "permalink": "/articles/a-664f8067387a658ceb56.html",
-    "id": 29
+    "id": 38
   },
   {
     "title": "生技與AI交會點迎來投資熱潮：早期創投看好跨界動能與大藥廠FOMO心態",
@@ -536,7 +662,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/whats-next-in-biotech-and-why-investors-are-coming-back/",
     "stable_id": "a-3bbf125932df0b1acbe8",
     "permalink": "/articles/a-3bbf125932df0b1acbe8.html",
-    "id": 30
+    "id": 39
   },
   {
     "title": "歐洲各大城市求職熱度調查：巴黎最受矚目雇主由 Pigment 奪下",
@@ -550,7 +676,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/most-in-demand-startups-2026/",
     "stable_id": "a-9915a49a8a83a4aef4b4",
     "permalink": "/articles/a-9915a49a8a83a4aef4b4.html",
-    "id": 31
+    "id": 40
   },
   {
     "title": "柏林創投 Planet A 完成 2 億歐元第二號基金募集，擴大投資深科技與氣候技術",
@@ -564,7 +690,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/planet-a-second-fund-200m/",
     "stable_id": "a-101e6e0508a740a64e2a",
     "permalink": "/articles/a-101e6e0508a740a64e2a.html",
-    "id": 32
+    "id": 41
   },
   {
     "title": "Nvidia 延遲提交財報並坦承內部管理疏失，執行長黃仁勳等人遭調查",
@@ -578,7 +704,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
     "stable_id": "a-012ddcc5920d4eb7f6a5",
     "permalink": "/articles/a-012ddcc5920d4eb7f6a5.html",
-    "id": 33
+    "id": 42
   },
   {
     "title": "OpenAI 年化營收傳維持 50 森美元，新旗艦模型發布初期成長動能暫緩",
@@ -592,7 +718,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "stable_id": "a-d4208c06bb9264ed8cea",
     "permalink": "/articles/a-d4208c06bb9264ed8cea.html",
-    "id": 34
+    "id": 43
   },
   {
     "title": "2014年爆紅單字通訊軟體 Yo 復活！升級端對端加密與開源架構重新上架",
@@ -606,7 +732,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
     "stable_id": "a-4ce89929b2681f0a4a28",
     "permalink": "/articles/a-4ce89929b2681f0a4a28.html",
-    "id": 35
+    "id": 44
   },
   {
     "title": "終結稅務疑慮：印度修訂海外投資稅務規則，明確化外資抵稅資格",
@@ -620,7 +746,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
     "stable_id": "a-76a5c49426ba9d90018d",
     "permalink": "/articles/a-76a5c49426ba9d90018d.html",
-    "id": 36
+    "id": 45
   },
   {
     "title": "印度政府主導 Soket AI 2,700 萬美元種子輪融資，推動主權 AI 發展",
@@ -634,7 +760,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
     "stable_id": "a-ded54192fc69a35f4faa",
     "permalink": "/articles/a-ded54192fc69a35f4faa.html",
-    "id": 37
+    "id": 46
   },
   {
     "title": "前以色列軍官創辦 Caelus Space，運用 AI 與衛星影像從太空中預測建物與橋樑結構損害",
@@ -648,7 +774,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
     "stable_id": "a-1af5a71b8ce0434f5492",
     "permalink": "/articles/a-1af5a71b8ce0434f5492.html",
-    "id": 38
+    "id": 47
   },
   {
     "title": "倫敦知名創投 Dawn Capital 據傳取消新基金募集計劃，將迎來人員異動",
@@ -662,7 +788,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/",
     "stable_id": "a-bdaa8f02fea4b7d816df",
     "permalink": "/articles/a-bdaa8f02fea4b7d816df.html",
-    "id": 39
+    "id": 48
   },
   {
     "title": "英國AI軟體收購巨頭Aries Global完成5億美元融資，正積極進軍美國市場並聚焦資安",
@@ -676,132 +802,6 @@
     "_archive_key": "rss:https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
     "stable_id": "a-fd38db09165db9548114",
     "permalink": "/articles/a-fd38db09165db9548114.html",
-    "id": 40
-  },
-  {
-    "title": "資安新創調查：逾 70 家英國 FCA 授權創投面臨電郵偽造風險",
-    "summary": "英國資安新創 Falkin 最新研究指出，超過 70 家獲 FCA 授權的創投公司容易遭受電郵偽造攻擊，且業界對此風險普遍缺乏防備。",
-    "content": "根據英國倫敦資安新創 Falkin 的最新研究顯示，超過 70 家獲得英國金融行為監理總署（FCA）授權的創投公司，正面臨電子郵件偽造（email spoofing）攻擊的潛在風險。隨著網路攻擊事件日益頻繁，這項調查再次引發英國創投產業對通訊安全的高度關注。\n\nFalkin 共同創辦人 Maya Dharampal-Hornby 指出，在調查涵蓋的 FCA 授權創投機構中，有近半數（42.3%）未能實施完善的電子郵件身份驗證標準。具體而言，在分析的 594 家公司中，有 245 家採用了基礎的 DMARC（Domain-based Message Authentication, Reporting, and Conformance）防護機制，但在其中僅有 62% 的設定達到嚴格的拒絕（reject）或隔離（quarantine）標準，其餘則停留在較為鬆散的監控模式。\n\n研究進一步針對不同發展階段的創投機構進行分析，發現早期或規模較小的基金在資安防護上往往更為薄弱。在分析樣本中，擁有種子輪或天使輪投資組合的 70 家機構裡，僅有 42% 實施了嚴格的 DMARC 標準；而在中後期階段的機構中，該比例也僅有 66%。Falkin 的分析顯示，部分創投機構在應對複雜網路威脅時，往往未能落實完整的防護協議，導致攻擊者有機可乘。\n\nFalkin 的檢測工具主要評估網域是否正確配置 SPF（Sender Policy Framework）、DKIM（DomainKeys Identified Mail）以及 DMARC 等標準協定。然而，研究亦指出，即便機構已部署 DMARC，若設定不當或未升級至嚴格模式，仍無法有效攔截惡意郵件。隨著網路釣魚與詐騙手法不斷演變，資安專家強調，落實完善的電郵驗證機制已成為金融與創投產業當務之急的防禦措施。",
-    "link": "https://sifted.eu/articles/vc-firms-email-spoofing/",
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/02171535/cybersecurity-story-scaled.png",
-    "date": "Thu, 03 Dec 2026 05:00:06 GMT",
-    "category": "Insights",
-    "is_manual": false,
-    "_archive_key": "rss:https://sifted.eu/articles/vc-firms-email-spoofing/",
-    "stable_id": "a-5cb7d4d00d8086114d03",
-    "permalink": "/articles/a-5cb7d4d00d8086114d03.html",
-    "id": 41
-  },
-  {
-    "title": "立陶宛舊紡織廠華麗變身，Tech Zity Vilnius 企圖打造歐洲最大科技園區",
-    "summary": "立陶宛維爾紐斯前紡織廠改造而成的 Tech Zity Vilnius 正式啟用前兩棟建築，未來擴建後規模有望超越巴黎 Station F。",
-    "content": "立陶宛首都維爾紐斯迎來一座規模龐大的全新科技園區 Tech Zity Vilnius，其目標直指歐洲最大科技園區。該園區近日正式啟用前兩棟建築，選址為一座歷史悠久的舊紡織廠，此轉變反映出立陶宛新創生態系正蓬勃發展，且當地企業對於成長空間的需求日益殷切。\n\n近年立陶宛新創表現亮眼，例如二手交易市集 Vinted 據傳正以 173 億美元估值洽談新一輪融資，其前營運長 Mantas Mikuckas 的投資載體更持有該新科技園區的多數股權。Tech Zity Vilnius 地理位置優越，距離 Vinted 總部以及孕育出獨角獸 Nord Security 和 Oxylabs 的 Cyber City 僅步行之遙。在創辦人 Darius Zakaitis 的帶領下，第一階段工程幾近完工，涵蓋超過 16,000 平方英尺；未來透過後續擴建，總面積將超過 592,000 平方英尺，若計劃順利實現，其規模將超越位於巴黎的 Station F。\n\n隨著當地新創生態系趨於成熟，市場對私有辦公室的需求隨之增加，促使 Tech Zity 調整自 2003 年公布計畫以來的初衷，淡化了最初對共同工作空間（coworking）的側重。目前園區的主力租戶為汽車零件二手交易市集 Ovoko，同時也進駐了針對早期創業者的 basedHQ，以及預計於 2027 年 9 月讓 Erudito Lyceum 11 和 12 年級學生前來上課的教育空間。\n\n在建築工法上，團隊並未選擇砍掉重練，而是盡可能在翻新過程中重複利用舊有材料。例如園區內的活動場地三星會議中心（Samsung Conference Center），便保留了無柱的主禮堂與裸露的歷史木造天花板。據推廣單位表示，園區目前幾近滿租，留給規模化新創（scaleups）的私有辦公空間所剩無幾。\n\nTech Zity Vilnius 在啟用初期舉辦了結合當地社區的聖誕市集，嘗試建立與周邊居民的連結。巴西薩爾卡索創新園區 Onovolab 共同創辦人 Anderson Criativo 指出，轉化舊紡織廠空間的一大挑戰在於推動在地參與，讓社區與城市將該空間視為共同的驕傲。Onovolab 過去也曾採取類似的翻新模式。\n\n在財務與投資方面，該項目預計總投資額為 1.35 億美元，目前隨著前兩棟建築的落成，已投入約 6,400 萬美元，且根據官方新聞稿，整個項目的後續資金已全數到位。",
-    "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182",
-    "date": "Fri, 04 Dec 2026 08:50:43 +0000",
-    "category": "Pulse",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-    "stable_id": "a-fbb8eb064a5f3800dce9",
-    "permalink": "/articles/a-fbb8eb064a5f3800dce9.html",
-    "id": 42
-  },
-  {
-    "title": "老牌資產管理巨頭 T. Rowe Price 首次設立專屬基金，募資 8.8 億美元押注後期新創",
-    "summary": "擁有 89 年歷史的資產管理公司 T. Rowe Price 成功募集約 8.8 億美元，設立首檔專門投資後期私人企業的基金，鎖定即將 IPO 的巨型新創。",
-    "content": "擁有 89 年歷史、以共同基金聞名的老牌資產管理公司 T. Rowe Price 宣布，旗下首檔專注於後期私人企業投資的「私人機會基金」（Private Opportunities Fund）已成功募集約 8.8 億美元資金，資金來源涵蓋全球客戶。\n\n事實上，涉足新創投資對這家總部位於巴爾的摩的資產管理公司而言並非新鮮事。T. Rowe Price 早在 2007 年便開始直接投資私人企業，至今已向 321 家公司投入總計 28.2 億美元。回顧過去，該公司曾在基金經理人亨利・艾倫博根（Henry Ellenbogen）的帶領下，率先推動共同基金參與新創投資，直到他在 2019 年離職並創辦 Durable Capital Partners。\n\n為了掌舵這檔全新的專屬基金，T. Rowe Price 在 2021 年延攬了曾任投資銀行家與 Greenspring Associates 高層的大衛・迪皮特羅（David DiPietro）來領導私募股權業務。他將與曾任職於安大略教師退休金計畫的艾瑪・諾徹（Emma Norchet）以及紅杉資本全球股票前成員克里斯・葛拉夫（Chris Graff）一同進入新投資委員會。\n\n在投資組合的配置方面，該基金目前鎖定的重量級持股包含人工智慧巨頭 Anthropic、數據分析公司 Databricks、金融科技公司 Revolut 以及太空製造企業 K2 Space。T. Rowe Price 表示，該基金的策略是維持高度集中的投資組合，並將焦點放在預計在兩到四年內進行首次公開募股（IPO）或被收購的成熟新創企業。",
-    "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
-    "date": "Fri, 04 Dec 2026 00:38:56 +0000",
-    "category": "Pulse",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-    "stable_id": "a-58a67a021dbff09a9b5c",
-    "permalink": "/articles/a-58a67a021dbff09a9b5c.html",
-    "id": 43
-  },
-  {
-    "title": "Nvidia 執行長黃仁勳出席參議院聽證會 晶片走私與國安疑慮成焦點",
-    "summary": "Nvidia 執行長黃仁勳赴參議院出席聽證會，面臨兩黨議員針對晶片走私中國、與川普關係及個人情感糾葛的嚴厲質詢，其誠信與出口管制立場備受考驗。",
-    "content": "Nvidia 執行長黃仁勳於週四出席參議院銀行、住房與城市事務委員會聽證會，面對跨黨派議員針對國家安全與企業營利平衡的嚴厲質詢，現場氣氛緊張。這場歷時三小時的聽證會聚焦於 Nvidia 晶片是否透過走私、第三國中介機構或遠端運算等方式流入中國，並深入檢視黃仁勳與美國總統唐納·川普的關係及其個人證詞的可信度。這也是黃仁勳本週第二度出席國會聽證，此前他已於週二接受眾議院外交事務委員會及中國問題特別委員會長達近 12 小時的質詢。\n\n在晶片走私議題上，黃仁勳承認中國確實存在晶片走私現象，但否認 Nvidia 蓄意銷售給可能轉移晶片的客戶。他解釋晶片生態系統極為複雜，追蹤最終使用者相當困難，並表示樂意與美國政府合作解決此問題。不過，議員質疑 Nvidia 對下游客戶的審查是否足夠。近期彭博社報導指出，強大的 Nvidia Blackwell 晶片出現在與 Megaspeed 相關聯的中國設施內。黃仁勳說明了 Megaspeed 於 2025 年 6 月被列入 Nvidia 禁售名單的原因，指出該公司曾對部分箱體檢查有所抗拒，因此公司首席法律顧問 Tim Teter 將其列入禁售名單。黃仁勳同時表示，Nvidia 將透過增設合規與情資職位、董事會監督委員會、加強資安措施及推出 Fleet Intelligence 技術來強化追蹤。\n\n聽證會期間，多位議員對黃仁勳的誠信與先前言論提出質疑。內布拉斯加州共和黨參議員 Pete Ricketts 批評黃仁勳在 Megaspeed 於 2025 年 5 月受調查時否認走私存在，隨後卻在週一承認相關報導，並直言對其說法不予信任。此外，對於出口管制與對中銷售政策，黃仁勳也未能給出直接答覆，僅表示若美國政府制定相關政策，Nvidia 將會遵循，並支持前代技術進行全球競爭。印第安納州共和黨參議員 Jim Banks 則指控 Nvidia 砸下數百萬美元遊說反對其 GAIN AI 法案。\n\n除了商業與法規爭議，黃仁勳與總統川普的關係及個人私生活也成為焦點。議員質疑 Nvidia 對川普舞廳的 2500 萬美元捐款以及總統對該公司的投資，黃仁勳對此否認個人利益交換。聽證會後，《紐約時報》報導指出川普表示將允許共和黨人自由調查黃仁勳與 Nvidia，若有新資訊將撤回支持。同時，黃仁勳首次證實與前 Megaspeed 執行長 Alice Huang 於 2024 年下半年至 2026 年初交往，但他強調不認為對方是中國情報人員，且基於律師建議未向政府或公司董事會報告該關係，並在 Alice Huang 離職後否決了其加入 Nvidia 的職位面試。\n\n聽證會最後，委員會授權對商務部長 Howard Lutnick 發出傳票，要求其於 12 月 17 日出席聽證，而 Lutnick 隨後也在社群平台 X 上表示將按時出席。",
-    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
-    "date": "Fri, 04 Dec 2026 00:35:52 +0000",
-    "category": "Pulse",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "stable_id": "a-ebb636e040ee45cff90e",
-    "permalink": "/articles/a-ebb636e040ee45cff90e.html",
-    "id": 44
-  },
-  {
-    "title": "AI 推論新創 Baseten 完成 30 億美元 G 輪融資 估值飆升至 300 億美元",
-    "summary": "AI 推論基礎設施新創 Baseten 在短短六個月內再度完成巨額融資，以最高 300 億美元估值募得 30 億美元，反映市場對 AI 運行與管理工具的強烈需求。",
-    "content": "人工智慧推論新創 Baseten 宣佈完成 30 億美元的 G 輪融資。此輪融資分為兩個階段進行，分別對應 260 億美元與 300 億美元的估值，並由 Sands Capital 與 Altimeter Capital 共同領投。\n\n這筆最新資金距離該公司今年 6 月完成的 15 億美元融資僅隔六個月。當時該輪融資同樣分為兩階段，估值分別為 110 億美元與 130 億美元，並由 Altimeter Capital 領投，參與投資者還包括 Conviction、Spark Capital、Sands Capital 及 Wellington Management。\n\n針對投資人展現出強烈的熱情，Baseten 指出其年度經常性收入（ARR）已呈現三倍成長。該公司所處的 AI 推論基礎設施市場目前備受關注，這類技術涵蓋了維持 AI 模型持續運行所需的各項軟體與架構。\n\nBaseten 提供多種工具，協助企業管理多個 AI 模型的應用，涵蓋前沿模型與開源權重模型。其產品陣容包含 AI 閘道器（Gateway）、安全防護欄（Guardrails）以及用於代理程式的沙盒環境等。此外，該公司亦將業務拓展至 AI 訓練領域，推出名為 Loops 的產品，協助企業運用自身資料進行開源權重模型的後訓練（post-train）並遞迴優化。其主要知名客戶包含 Canva、Cognition、Coinbase、Datadog 及 HubSpot。\n\n除了領投機構外，此輪融資的投資人陣容還包括 Battery Ventures、BOND、CapitalG、Conviction、D. E. Shaw Ventures、General Atlantic、Greylock、IVP、Nvidia、Sapphire Ventures、Sound Ventures、South Park Commons 及 01A 等多家創投與企業。",
-    "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-    "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
-    "date": "Thu, 03 Dec 2026 23:49:46 +0000",
-    "category": "Ecosystem",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-    "stable_id": "a-49b46dfa98a29f39389a",
-    "permalink": "/articles/a-49b46dfa98a29f39389a.html",
-    "id": 45
-  },
-  {
-    "title": "印度航太新創 Astrobase 完成 7500 萬美元 A 輪融資，目標打造 SpaceX 風格可回收火箭",
-    "summary": "印度航太新創 Astrobase 完成 7500 萬美元 A 輪融資，將開發採用全流量分級燃燒循環技術的「Everest」引擎，力拼 2029 年實現首次軌道發射，挑戰全球商用火箭發射市場。",
-    "content": "印度航太新創公司 Astrobase 近日宣佈完成 7500 萬美元的 A 輪股權融資，使其兩年來的累計股權募資總額達到 8400 萬美元。本輪投資由紅杉資本（Sequoia Capital）拆分出的創投機構 Peak XV Partners 領投，參與投資的還包括阿布達比投資局（ADIA）的子公司，以及印度的 Stargazer Fund 和 All In Capital。據悉，此輪融資後，該公司的估值已接近 5 億美元。\n\nAstrobase 由印度加密貨幣交易所 CoinDCX 的共同創辦人 Neeraj Khandelwal 與前印度太空研究組織（ISRO）火箭推進科學家 Devakumar Thammisetty 於 2024 年共同成立。該公司總部位於班加羅爾，目前正致力於開發中型可回收火箭，旨在將衛星與其他有效載荷送入軌道。公司已在班加羅爾機場附近獲得 10 英畝的製造基地，並在南部的安得拉邦擴展其占地 360 英畝的引擎測試設施。\n\n在技術層面上，Astrobase 的核心產品為代號「Everest」的低溫火箭引擎，其推力達 800 千牛頓，使用液氧與甲烷作為推進劑。該引擎採用全流量分級燃燒循環（full-flow staged combustion），這是一種與 SpaceX「猛禽」（Raptor）引擎相同的複雜推進技術。透過將推進劑分別導入預燃室與渦輪，該設計能顯著提升引擎效率與耐用性，以滿足火箭重複飛行需求。據統計，該引擎約 80% 的零件採用 3D 列印技術，且多數組件由公司內部製造。\n\n根據計畫，Astrobase 的首款火箭將以不鏽鋼作為主要結構材料，其設計目標是達成單一載具執行超過 60 次飛行任務。在捨棄回收的第一級配置下，該火箭可將約 8 公噸的載荷送入近地軌道；若進行第一級回收，載荷能力則降至 3 公噸。該火箭第一級預計搭載四具 Everest 引擎，第二級則搭載一具。儘管 Astrobase 目前已完成單一引擎組件及大型子系統的測試，但尚未進行完整的整合引擎熱火測試，預計相關里程碑將在未來幾個月內達成。\n\n隨著印度政府近年積極開放太空產業，已有約 440 家太空新創公司如雨後春筍般湧現，Astrobase 便是其中之一。儘管市場競爭激烈，包含美國的 Stoke Space 及同城的 EtherealX 等公司皆在開發可回收發射載具，但 Peak XV Partners 的常務董事 GV Ravishankar 指出，憑藉印度既有的航太工程人才優勢，其開發成本預期可大幅低於其他地區。\n\n目前，Astrobase 員工約有 150 人，並預計在未來幾個月內將人力擴增至 300 人，同時將年產能從現有的 5 至 7 具引擎提升至 2029 年的約 50 具。儘管尚未簽署任何發射客戶，Astrobase 表示已收到市場興趣，並計劃在完成全規模引擎測試及取得發射場地後，再正式開啟訂單預約。公司預計本次資金足以支撐至 2029 年的首次軌道發射，但也不排除在達成該目標前進行更多募資的可能性。",
-    "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800",
-    "date": "Mon, 30 Nov 2026 00:00:00 +0000",
-    "category": "Ecosystem",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-    "stable_id": "a-a8c64414b4a6d552e93c",
-    "permalink": "/articles/a-a8c64414b4a6d552e93c.html",
-    "id": 46
-  },
-  {
-    "title": "從智慧隱形眼鏡到智慧繃帶：新創團隊正將科技帶向貼近人體的下一波前端",
-    "summary": "兩家新創公司 Xpanceo 與 Grapheal 在杜拜未來周探討穿戴式科技新趨勢，展示直接貼近人體眼部與皮膚的智慧隱形眼鏡與生醫感測繃帶技術。",
-    "content": "隨著智慧眼鏡與智慧戒指等穿戴式裝置逐漸普及，穿戴式健康科技正朝著更貼近人體表面的方向發展。在近期舉行的杜拜未來周（Dubai Future Week）小組討論中，兩家新創公司分享了他們對未來人體介質化的願景，展示將電子技術直接帶到人類眼睛與皮膚上的創新技術。\n\n總部位於杜拜的智慧鏡片開發商 Xpanceo，正致力於打造整合多項功能的智慧隱形眼鏡。Xpanceo 創辦人兼技術長 Valentyn Volkov 表示，公司計劃於 2027 年初發表首個完整整合的實體原型，結合眼內影像顯示、連線能力、電力系統與健康監測等核心功能。在發表會上，創辦人更預計將首次親自於舞台上現場佩戴並即時展示其功能，這將是智慧隱形眼鏡發展的重要里程碑。\n\n針對市面上已有智慧手錶、戒指及擴增實境（AR）眼鏡等裝置，為何仍需開發直接與眼部介接科技的問題，Volkov 指出，現今的數位體驗呈現碎片化，各種裝置僅服務特定目的，迫使使用者在智慧型手機與多重穿戴介面間切換，無形中增加了複雜性。Xpanceo 希望將這些功能整合至直接位於眼睛上的單一介面。\n\n另一方面，源自法國格勒諾布爾學術界的深科技新創公司 Grapheal，則開發了一款採用石墨烯基底生醫感測器的智慧繃帶。Grapheal 執行長暨共同創辦人 Vincent Bouchiat 表示，科技需要再跨出一步，透過直接接觸身體的材料來捕捉並將生化資訊數位化，再傳輸至外部裝置。\n\nBouchiat 指出，該公司的智慧繃帶技術可用於監測糖尿病及術後傷口，特別是糖尿病護理中棘手的足部潰瘍問題。這類潰瘍可能需要超過六個月才能癒合，嚴重時甚至導致截肢。過去護理師通常每兩天需更換一次繃帶，卻缺乏感染發展的即時資訊，而不必要的敷料更換反而會干擾癒合過程。Grapheal 提出的方案是透過近場通訊（NFC）運作的繃帶，能記錄傷口的 pH 值、溫度及感染初期徵兆，並在不掀開繃帶的情況下將狀態傳送至護理師或病患的手機，實現遠端監測與早期感染偵測。\n\n除了醫療用途，Grapheal 的技術也具備其他潛在應用，包括化妝品與護膚零售中的皮膚評估，以及針對跑者與運動員的汗水分析。同時，該公司也正積極探索波斯灣地區的製造機會，計畫在當地建立生產設施，其石墨烯材料係直接取自天然氣，無需依賴關鍵原物料。\n\n在隱形眼鏡的市場潛力方面，全球已有超過 1.4 千萬人將隱形眼鏡應用於視力矯正與美容。Xpanceo 將現有隱形眼鏡佩戴者視為其智慧鏡片的潛在早期市場。未來的應用範圍涵蓋支付與門禁控制的生物特徵驗證、免持資訊顯示，以及在運動中顯示心率、水分與疲勞程度等數據。此外，該公司也正開發不需侵入性程序即可持續監測淚液中生物標記的技術，其中的葡萄糖監測應用有望簡化糖尿病患者的日常管理。\n\n技術長 Volkov 指出，該公司已展示超過 28 個運作中的原型，涵蓋 AR 顯示器、生醫感測及整合電力系統。Xpanceo 在完成 2023 年融資後，於 2025 年透過 2.5 億美元的 A 輪募資獲得 13.5 億美元估值，晉升為獨角獸企業。業界過去雖有 Mojo Vision、InWith、Innovega、Sensimed 等公司，以及嬌生視力健（Johnson & Johnson Vision）、愛爾康（Alcon）與 Google/Verily 等大廠探索智慧或 AR 隱形眼鏡，但 Xpanceo 的企圖心在於將 AR、健康監測與其他數位功能整合至單一鏡片中，作為計算介面。\n\n依照時程規劃，這家總部位於杜拜的新創公司計畫於 2027 年底擴大製造規模，並於 2028 年在多個產業展開 B 企業對企業的概念驗證部署，預期在 2029 年至 2030 年間完成產品設計，並準備向美國食品藥物管理局（FDA）與聯邦通信委員會（FCC）提交法規審查申請。\n\n這兩家新創公司正致力於開發足夠薄且具備彈性、能直接貼附於人體的電子裝置，不過大眾是否願意接受如此貼近身體的科技，目前仍是一個未解的問題。",
-    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
-    "date": "Sun, 29 Nov 2026 21:54:57 +0000",
-    "category": "Ecosystem",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "stable_id": "a-4d350bcfafc736acd286",
-    "permalink": "/articles/a-4d350bcfafc736acd286.html",
-    "id": 47
-  },
-  {
-    "title": "歐洲 AI 新創頻獲天價種子輪融資，市場能否承受「Neolabs」熱潮？",
-    "summary": "歐洲 AI 新創公司近年頻獲巨額種子輪融資，引發市場對高估值與回報潛力的討論，創投界正密切關注這波熱潮能否持續。",
-    "content": "近年來，歐洲人工智慧領域出現了一批被稱為「neolabs」的新創公司，這些企業在早期種子輪融資階段便獲得了極為龐大的資金注入。然而，隨著大量資本湧入這些早期實驗室，市場也開始浮現質疑的聲音，探討這樣的投資規模與市場熱度究竟能否長期維持。\n\n在最新一集的 Podcast 節目中，Benevolent Capital 的 Chris Corbishley 與主持人 Freya Pratty 深入探討了歐洲 AI 產業的這項現象。近年歐洲不乏備受矚目的早期 AI 企業，例如曾獲得大型種子輪融資的 Ineffable Intelligence、Odyssey，以及由前 DeepMind 與 Meta 科學家加入、並獲得歐盟國防創新基金（NATO Innovation Fund）支援的 Devotion AI 等。這些新創往往在產品尚未完全成熟的階段，就能吸引創投巨資，甚至在單一輪次中籌集高達數千萬美元的資金。\n\n隨著巨額資金不斷湧入，投資人與產業觀察家開始檢視這些 neolabs 的實際發展狀況。外界的核心疑問在於，這些早期實驗室能否交出符合巨額融資期待的商業成果，抑或市場正處於過度炒作的泡沫之中。隨著歐洲創投市場對深科技（deeptech）及 AI 領域的投注日益增加，這些企業未來的發展軌跡，將成為評估歐洲整體 AI 競爭力與資本效率的重要指標。",
-    "link": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=1080,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/04084222/Freya-Anne-image-4.png",
-    "date": "Fri, 04 Dec 2026 08:45:57 GMT",
-    "category": "Insights",
-    "is_manual": false,
-    "_archive_key": "rss:https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
-    "stable_id": "a-e86bd22524222cd44135",
-    "permalink": "/articles/a-e86bd22524222cd44135.html",
-    "id": 48
-  },
-  {
-    "title": "VC 鎖定 13 家網路安全新創：應對 AI 風險與加密需求激增",
-    "summary": "鑑於近期大規模駭客攻擊頻傳及技術廠商對加密標準的呼籲，創投界選出 13 家值得關注的網路安全新創，涵蓋 AI 防護、雲端安全及敏感資料保護等關鍵領域，以滿足市場對防禦能力不斷提升的需求。",
-    "content": "隨著美國科技巨頭對於強化加密措施的呼聲日益高漲，加上近期一系列備受矚目的駭客事件，網路安全產業正面臨前所未有的需求成長。企業為了抵禦網路攻擊及確保敏感資訊安全，對創新的防禦方案展現出強烈興趣。根據創投界的觀察，網路安全領域不僅是資本挹注的焦點，更是當前技術基礎設施建設中的核心地帶。\n\n創投機構近期篩選出 13 家值得密切關注的網路安全新創公司。這些公司在技術實踐上各具特色，旨在回應數位威脅演變帶來的挑戰。例如，總部位於法國的 Filigran，專注於威脅情報與風險管理，協助企業組織在面對複雜環境時提升防禦策略。同樣來自歐洲的 Qovery 則在雲端配置管理領域提供技術支援，降低環境設置錯誤帶來的風險。此外，針對 AI 應用引發的資安疑慮，亦有多家新創提出具體解決方案。像是位於以色列的 Prompt Security，致力於開發防禦生成式 AI 應用中潛在漏洞與資料外洩的技術，以應對大語言模型（LLM）普及後所衍生的新型攻擊路徑。\n\n在資料隱私與合規性方面，多家新創亦展示了針對性的防禦模型。例如總部設於倫敦的 Guardara，專注於透過自動化測試提升應用程式的安全性，以應對日益嚴苛的產業合規標準。而專注於雲端原生的安全平台如 CloudDefense.AI，則透過整合各類安全工具，提供企業跨平台的統一監控體驗。這類解決方案反映了市場對於「端到端」防禦機制的渴求，特別是在遠端工作模式與混合雲架構成為常態的背景下，傳統邊界防禦已不足以應對分散式的資安攻擊。\n\n值得留意的是，這些新創公司的技術重點多聚焦於減輕人為因素與自動化漏洞偵測。隨著人工智慧技術被廣泛應用於惡意攻擊，網路安全領域的競賽已演變為 AI 對抗 AI 的型態。投資人指出，許多新創公司正利用機器學習演算法，在威脅發生前進行預測與隔離，減少對於人工安全監控的依賴。然而，市場的需求仍具備高度變動性，新創企業需在快速迭代的資安威脅下，持續優化其技術底層以維持市場競爭力。\n\n這 13 家被創投點名的新創，代表了目前產業中對抗網路威脅的多元路徑。從針對特定硬體架構的安全性優化，到解決企業軟體供應鏈安全的問題，這些技術開發方向均顯示出網路安全已不僅是傳統的防毒或防火牆部署，而是向更底層的系統架構安全與動態威脅情資整合。對於這些企業而言，如何在滿足嚴格監管標準的同時，保持技術解決方案的靈活性，將成為其未來擴展市場規模的關鍵課題。",
-    "link": "https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/",
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=1086,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/03174218/Ornella-Krief.png",
-    "date": "Fri, 04 Dec 2026 05:00:18 GMT",
-    "category": "Insights",
-    "is_manual": false,
-    "_archive_key": "rss:https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/",
-    "stable_id": "a-831ea743ded65f543467",
-    "permalink": "/articles/a-831ea743ded65f543467.html",
     "id": 49
   }
 ]
