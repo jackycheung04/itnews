@@ -6976,7 +6976,7 @@
     "author": "Thea",
     "source": "Insights 原創",
     "is_manual": true,
-    "is_hidden": false,
+    "is_hidden": true,
     "link": "manual_applied-intuition-150-yuan.json",
     "source_path": "data/insights_manual_articles/applied-intuition-150-yuan.json"
   },
@@ -7126,7 +7126,7 @@
     "author": "Thea",
     "source": "Insights 原創",
     "is_manual": true,
-    "is_hidden": false,
+    "is_hidden": true,
     "link": "manual_insights.json",
     "source_path": "data/insights_manual_articles/insights.json"
   },
