@@ -315,6 +315,132 @@
     "id": 14
   },
   {
+    "title": "AI自主黑客工具氾濫成災：全球資安長面臨前所未見的過勞與防禦危機",
+    "summary": "隨著AI驅動的自主黑客工具與攻擊激增，全球企業與政府的資安長陷入嚴重過勞與資源匱乏，資安防線面臨前所未有的嚴峻考驗。",
+    "content": "過去數月間，第一波由人工智慧驅動的網絡攻擊已正式展開，對全球企業、科技通訊公司、政府機構、退休基金及情報機構造成顯著的服務中斷與資安漏洞。多位來自各產業的資安領導者與資訊安全長（CISO）坦言，面對前所未有的攻擊規模，他們感到筋疲力竭、精神崩潰，壓力甚至已嚴重滲透至個人生活，導致長期失眠與工時無限延長。\n\n這場危機的加劇，源於開源黑客工具的快速擴散。自 Anthropic 於 2025 年 4 月推出首款前沿資安 AI 模型 Mythos 以來，雖然該模型原意是用於協助企業進行系統壓力測試與修補漏洞，但隨之引發的開源模仿浪潮，催生了如 Artex、Cairn 及 Sapper 等免費且易於取得的自主黑客工具。這些工具讓任何人都能快速掃描並利用企業防禦中的簡單漏洞，以犧牲隱蔽性換取速度，直接對登入頁面發動大規模密碼猜測攻擊，令防守方措手不及。\n\n與此同時，防守方卻面臨資源與人力結構的雙重夾擊。私部門在營收創紀錄的同時仍持續進行預算削減與大規模裁員，導致資安人才庫萎縮及專門技術流失。美國政府的網絡安全暨基礎設施安全局（CISA）在過去兩年間也面臨人員裁減與放假，削弱了政府協調應對大規模網絡攻擊的能力。許多大型資安事件應變公司因不堪負荷，甚至開始拒絕接受遭黑客攻擊的受害者委託，迫使受害者轉向更小型的應變公司，同樣面臨資源緊繃的困境。\n\n在管理層級上，資安長往往向技術長或法務長匯報，缺乏直接進入決策核心的權限，導致其防禦權限受限。上週，黑客與勒索軟體團體更在微軟網頁伺服器軟體漏洞公開後數小時內立即發動攻擊，導致美國與法國政府成為首批受害者之一，凸顯修補速度遠不及攻擊速度的現實。\n\n展望未來，資安長普遍認為2027年網絡攻擊的頻率與強度將進一步上升。英國政府網絡安全諮詢單位在年終評估中警告，若企業不改變防禦策略，關鍵系統面臨高級威脅的風險將顯著增加。然而，部分業界人士仍寄望這波前所未有的攻擊浪潮，能最終迫使企業徹底改善資安基礎，將修補漏洞的時間從數月縮短至數小時。",
+    "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+    "date": "Sat, 19 Dec 2026 02:45:00 +0000",
+    "category": "Pulse",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+    "stable_id": "a-b9892782fcce52026c16",
+    "permalink": "/articles/a-b9892782fcce52026c16.html",
+    "id": 15
+  },
+  {
+    "title": "復活恐狼神話破滅？調查揭露 Colossal Biosciences 基因編輯真相",
+    "summary": "知名生技新創 Colossal Biosciences 過去宣稱成功復活恐狼，但《紐約時報》最新調查指出，其專利與基因編輯內容與宣傳不符，引發外界對其實際技術與透明度的質疑。",
+    "content": "備受矚目的生物科技新創公司 Colossal Biosciences 去年曾風光宣佈成功復活已絕種的「恐狼」，這項號稱利用恐狼化石 DNA 對灰狼進行 20 次基因編輯的成就，當時曾引發全球關注。然而，《紐約時報》的一項最新調查指出，這起備受讚譽的「去滅絕」故事正逐漸出現破綻。\n\n根據《紐約時報》透過專利文件深入追查的結果顯示，Colossal 宣稱復活的三隻恐狼中，其中兩隻實際上僅帶有五處基因編輯，且全部來自狗的基因，並未包含任何古老恐狼的 DNA。面對調查結果，Colossal 向媒體表示，其專利並未涵蓋「任何動物身上的全套編輯」；不過，曾擔任該公司高層且為專利共同發明人的 James Kehler 則持相反說法，表示專利確實包含了全套編輯。\n\n至於第三隻恐狼，雖然確實接受了受到恐狼啟發的基因編輯，但它是從一隻雄性個體的細胞複製而來，在子宮內發育為雌性，且出生時伴隨皮膚瘡症。此外，還有另一隻 Colossal 從未公開提及的雌性手足，同樣帶有皮膚瘡症，並在出生後 10 天死亡。這項調查曝光的時機相當敏感，因為就在本月初，該公司才剛發表了兩隻新的「恐狼」幼犬，並宣稱這批幼犬的編輯技術來自與前三隻相同的基因編輯組合，儘管根據《紐約時報》報導，這兩批動物之間其實並不相似。\n\nColossal 堅稱公司並未誤導任何人，並在今年上個月對前高層 James Kehler 提告，指控其涉嫌竊取商業機密。隨後，《紐約時報》也收到了來自 Colossal 委任律師 Alex Spiro 的恐嚇信，而該律師過去曾代理過馬斯克（Elon Musk）與 Jay-Z 等名人。\n\n在推動去滅絕計畫的同時，Colossal 的業務也擴展至其他領域。今年 10 月，該公司旗下擁有權益的獨立平台 Warhound 已成功募資 2,000 萬美元，計畫與國防科技公司 Anduril 合作，透過基因工程培育用於軍事與警用的複製工作犬。Colossal 共同創辦人 Lamm 表示，團隊已針對比利時馬利諾犬和德國牧羊犬等頂尖工作犬種進行細胞採樣與生物庫儲存，未來計畫透過基因編輯改善其健康與壽命，並提升速度、靈敏度或嗅覺等工作表現，打造出全新的犬隻品種。",
+    "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903",
+    "date": "Sat, 19 Dec 2026 01:10:18 +0000",
+    "category": "Pulse",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+    "stable_id": "a-3a2ffac3176e5560e1b2",
+    "permalink": "/articles/a-3a2ffac3176e5560e1b2.html",
+    "id": 16
+  },
+  {
+    "title": "a16z 頂級投資人 Martin Casado：無需恐慌 AI 帶來的資安末日",
+    "summary": "知名創投 Andreessen Horowitz 合夥人 Martin Casado 認為，儘管 AI 助長資安攻擊，但防守方同樣能受惠，整體產業應對能力充足。",
+    "content": "當前科技產業與企業資訊安全長正為了 AI 驅動的網路攻擊疲於奔命，市場甚至充斥著 AI 將引發資安末日的恐慌。然而，知名創投機構 Andreessen Horowitz（a16z）的重量級 AI 投資人 Martin Casado 日前接受訪問時表示，在眾多令他憂心的 AI 議題中，網路安全反而是他最不害怕的領域。\n\nCasado 強調，雖然 AI 讓任何人都有機會成為頂尖駭客，但這項技術同樣也能讓任何人成為世上最好的防守者。他認為從產業角度來看，網路安全的風險其實相當低，且整個產業在應對這類威脅時具備極佳的準備與裝備。\n\n這樣的觀點並非憑空而來。Casado 在轉戰創投界之前，曾任職於美國國防部，專門從事分散式計算系統與網路安全研究。身為電腦科學家的他，不僅開創了軟體定義網路（SDN）這項全新技術類別，曾獲頒 ACM 格蕾絲·莫瑞·霍珀獎，並入選勞倫斯利佛摩國家實驗室的企業家名人堂。正是這段背景，讓他在面對駭客威脅時抱持著「一切都會沒事」的信念。\n\n回顧早期網際網路發展，Casado 指出，當時造成的經濟損失高達數百億美元，且早期網路形同把所有反社會份子變成鄰居，卻未能同時讓防守者普及，呈現不對稱的局勢。他舉 1988 年癱瘓無數大學、醫院、警察局以及 NASA 和勞倫斯利佛摩國家實驗室的莫里斯蠕蟲（Morris Worm）為例，說明新技術發展初期難免遭遇衝擊。\n\n針對近期企業紛紛坦承遭受 AI 駭客攻擊的現象，Casado 將其比喻為「千禧蟲危機（Y2K）」的成長陣痛期。他認為，這類現象類似網際網路發展的早期階段，當好人發現新風險與大量漏洞後，便會透過修補系統來解決問題，系統因此會經歷短暫的停機與陣痛，但最終能讓整體架構變得更好、更安全。\n\n不過，Casado 的樂觀態度主要侷限在計算機與網路安全範疇。對於其他令人擔憂的領域，例如 AI 驅動的生化武器風險，他坦言自己並非專家，因此不予置評。以 Anthropic 為例，該公司旗下的生物實驗室正進行 AI 驅動實驗，並持續與其他實驗室深化合作，但截至 9 月的公開承諾顯示，其實驗過程目前仍有人工介入（human in the loop）。這意味著 AI 目前的運作仍大範圍侷限在電腦端，尚未獨立執行可能帶來實體危險的實驗。\n\n在防禦 AI 攻擊或防止 AI 在電腦系統中失控的議題上，Casado 總結指出，產業已經累積了相當豐富的應對準則與應變手冊，最終將催生出安全層級更高的系統。",
+    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+    "date": "Fri, 18 Dec 2026 23:43:27 +0000",
+    "category": "Pulse",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "stable_id": "a-4cc9a3921b1398903689",
+    "permalink": "/articles/a-4cc9a3921b1398903689.html",
+    "id": 17
+  },
+  {
+    "title": "TechCrunch公布2027年活動藍圖：聚焦全球創新樞紐，重返三藩市迎向Disrupt高峰",
+    "summary": "TechCrunch日前公佈2027年活動行事曆，涵蓋多個主要城市的巡迴論壇與高峰會，最終將於12月在三藩市迎來年度旗艦盛會Disrupt。",
+    "content": "知名科技媒體 TechCrunch 正式公佈 2027 年的完整活動行事曆，宣示全年的科技社群活動將最終匯聚於年度旗艦盛會 Disrupt。新年度的活動版圖擴及多個城市，旨在為全球創辦人、創新者與投資人提供更多交流與對話的機會。\n\n新年度的活動將於 2 月 4 日在加州山景城（Mountain View）的 Google「登月工廠」（Moonshots Factory）總部揭開序幕。屆時，StrictlyVC 將邀請該工廠負責人 Astro Teller 以及三藩市 49 人隊共同擁有人、Facebook 與 YouTube 前首席財務官 Gideon Yu 出席，與灣區的創辦人及投資人展開深入交流。隨後，官方也預計於 5 月 20 日在洛杉磯舉辦另一場與航太公司（Aerospace Corporation）合作的 StrictlyVC 活動。\n\n為了串聯通往 Disrupt 的道路，官方規劃了四場「Road to Disrupt」巡迴活動，旨在協助早期創業團隊解決尋找第一位付費客戶、挑選共同創辦人及評估投資價值等實際痛點。這項巡迴將於 2 月 23 日由紐約市展開，隨後於 2 月 25 日造訪西雅圖，並分別於 5 月 11 日與 5 月 13 日登陸奧斯汀與邁阿密。\n\n針對已度過創業初期、面臨規模化挑戰的團隊，TechCrunch Founder Summit 將於 7 月 14 日重返波士頓。該高峰會專為正處於產品開發與銷售期權衡階段的創辦人設計，探討諸如僱用首位銷售代表對公司資金鏈的影響等營運抉擇。\n\n作為年度重頭戲，TechCrunch Disrupt 預定於 2027 年 12 月 6 日至 8 日再度在三藩市登場，預計吸引數千名創辦人、投資人及新創團隊參與。活動期間將安排主題討論、工作坊以及備受矚目的 Startup Battlefield 創業競賽。\n\n作為 Disrupt 核心環節的 Startup Battlefield 200 競賽，其參賽申請預定於 2027 年春季開放。官方將於 10 月初正式公佈入選的 200 家新創公司，並於 12 月的 Disrupt 現場決選出下一屆的冠軍得主。目前官方已針對 2027 年的 Disrupt 開放候補登記，並持續透過活動電子報更新各場次的講者陣容與售票資訊。",
+    "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800",
+    "date": "Fri, 18 Dec 2026 19:29:10 +0000",
+    "category": "Ecosystem",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+    "stable_id": "a-8fb43275837daf18d9ac",
+    "permalink": "/articles/a-8fb43275837daf18d9ac.html",
+    "id": 18
+  },
+  {
+    "title": "估值百億 AI 新創 Instinct 整合 Google Messages，支援 RCS 串聯雙平台原生訊息",
+    "summary": "AI 助理新創 Instinct 宣布進駐 Google Messages，透過 RCS 技術讓美國 Android 用戶能直接傳訊互動，達成跨 iOS 與 Android 原生訊息應用的完整佈局。",
+    "content": "估值高達 100 億美元的熱門 AI 新創公司 Instinct 於 2026 年 12 月 10 日宣布，其 AI 助理將正式進駐 Google 的 Messages 應用程式，並全面支援更現代化的文字通訊標準 RCS（Rich Communication Services）。這項合作讓 Instinct 得以觸及美國 Android 用戶每日發送超過 10 億則訊息龐大市場，創辦人 Noah Shinn 表示，該功能目前已率先在美國推出，並計畫很快將 RCS 支援擴展至全球。\n\n在此之前，Instinct 的 AI 助理已經支援蘋果的 iMessage、WhatsApp、SMS、Telegram 以及電子郵件。隨著此次與 Google 達成合作，該公司的 AI 助理已成功串聯 iPhone 與 Android 兩大主流行動作業系統的預設訊息應用程式。這項擴展意味著 Instinct 的 AI 助理能夠充分利用 RCS 的各項功能，包括高畫質相片支援、正在輸入狀態提示（typing indicators）以及已讀回條（read receipts），帶來類似 iMessage 的互動體驗。\n\n面對來自 Meta 等對手的競爭——例如 Meta 推出的 300 美元 Muse 相關配件，以及要求用戶下載專屬應用程式的做法——Instinct 採取了不同的發布策略。該公司選擇「將 AI 送達用戶原本就在使用的通訊軟體中」，而非強迫用戶額外下載獨立的 AI 應用程式。不過，根據《彭博社》報導以及 Instinct 隨後更新的公告顯示，該公司目前也在籌備並測試自己的專屬獨立應用程式。\n\nInstinct 指出，無論用戶在不同的訊息應用程式之間如何切換，其帳戶、任務與記憶等個人化體驗都將維持連貫，確保能隨時隨地提供一致的服務。這項功能首波上路後，將持續觀察全球市場的推廣進度與用戶反饋。",
+    "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+    "date": "Thu, 10 Dec 2026 16:39:55 +0000",
+    "category": "Ecosystem",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "stable_id": "a-83fd112678080bce7300",
+    "permalink": "/articles/a-83fd112678080bce7300.html",
+    "id": 19
+  },
+  {
+    "title": "打造告別焦慮的收件匣：AI 郵件新創 Sunflower 正式公開亮相",
+    "summary": "獲 420 万美元種子輪融資的郵件新創 Sunflower 正式公開其 AI 驅動的郵件應用程式，旨在透過智慧分類與互動設計，為用戶提供平靜且高效的收件體驗。",
+    "content": "在人人都可在週末推出應用程式的時代裡，結合人工智慧的電子郵件應用程式 Sunflower 經歷了超過兩年的開發與琢磨，於週四正式向公眾開放下載。這款應用程式旨在打破傳統電子郵件帶來的焦慮感，重新定義智慧且個性化的收件匣體驗。\n\nSunflower 的共同創辦人兼執行長 Bobby Goodlatte 曾在 Facebook 從事產品設計，早期參與過 Facebook Photos，隨後成為天使投資人，投資過 Coinbase 與 Linear 等新創公司。他的共同創辦人包括負責設計的 Michael Brooks Jr. 以及技術長 Lee Adkins，兩人皆曾任職於金融科技公司 Peak Money。該團隊獲得了 420 萬美元的種子輪資金，投資陣容涵蓋 Slow Ventures、Offline Ventures、Accelerator Ventures、Thomson Reuters Ventures、Theory Forge Ventures，以及 Coinbase 營運長 Emilie Choi 等多位知名天使投資人。\n\nGoodlatte 指出，電子郵件預設就是一個令人感到壓力的空間，他們希望從第一天起就打造一個令人感到平靜、甚至享受其中的環境，並以此提供「收件匣歸零」（inbox zero）哲學的可信替代方案。他認為，在促銷郵件與 AI 生成信件氾濫的今天，傳統要求逐一處理信件至歸零的做法已成了一種不可能實現的虛假工作形態。\n\n在介面設計上，Sunflower 並未採用傳統的收件匣結構，而是提供一個名為「Home」的標籤頁。該應用程式會在長時間學習用戶偏好後，僅顯示具關聯性的資訊。這點與 Gmail 的 AI 優先收件匣或 Extra 的智慧分類標籤有相似之處，但 Sunflower 的核心目標是追求平靜的使用體驗，甚至在應用程式內暗藏了一個冥想工具作為彩蛋。\n\n為了實現高效與平靜的平衡，該應用程式內建了名為「Magic Reply」的功能。不同於 Gmail 常見的預寫草稿，Magic Reply 能夠理解用戶的語氣、郵件討論串脈絡以及需要做出的決定。系統會透過多選題引導用戶，接著由內建助理 Sunny 撰寫郵件供用戶修飾或傳送。此外，Sunny 還能協助清理雜亂信件、將郵件轉為待辦事項、摘要冗長的討論串，以及記憶常用資訊以加速回覆。\n\n隱私方面，Sunflower 強調在設計時已將用戶隱私納入考量。Goodlatte 表示，用戶的郵件與日誌絕不會儲存在其伺服器上，且其伺服器已通過滲透測試與安全性稽核。該應用程式會在裝置端執行多項智慧運算，僅將複雜任務交由 Google Gemini 處理。根據其與 Google Cloud 的服務水準協議，Gemini 不會使用這些傳遞的數據進行模型訓練。\n\n目前 Sunflower 僅支援 Gmail 帳號，未來計劃擴展對 Apple 與 Microsoft 郵件服務的支援。團隊也計畫推出專為閱讀電子報設計的新功能，避免它們被當作垃圾郵件丟棄。",
+    "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200",
+    "date": "Thu, 10 Dec 2026 15:20:13 +0000",
+    "category": "Ecosystem",
+    "is_manual": false,
+    "_archive_key": "rss:https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "stable_id": "a-a0b817d67dc4173b5bcc",
+    "permalink": "/articles/a-a0b817d67dc4173b5bcc.html",
+    "id": 20
+  },
+  {
+    "title": "歐洲深科技投資熱潮升溫：Sifted 盤點 2026 年最活躍創投機構",
+    "summary": "隨著歐洲深科技領域融資額在 2026 年大幅成長，Sifted 盤點了過去一年內出手最為頻繁的十大活躍投資機構。",
+    "content": "從國防與太空科技到量子計算和光子學，歐洲的深科技（deeptech）領域正迎來前所未有的熱潮。根據 Sifted 的數據顯示，今年歐洲深科技新創企業在股權融資方面共籌集了 378 億歐元，達到 2025 年同期 15 億歐元的 2.5 倍。\n\n在整體投資環境升溫的背景下，各家創投機構在過去 12 個月中的出手頻率與投資規模也受到市場關注。Sifted 針對歐洲深科技領域的投資活動進行追蹤，整理出 2026 年最為活躍的投資機構名單。其中，法國國家投資銀行 Bpifrance 旗下的深科技基金（Deeptech Investment Fund, FSI）表現突出，在過去一年中完成了 21 筆交易，穩居榜首，單筆投資金額也達到 6840 萬歐元。\n\n緊隨其後的是英國的 Concentric Team，在過去 12 個月中完成了 16 筆交易，投資總額達 5400 萬歐元。其他上榜的知名投資機構還包括 Forward Partners、Speedinvest、Vsquared Ventures、Plural、UVC Partners、Molten Ventures、Klima 以及 Techstars.com 等，這些機構在量子計算、先進材料、AI 應用及綠能科技等次領域皆有顯著佈局。\n\n隨著歐洲深科技生態系統的成熟，各家活躍投資機構在推動早期及成長期新創發展上扮演了關鍵角色。從國防科技到新世代運算，這些創投的資金動向不僅反映了歐洲技術創新的重心轉移，也為整體高科技產業鏈注入了強勁的成長動能。",
+    "link": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=1600,quality=75,fit=cover,format=auto/wp-content/uploads/2023/06/15165445/deeptech-startups-to-watch.jpg",
+    "date": "Fri, 18 Dec 2026 05:00:50 GMT",
+    "category": "Insights",
+    "is_manual": false,
+    "_archive_key": "rss:https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
+    "stable_id": "a-798a80b85132aff5e9cc",
+    "permalink": "/articles/a-798a80b85132aff5e9cc.html",
+    "id": 21
+  },
+  {
+    "title": "2026年歐洲創投迎來強勁復甦：全年湧現55家獨角獸企業",
+    "summary": "歐洲科技舞台在2026年展現強勁動能，全年共誕生55家新獨角獸企業，數量將近去年的兩倍，創下自2021年融資熱潮以來的最高紀錄。",
+    "content": "根據 Sifted 的最新數據統計，歐洲科技生態系統在 2026 年展現出顯著的成長動能。全年共有 55 家新創公司成功晉升為獨角獸企業，這不僅將去年的總數推升至將近兩倍的水準，更創下了自 2021 年市場創投熱潮以來的單年最高紀錄，顯示出歐洲後斯階段投資市場在歷經前期的調整後，已經重新找回強勁的成長步伐。\n\n回顧近年歐洲風險投資市場的脈絡，2025 年被視為歐洲後期投資市場重新站穩腳步的一年，而 2026 年則進一步加速，展現出明確的擴張態勢。這波新晉獨角獸的湧現，涵蓋了多個深科技與機器人等前沿領域，反映出歐洲科技創新企業在資本市場上的活躍度與吸引力正在持續提升。\n\n此次數據由 Sifted 的資深洞察與產品專員 Ruggero Di Spigna 進行追蹤與分析。相關的產業動態也突顯出，隨著資本投入的增加，歐洲各個科技樞紐正逐步透過資金與專業化分工推動市場發展，為整體科技產業鏈注入更多動能。",
+    "link": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
+    "image": "https://content.sifted.eu/wp-content/uploads/2026/05/11164128/aDV9ISdWJ-7kSkSD_image136-e1778518291600.webp",
+    "date": "Fri, 18 Dec 2026 05:00:31 GMT",
+    "category": "Insights",
+    "is_manual": false,
+    "_archive_key": "rss:https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
+    "stable_id": "a-17dd878ca278cfc0ccff",
+    "permalink": "/articles/a-17dd878ca278cfc0ccff.html",
+    "id": 22
+  },
+  {
+    "title": "從瀕臨倒閉到估值20億美元：波蘭AI代理新創Viktor的逆襲之路",
+    "summary": "波蘭AI新創Viktor在經歷資金耗盡危機後，近期成功完成1億美元B輪融資，估值達到20億美元，並引發業界對歐洲AI發展與高估值的討論。",
+    "content": "在2026年之初，總部位於華沙的AI代理新創Viktor曾面臨資金即將耗盡的困境。然而，這家波蘭新創在短短40天內迅速扭轉劣勢，獲得由Accel領投、Balderton與QuantumLight等機構參與的1億美元B輪融資，使公司估值躍升至20億美元。\n\nViktor執行長Fryd Wiatrowski在接受訪問時表示，公司能在大模型時代突圍，關鍵在於專注於企業軟體內部的自動化流程。與依賴OpenAI、Anthropic或Google等巨頭基礎模型的競爭對手不同，Viktor採取不同的技術路徑。Wiatrowski直言，在舊金山以外的地區打造這類企業級軟體具有獨特優勢，且不認為公司需要與Anthropic、Claude、ChatGPT或Perplexity在基礎模型領域正面交鋒。\n\n該公司專注於開發應用層面的AI代理，旨在協助企業自動化處理如財務審計與合規檢查等複雜的日常行政與工作流程，這類自動化任務涵蓋了企業大約30%的重複性作業。其技術架構結合了基於微服務的系統，能夠繞過傳統軟體整合的瓶頸，直接與企業現有的內部系統串接。\n\n儘管Viktor近期獲得巨額融資並實現高速成長，Wiatrowski也坦言目前市場上高得驚人的AI估值未必可持續。他指出，雖然歐洲新創在追趕美國矽谷的步伐時面臨不同的環境與資金挑戰，但歐洲企業在工程與應用層面的創新證明了其市場潛力。隨著這筆新資金到位，Viktor計畫進一步擴大其在企業自動化市場的規模，並持續因應歐洲與全球市場對AI代理日益增長的需求。",
+    "link": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/",
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2022,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/07165522/viktor-ai-founders.png",
+    "date": "Thu, 17 Dec 2026 05:00:05 GMT",
+    "category": "Insights",
+    "is_manual": false,
+    "_archive_key": "rss:https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/",
+    "stable_id": "a-92df855b9383515bc97f",
+    "permalink": "/articles/a-92df855b9383515bc97f.html",
+    "id": 23
+  },
+  {
     "title": "Mira Murati 旗下 Thinking Machines 推出即時多模態 AI 模型「Inkling Interaction」",
     "summary": "前 OpenAI 高管 Mira Murati 創立的 Thinking Machines Lab 正式推出即時語音、視訊與螢幕共享 AI 模型「Inkling Interaction」的有限公開預覽。",
     "content": "前 OpenAI 代理執行長 Mira Murati 創立的人工智慧新創公司 Thinking Machines Lab（TML），於春季首次展示其即時 AI 模型約七個月後，終於兌現承諾，釋出該模型的有限公開預覽。目前美國境內的用戶已可透過免費網頁展示（web demo）進行體驗。\n\n這款名為「Inkling Interaction」的模型具備語音、視訊與螢幕共享功能，能夠同時進行聆聽與對話。該公司表示，該模型能以持續運作的方式保持連線，並根據上下文情境自主決定何時切入對話或保持安靜，還能在對話進行的同時，將較為繁重的任務交給背景代理處理。\n\n在該公司官方部落格嵌入的視訊範例中，由線上學習平台 Brilliant 開發的家教程式，會在學生（Brilliant 員工）推導數學方程式時禮貌地打斷並引導，協助其自行得出正確答案。在另一個範例中，口頭表達的想法能被即時轉化為圖表、3D 模型與網頁。\n\n儘管 TML 邁出產品化的步伐，Murati 仍不時受到 2023 年底 OpenAI 動盪事件的影響。由灣區出身的 Monica Barbaro飾演她的電影《Artificial》將於下週上映。Murati 在本週發布的《Wired》專訪中表示，該片對她的描繪是她未曾要求且感到「奇怪」的。針對當時被指控協助建立反對時任執行長 Sam Altman 的案例，隨後又在 Altman 回歸時轉變立場，Murati 澄清自己並未背叛任何人，並強調 Thinking Machines 建立信任的方式就是「持續做到自己說過會做的事」。\n\n目前 TML 的營運狀況外界難以全面評估。據《Wired》報導，該公司正以約 40 美億元的估值進行募資，低於先前傳出目標的 50 美億元，但對一家成立不到兩年的公司而言仍屬龐大數字。此外，該公司今年經歷了數位共同創辦人的離職，Murati 向《Wired》坦言這些離職過程「非常痛苦」。\n\n在產品供應方面，新模型尚未全面普及。美國一般大眾可在網頁展示中試用，但有意基於該模型開發產品的開發者則須加入候補名單。該公司計劃在未來幾個月內向所有大眾開放存取權限。\n\n針對模型效能的評估，TML 自身的基準測試顯示，其在語音對語音（speech-to-speech）指標上以 86.9 比 86.6 微幅領先 Google 的 Gemini 4 Live，但在開始發話的反應速度上較慢，約需 0.55 秒，對比 Google 的 0.41 秒。\n\n該公司也坦承模型的其他限制。例如，模型通常會等到使用者停止發話後才開始執行任務（如搜尋資料），而在網頁展示中，因每秒僅檢查視訊一次，故可能遺漏快速移動的畫面。免費網頁展示限制每位使用者每次最長體驗六分鐘，每日最多 15 次。\n\nTML 在 5 月時曾預告將於幾個月內推出有限預覽，並在年底前推出更大規模的模型。週四發布的版本同時達成了這兩項目標，新模型的參數規模已從 5 月的 2760 億提升至約 4100 億參數。",
@@ -326,7 +452,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "stable_id": "a-327e4d823a8aa75b0b2d",
     "permalink": "/articles/a-327e4d823a8aa75b0b2d.html",
-    "id": 15
+    "id": 24
   },
   {
     "title": "印度深科技新創募資遇冷：矽谷磁吸效應下，本土 VC 風險胃納顯不足",
@@ -340,7 +466,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
     "stable_id": "a-2e4cf006b89d1bfd2e3c",
     "permalink": "/articles/a-2e4cf006b89d1bfd2e3c.html",
-    "id": 16
+    "id": 25
   },
   {
     "title": "特斯拉 Cybercab 在德州發生碰撞事故，機器人計程車擴張腳步受關注",
@@ -354,7 +480,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
     "stable_id": "a-8e8945ae95ca497b3b6d",
     "permalink": "/articles/a-8e8945ae95ca497b3b6d.html",
-    "id": 17
+    "id": 26
   },
   {
     "title": "深陷資安疑雲與間諜指控，AI 新創 Mercor 證實客戶暫停部分專案",
@@ -368,7 +494,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
     "stable_id": "a-486f98be119e7b3b476c",
     "permalink": "/articles/a-486f98be119e7b3b476c.html",
-    "id": 18
+    "id": 27
   },
   {
     "title": "AI 影片新創 Higgsfield 估值飆升至 150 億美元，主打創作者導向與多模型整合",
@@ -382,7 +508,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
     "stable_id": "a-d91140b568fdefafdb5e",
     "permalink": "/articles/a-d91140b568fdefafdb5e.html",
-    "id": 19
+    "id": 28
   },
   {
     "title": "AI金融分析新創Rogo完成4億美元E輪融資，估值躍升至37.5億美元",
@@ -396,7 +522,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
     "stable_id": "a-a98db702ac98c14e6be7",
     "permalink": "/articles/a-a98db702ac98c14e6be7.html",
-    "id": 20
+    "id": 29
   },
   {
     "title": "英國首相安迪·伯納姆推動 10 年 AI 主權計畫，將建立晶片製造叢集",
@@ -410,7 +536,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/",
     "stable_id": "a-0aeeff3386492e57ad6e",
     "permalink": "/articles/a-0aeeff3386492e57ad6e.html",
-    "id": 21
+    "id": 30
   },
   {
     "title": "歐洲創投數據回顧：倫敦融資額翻倍，埃因霍溫躍居創投版圖前列",
@@ -424,7 +550,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/european-hubs-that-won-in-2026/",
     "stable_id": "a-2d119adeb59ccde4411c",
     "permalink": "/articles/a-2d119adeb59ccde4411c.html",
-    "id": 22
+    "id": 31
   },
   {
     "title": "回顧 2026 年歐洲科技圈：Sifted 記者盤點年度高光時刻與低谷",
@@ -438,7 +564,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/podcast-2026-highs-and-lows/",
     "stable_id": "a-89d6e88f12ef41f94e55",
     "permalink": "/articles/a-89d6e88f12ef41f94e55.html",
-    "id": 23
+    "id": 32
   },
   {
     "title": "Apple Vision Pro 銷售陷入停滯，內部零售員工坦言「感覺像個死透的產品」",
@@ -452,7 +578,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
     "stable_id": "a-c403a49df2019541efcb",
     "permalink": "/articles/a-c403a49df2019541efcb.html",
-    "id": 24
+    "id": 33
   },
   {
     "title": "Meta 推出 Muse 影像與影片生成功能，擴大 AI 應用生態系",
@@ -466,7 +592,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
     "stable_id": "a-559c8895c997afedf222",
     "permalink": "/articles/a-559c8895c997afedf222.html",
-    "id": 25
+    "id": 34
   },
   {
     "title": "前員工宣誓證詞指控：OpenAI 與 Anthropic 為維持競爭力而放寬 AI 安全標準",
@@ -480,7 +606,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
     "stable_id": "a-a1b5fd7a7bbdf64238b0",
     "permalink": "/articles/a-a1b5fd7a7bbdf64238b0.html",
-    "id": 26
+    "id": 35
   },
   {
     "title": "矽谷風投盛會 StrictlyVC 2027 年首場敲定，Google X 負責人 Astro Teller 與 Series X 創辦人 Gideon Yu 將聯手登台",
@@ -494,7 +620,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
     "stable_id": "a-187400934b165df37fd0",
     "permalink": "/articles/a-187400934b165df37fd0.html",
-    "id": 27
+    "id": 36
   },
   {
     "title": "加州大學柏克萊分校教授創立 Valency 平台，打造 AI 時代的學術發表新據點",
@@ -508,7 +634,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
     "stable_id": "a-bc9bcfc1b458827cc32d",
     "permalink": "/articles/a-bc9bcfc1b458827cc32d.html",
-    "id": 28
+    "id": 37
   },
   {
     "title": "TechCrunch 旗下 StrictlyVC 將移師 Google X 總部，邀 Astro Teller 與 Gideon Yu 深度對談",
@@ -522,7 +648,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
     "stable_id": "a-4b466fd16b8e16fac8aa",
     "permalink": "/articles/a-4b466fd16b8e16fac8aa.html",
-    "id": 29
+    "id": 38
   },
   {
     "title": "英國金融科技巨頭 Revolut 正式進軍本土市場，推出五款信用卡挑戰傳統銀行",
@@ -536,7 +662,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/",
     "stable_id": "a-922b466fec411692bfa5",
     "permalink": "/articles/a-922b466fec411692bfa5.html",
-    "id": 30
+    "id": 39
   },
   {
     "title": "前 SpaceX 員工創辦 Lore Space 獲 1000 萬美元種子前融資，計畫 2028 年底執行首次火星任務",
@@ -550,7 +676,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
     "stable_id": "a-5e85a80ad62d610756e1",
     "permalink": "/articles/a-5e85a80ad62d610756e1.html",
-    "id": 31
+    "id": 40
   },
   {
     "title": "英國信用卡金融科技新創 Yonder 獲 3,800 萬英鎊融資，加速進軍歐洲市場",
@@ -564,7 +690,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
     "stable_id": "a-eef431087dd4e3796be7",
     "permalink": "/articles/a-eef431087dd4e3796be7.html",
-    "id": 32
+    "id": 41
   },
   {
     "title": "資安新創 Vanta 宣佈裁員 16%：CEO 坦言組織擴張導致效率放緩",
@@ -578,7 +704,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
     "stable_id": "a-6dee18a8418b2727af52",
     "permalink": "/articles/a-6dee18a8418b2727af52.html",
-    "id": 33
+    "id": 42
   },
   {
     "title": "Meta 在印度推出 AI 助理 Muse：封鎖第三方競品後強勢搶攻市場",
@@ -592,7 +718,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
     "stable_id": "a-1e84e61c77ed6545c055",
     "permalink": "/articles/a-1e84e61c77ed6545c055.html",
-    "id": 34
+    "id": 43
   },
   {
     "title": "前 Sequoia 印度團隊成員集結，創立 Mettle Capital 並籌集 3.35 億美元新基金",
@@ -606,7 +732,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
     "stable_id": "a-6f4bded4a2bff9a98f38",
     "permalink": "/articles/a-6f4bded4a2bff9a98f38.html",
-    "id": 35
+    "id": 44
   },
   {
     "title": "OpenAI 安全審計夥伴 Goodfire 獲 2 億美元 C 輪融資，估值達 21 億美元",
@@ -620,7 +746,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
     "stable_id": "a-4e16e6a37a8f7630a8ac",
     "permalink": "/articles/a-4e16e6a37a8f7630a8ac.html",
-    "id": 36
+    "id": 45
   },
   {
     "title": "引進軍事戰術對抗野火，新創 Prime Minute 獲 2450 萬美元融資開發精準投放系統",
@@ -634,7 +760,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
     "stable_id": "a-3cf1b6afcde7d03bb43e",
     "permalink": "/articles/a-3cf1b6afcde7d03bb43e.html",
-    "id": 37
+    "id": 46
   },
   {
     "title": "企業 AI Agent 安全新創 Runlayer 完成 9,000 萬美元 B 輪融資，獲微軟高層青睞",
@@ -648,7 +774,7 @@
     "_archive_key": "rss:https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
     "stable_id": "a-2a936c96efa78ba9767e",
     "permalink": "/articles/a-2a936c96efa78ba9767e.html",
-    "id": 38
+    "id": 47
   },
   {
     "title": "DeepMind 校友創業潮：實驗精神與內部文化正重塑倫敦科技圈",
@@ -662,7 +788,7 @@
     "_archive_key": "rss:https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/",
     "stable_id": "a-929ea520ce07d555ea3e",
     "permalink": "/articles/a-929ea520ce07d555ea3e.html",
-    "id": 39
+    "id": 48
   },
   {
     "title": "歐洲科技投資新面貌：2026年首度進場歐洲市場的 58 家企業投資者",
@@ -676,132 +802,6 @@
     "_archive_key": "rss:https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/",
     "stable_id": "a-a2d19db2230014571d14",
     "permalink": "/articles/a-a2d19db2230014571d14.html",
-    "id": 40
-  },
-  {
-    "title": "英國商業銀行年砸25億英鎊，躍升英國科技成長投資主力",
-    "summary": "根據 Sifted 數據顯示，英國商業銀行（BBB）今年支持的成長期與晚期股權融資輪次超過任何其他投資者，成為英國科技領域的頂尖成長投資機構。",
-    "content": "根據 Sifted 數據顯示，英國的經濟發展銀行——英國商業銀行（British Business Bank，簡稱 BBB）在今年積極擴大投資力度，其作為年度英國科技領域頂尖成長投資機構的地位日益顯著。該行今年支援的成長期與晚期股權融資輪次超越了其他所有投資者，展現出其在推動英國本土科技企業發展上的關鍵角色。\n\n以倫敦量子運算新創 Quantum Motion 為例，該公司在 2023 年進行 B 輪融資時，BBB 便曾投入 500 萬英鎊；隨著其持續發展，BBB 在後續的融資中更進一步加大支援力道。除了量子運算領域，BBB 的投資足跡也遍及人工智慧、生技醫療等多個深科技（Deep Tech）與前沿產業。在整體投資規模方面，BBB 透過其各項計畫與基金，持續為英國具潛力的成長型企業注入資金，協助其渡過關鍵的發展階段。\n\n在具體的投資策略上，BBB 經常與其他創投機構及企業投資者進行聯合投資（Co-investment）。例如在多項大規模的融資案中，BBB 扮演了重要的資金支柱角色，不僅提供直接股權投資，也透過旗下的各項專項基金和支線計畫，擴大對英國各地區創新生態系的覆蓋範圍。這種模式不僅分擔了市場風險，也吸引了更多私人資本共同投入英國的科技與新創產業。\n\n儘管全球總體經濟環境持續變動，英國商業銀行仍維持穩健的投資步調，並在促進地區經濟平衡與支援高科技研發方面扮演重要推手。隨著今年多項重大投資案的交割，BBB 的年度總投資金額維持在數十億英鎊規模，持續鞏固其作為英國科技成長投資主力軍的市場地位。",
-    "link": "https://sifted.eu/articles/british-business-bank-2026-investments/",
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/16013907/1790845049642.jpeg",
-    "date": "Wed, 16 Dec 2026 05:00:15 GMT",
-    "category": "Insights",
-    "is_manual": false,
-    "_archive_key": "rss:https://sifted.eu/articles/british-business-bank-2026-investments/",
-    "stable_id": "a-0aa929b97fde62325f89",
-    "permalink": "/articles/a-0aa929b97fde62325f89.html",
-    "id": 41
-  },
-  {
-    "title": "通用汽車高層人事大地震：自動駕駛先驅 Sterling Anderson 升任總裁，接班佈局浮現",
-    "summary": "通用汽車宣佈重大高層人事調整，延攬自自動駕駛產業的 Sterling Anderson 升任總裁，直接向執行長 Barra 匯報，市場推測此舉旨在加速軟體與 AI 轉型。",
-    "content": "美國汽車巨頭通用汽車（General Motors，簡稱 GM）近日宣佈高層人事異動，延攬新加入公司並擔任首席產品官的 Sterling Anderson 升任總裁。這項人事安排引發外界揣測，這位自駕技術先驅未來極有可能接替現任董事長兼執行長瑪麗·貝拉（Mary Barra）的職位。\n\n原任總裁的馬克·雷斯（Mark Reuss）已在該職位擔任近八年，此次則被任命為副董事長。Anderson 與 Reuss 的新職務將於 1 月 11 日正式生效，兩人皆將直接向 Barra 匯報。Barra 表示，這次高層團隊的調整反映出汽車產業重心正轉向軟體，公司正迎合由軟體、自動駕駛、人工智慧及電池技術重塑的產業趨勢。\n\n自 2020 年以來，GM 已在人員、產品與技術領域投資高達 1000 億美元，而此次調整領導架構是為了把握未來的發展機會。Anderson 過去曾是自動駕駛卡車公司 Aurora 的共同創辦人，並曾擔任特斯拉 Autopilot 專案總監。他於 2025 年 5 月加入 GM，最初負責監督該公司涵蓋燃油車與電動車的整體產品線，職責範圍橫跨硬體、軟體、服務及使用者體驗。\n\n在新的總裁職位上，Anderson 將繼續負責 GM 端到端的產品開發流程，領導車輛與軟體產品及工程，並將規劃、設計、品質、採購以及供應鏈納入其管轄範圍。GM 目前正全面改造未來車輛的電子與運算核心架構，旨在提供更快、功能更強大的軟體、自動駕駛功能以及對話式 AI 助理，並期望透過 AI 縮短車輛開發時程。\n\n另一方面，Reuss 在新職務中將繼續主導製造、全球市場、銷售、行銷、賽車運動、國防、車輛整合與安全等業務，並將重心更多放在 GM 的成長機會上。",
-    "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/05/sterling-anderson-gm.jpg?resize=1081,1200",
-    "date": "Tue, 15 Dec 2026 16:50:53 +0000",
-    "category": "Pulse",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
-    "stable_id": "a-0993f6c4fc1ad35aa292",
-    "permalink": "/articles/a-0993f6c4fc1ad35aa292.html",
-    "id": 42
-  },
-  {
-    "title": "拓展企業市場佈局：Apple App Store 正式啟用「團體訂閱」與「應用更換」機制",
-    "summary": "Apple 在 App Store 推出「團體訂閱」功能，允許開發者直接向企業及團隊銷售軟體授權，並同步導入「應用更換」機制，旨在透過擴大商業應用範疇，推動服務營收重回增長軌道。",
-    "content": "Apple 於近期宣佈針對 App Store 商業模式進行重大調整，正式支援「團體訂閱」（Group Purchases）功能。此舉標誌著 App Store 的定位將從過去單純面向個人消費者，進一步轉型為能支援開發者向企業、團隊銷售軟體授權的專業平台。透過這項新功能，購買者可以單一應用內購買（In-App Purchase）的方式，一次購得包含多個使用名額的軟體訂閱方案。根據 Apple 的規劃，團體訂閱方案最多可容納 100 人使用，且購買者擁有管理權限，可靈活將名額重新分配給不同團隊成員，以應對人員更迭的實務需求。\n\n在此之前，Apple 主要透過 Apple Developer Enterprise Program 為企業提供內部應用發布管道，而此次推出的團體訂閱方案，則是直接讓開發者能將針對企業市場設計的軟體，透過一般 App Store 通路進行行銷與販售。這項功能已於今年六月的全球開發者大會（WWDC）首次亮相，當時 Apple 便向開發者傳遞了透過 App Store 觸及不同客群的潛在商業價值。開發者目前可直接在 App Store Connect 控制面板中啟用此選項。\n\n業界觀察指出，Apple 此時推動此項變革具有明確的商業背景。在當前的市場環境下，消費者對於軟體訂閱費用的支出轉趨謹慎，部分用戶甚至開始轉向利用 AI 工具自行構建所需功能，導致傳統訂閱模式面臨挑戰。此外，受到美國法規變更影響，要求 Apple 開放開發者透過自身網站進行訂閱收費，間接衝擊了 Apple 服務營收的增長速度。藉由將 App Store 開發為企業級應用發布平台，Apple 被視為正嘗試為旗下的服務業務挹注新的增長動能。\n\n與此同時，Apple 還同步推出了「應用更換」（App Replacement）功能，賦予開發者在維護與升級應用時更大的靈活性。開發者現在可以將既有客戶群直接遷移至功能相同但經過重構的新應用程式，而非僅能透過傳統版本更新方式。在此流程中，開發者可以保留原有的應用圖示及在主畫面上的配置，用戶則能繼續沿用原有的資料與設定。這項機制不僅便於應用程式底層重建後的過渡，也能協助開發者將現有用戶遷移至針對企業市場量身打造的新軟體版本，或針對特定平台（如 iPhone Duo）進行更精確的用戶導流。\n\n隨著蘋果積極強化生態系統的商用能力，目前在 App Store 近 200 萬款應用程式中，已有超過 50 萬款完成了針對 iPhone Duo 的優化，顯示 Apple 正持續透過技術整合與功能迭代，試圖在專業市場與硬體生態中建立更深的連結。",
-    "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/12/app-of-the-year.jpg?resize=1200,722",
-    "date": "Tue, 15 Dec 2026 16:07:47 +0000",
-    "category": "Pulse",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-    "stable_id": "a-77f5729181a8084aea2b",
-    "permalink": "/articles/a-77f5729181a8084aea2b.html",
-    "id": 43
-  },
-  {
-    "title": "應對合規壓力與調查風波：Nvidia 傳暫停向中國供應部分 AI 晶片",
-    "summary": "儘管符合美國現行出口管制，Nvidia 據傳已暫停對中國供應 L20、RTX Pro 系列等 AI 晶片，並取消了總值逾 350 億美元的 RTX Pro 5500 晶片訂單，此舉被視為回應針對執行長黃仁勳的合規調查。",
-    "content": "根據路透社引述匿名消息來源報導，晶片巨頭 Nvidia 正採取行動，暫停向中國市場供應多款人工智慧（AI）晶片。儘管這些晶片在當前的美國出口管制法規下仍屬合法銷售範圍，但此次決策標誌著 Nvidia 對中策略的顯著轉變。\n\n此次受到影響的產品包括 L20、RTX Pro 5000 以及 RTX Pro 6000D 等四款型號，這些晶片主要用於執行 AI 模型推理及小型模型的訓練任務。與此同時，Nvidia 據傳已告知客戶，取消了原定於 12 月出貨的小批量新型 RTX Pro 5500 晶片計畫。該變動對中國科技巨頭字節跳動（ByteDance）、阿里巴巴及騰訊影響巨大，這些企業先前已為該款晶片準備了超過 350 億美元的採購資金。取消的原因之一，在於該系統的運算能力預計將超出美國現行的出口管制限制門檻。\n\n外界分析指出，Nvidia 此次政策轉向，可能與執行長黃仁勳（Jensen Huang）近期面臨的法律調查與監管壓力有關。黃仁勳正面臨外界指控，稱其涉嫌將部分高階 AI 晶片違規轉移至中國市場。就在兩週前，黃仁勳仍公開為 Nvidia 的中國策略辯護，強調在法規限制內向中國出售晶片，是確保美國在全球 AI 基礎設施領域保持領先的最佳路徑。他當時重申，Nvidia 始終遵守所有相關出口管制與國家安全法律，並嚴格審查客戶，確保晶片不會被轉移至受限地區。\n\n多年來，黃仁勳始終積極遊說美國政府放寬對中出口管制，其核心論點在於透過商業參與，能讓中國的 AI 產業受制於美國技術，從而延緩其自主研發進程。然而，面對近期的調查與輿論壓力，Nvidia 的立場似乎已從「爭取銷售最大化」轉向「強化合規防禦」。此外，美國政府上個月宣布了一系列旨在限制中國企業透過海外數據中心獲取先進 AI 算力的管制措施，此後 Nvidia 已暫停向馬來西亞、泰國、新加坡及印尼等東南亞國家的部分客戶供應晶片。\n\n在此波暫停出貨決定之前，Nvidia 曾於 11 月下旬針對其晶片產品引入了一套新的管理規範，其中包括更為嚴格的產品追蹤要求。截至目前，Nvidia 尚未針對上述報導提出正式回應。",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024",
-    "date": "Tue, 15 Dec 2026 15:11:14 +0000",
-    "category": "Pulse",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "stable_id": "a-e0e24ee0179ccb5e5a20",
-    "permalink": "/articles/a-e0e24ee0179ccb5e5a20.html",
-    "id": 44
-  },
-  {
-    "title": "挑戰付費 AI 門檻：Freebuff 完成 1,500 萬美元 A 輪融資，以廣告支撐免費模型服務",
-    "summary": "獲 Y Combinator 支持的 AI 新創 Freebuff 完成 1,500 萬美元 A 輪融資。透過植入廣告取代訂閱制，該平台為開發者提供免費 AI 輔助與程式編寫工具，目前已累積超過 100 萬名用戶。",
-    "content": "總部位於舊金山的 AI 新創公司 Freebuff 近日宣布完成 1,500 萬美元的 A 輪融資。該公司由 James Grugett 共同創辦並擔任執行長，自獲得知名加速器 Y Combinator 支持後，其開發的廣告支援型 AI 助理及編碼代理（Coding Agent）服務，在開發者社群中引起關注。與市場上普遍採取的訂閱制或 API 按量付費模式不同，Freebuff 選擇透過文字廣告來分擔模型使用成本，此舉吸引了大量希望管控 AI 開發開支的學生開發者及小型專案開發者。\n\nFreebuff 的技術核心採用開源模型。執行長 James Grugett 表示，早期版本曾遭遇不少效能瓶頸，但隨著五月份應用程式的改版與重新發布，平台整合了 DeepSeek V4 的 Flash 與 Pro 模型，大幅提升了服務品質。隨著推理成本的顯著下降，Freebuff 得以維持營運效率。目前平台擁有超過 100 萬名用戶，其中包含約 30 萬名月活躍用戶與 5 萬名日活躍用戶。根據該公司統計，目前年營收運行率（Annual Run Rate）達到 750 萬美元，且維持著每週 10% 的成長速度。\n\n在產品功能方面，Freebuff 不僅提供名為「Buffy」的 AI 助理，具備類似 Meta 的 Muse 或 Instinct 等工具的輔助能力，還支援「vibe-coding」功能，讓用戶能構建應用程式、遊戲或發布網站。儘管該平台以開發者作為核心目標，但隨著其功能逐步擴展至終端環境之外，非開發者群體已逐漸成為其主要用戶來源。為了維持體驗，Freebuff 採用的廣告策略較為克制，僅將廣告置於編輯器窗口上方，避免干擾用戶的開發流程。廣告主則多以開發者工具供應商及第三方廣告網絡為主。\n\n營運佈局上，Freebuff 目前在 16 個國家提供無限制的 AI 使用權，而在其他市場則每日提供五小時的免費使用額度。展望未來，該公司計畫引入「代理型廣告」（agentic ads）功能，允許 AI 代理在獲得用戶授權後，自動執行如整合廣告商 API 到程式碼庫等作業。Freebuff 現有十人團隊，除了 Y Combinator 外，主要投資方還包括 Standard Capital 與 Vercel。隨著 AI 應用市場競爭加劇，這家由 James Grugett 領軍，並由 Dawson Chen、Josh Park（CTO）及 Sam Park 共同經營的團隊，正試圖透過免費存取策略，縮小與各大實驗室所提供服務之間的門檻差距。",
-    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900",
-    "date": "Tue, 15 Dec 2026 14:00:00 +0000",
-    "category": "Ecosystem",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "stable_id": "a-1df408620fefb53368d2",
-    "permalink": "/articles/a-1df408620fefb53368d2.html",
-    "id": 45
-  },
-  {
-    "title": "AI 代理資料庫需求激增，ClickHouse 完成 5 億美元 E 輪融資，估值躍升至 250 億美元",
-    "summary": "數據基礎架構新創 ClickHouse 獲得高盛領投 5 億美元 E 輪融資，估值由年初的 150 億美元成長至 250 億美元。該公司目前擁有逾 5,000 家客戶，正積極布局 AI 代理所需的運算基礎架構。",
-    "content": "專注於 AI 代理（AI agents）數據基礎架構的新創公司 ClickHouse，於 2026 年 12 月 14 日宣布完成新一輪融資。本輪 E 輪融資金額達 5 億美元，由高盛集團（Goldman Sachs Alternatives）旗下的成長股權部門領投。隨著本次資金挹注，ClickHouse 的企業估值已從今年 1 月由 Dragoneer 領投的 150 億美元，在不到一年的時間內攀升至 250 億美元。\n\nClickHouse 的核心產品為代管式 Postgres 資料庫服務，並同時提供監控與安全性服務。其技術架構強調在處理大量數據時的高效能表現，能夠儲存 PB 等級的數據，並支援每秒掃描數十億筆資料，將查詢回應時間縮短至毫秒級。即使在多個 AI 代理同時進行併發操作、對資料庫施加高壓負載的情況下，ClickHouse 聲稱仍能維持上述表現，且成本低於傳統資料庫及大數據系統。\n\n自今年 1 月完成上一輪融資後，ClickHouse 積極擴展技術版圖，收購了開源 LLM 可觀測性平台 Langfuse。Langfuse 的工具套件主要用於追蹤、監控並評估 AI 代理的效能，此項收購與 ClickHouse 當前的業務發展方向緊密結合，為其資料庫服務注入了 AI 原生監控能力。\n\n公司的業務規模在過去一年內亦呈現顯著成長。據 ClickHouse 於今年 5 月向 TechCrunch 透露的數據，當時其年度經常性收入運行率（Annualized Revenue Run Rate）已達 2.5 億美元，客戶總數為 4,000 家。截至 12 月，客戶數量已增長至超過 5,000 家，名單中不乏 Cisco、Meta、Tesla、Visa、Ramp、Sierra 及 Lovable 等大型企業與新興 AI 領域參與者。\n\n隨著企業界對於 AI 代理應用需求的提升，ClickHouse 正試圖透過其高併發、高效能的資料庫架構，成為 AI 運算時代底層數據處理的關鍵基礎設施。此次高達 5 億美元的資金注入，將進一步支撐其在 AI 數據基礎架構領域的產品研發與市場拓展。",
-    "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788",
-    "date": "Mon, 14 Dec 2026 19:20:57 +0000",
-    "category": "Ecosystem",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-    "stable_id": "a-e817a5606a6112ab80db",
-    "permalink": "/articles/a-e817a5606a6112ab80db.html",
-    "id": 46
-  },
-  {
-    "title": "人工智慧晶片散熱瓶頸有解？新創 Kara 獲 820 萬美元種子輪融資，以實驗室培育鑽石對抗高溫",
-    "summary": "AI 晶片散熱難題持續困擾資料中心，新創公司 Kara 獲 820 萬美元種子輪融資，計劃利用化學氣相沉積法培育鑽石作為晶片散熱材料，突破傳統散熱限制。",
-    "content": "隨著人工智慧運算需求急劇攀升，散熱已成為資料中心最棘手且成本高昂的瓶頸之一，促使業界嘗試從電漿到浸沒式冷卻等各種技術來防止硬體過熱。在眾多嘗試中，由 Y Combinator 培育的新創公司 Kara 選擇從材料本身切手，日前宣佈完成 820 萬美元的種子輪融資。\n\n本輪融資由 Initialized Capital 領投，並獲得知名天使投資人 Paul Graham、Matt Bellamy 及 Jason Miller 的支持。Kara 的核心策略相當直接：不對整個資料中心進行大規模改裝，而是將晶片周圍包覆的銅材質換成鑽石。物理學界長久以來已知鑽石是地球上最佳的熱導體之一，導熱性能大約是銅的五倍，但過去因為成本過高且製造精確度要求極高，始終無法在資料中心內實際應用。\n\nKara 的技術團隊結合了傳統與科學背景。執行長 Aarin Jhaveri 出身於擁有五代歷史的家族鑽石事業，青少年時期便在工廠實習；營運長兼首席科學家 Anuveer Chadha 則曾任勞倫斯柏克萊國家實驗室的化學工程師，曾與美國國防部及能源部合作，專門研究量子與運算應用的鑽石工程，聚焦於控制其晶體品質與原子缺陷。\n\n在製造方面，Kara 採用化學氣相沉積法，透過在原子層級進行類似 3D 列印的製程，將甲烷和氫氣等氣體加熱成為電漿，使碳原子逐層沉積形成鑽石。Kara 調整了傳統珠寶業常用的化學製程，讓機器專門生長用於傳導熱能而非折射光線的晶體。不過，鑽石與矽的膨脹率不同，確保兩者緊密黏合是一大挑戰。為了避免微小間隙導致熱能滯留，Kara 同時開發鑽石層與穩固的接合製程，確保晶片製造商能在不改變伺服器現行冷卻架構的前提下，提升密集空間內的運算效能。\n\n目前 Kara 已開始出貨從公分級小圓盤到數吋寬晶圓不等的樣品，並已獲得初步的採購訂單與試驗協議。雖然鑽石的熱學優勢在科學文獻中早已確立，但要將其轉化為商業化的 AI 硬體仍是一項工程挑戰，該公司尚未公布自家的效能數據，不過獨立研究如 2026 年 6 月的一項晶片let研究顯示，鑽石散熱片確實能將溫度降低超過 20°C。\n\n獲得這筆資金後，Kara 計劃擴編團隊並在美國建立自有設施，以便在廠內進行鑽石的生長與晶片貼合作業。長遠來看，該公司除了專注於 AI 資料中心，也正將目光投向面臨類似過熱問題的航太、國防以及量子硬體領域，甚至探索未來直接使用鑽石製造晶片的可能性。",
-    "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
-    "date": "Mon, 14 Dec 2026 17:00:00 +0000",
-    "category": "Ecosystem",
-    "is_manual": false,
-    "_archive_key": "rss:https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "stable_id": "a-b15f66846914bc201c05",
-    "permalink": "/articles/a-b15f66846914bc201c05.html",
-    "id": 47
-  },
-  {
-    "title": "歐洲 AI 新創轉型策略：從盲目追求規模轉向「主權與效率」並重",
-    "summary": "歐洲 AI 產業正重新定義「AI 主權」，不再試圖複製美國巨頭的規模戰，而是轉向專注基礎建設韌性、自有數據優勢及運算效率，試圖在全球 AI 競賽中建立具備防禦力的商業模式。",
-    "content": "面對 AI 技術帶來的地緣競爭，歐洲 AI 新創公司正逐步調整其發展路徑。根據 Accenture 的調查顯示，僅有 19% 的組織將「主權 AI」視為競爭優勢，大多數企業仍將其視為監管負擔。然而，隨著歐洲創業界開始重新思考主權的定義，趨勢正轉向優先發展基礎建設、掌握自有數據以及確保運算資源，而非僅僅依賴美國的大型雲端服務商（hyperscalers）。\n\nAI 雲端公司 Nebius 的 EMEA 創業夥伴負責人 Mankaran Ahluwalia 指出，歐洲現有的資本與基礎設施已取得顯著進展，重點在於如何留住新成立的 AI 實驗室與技術人才。他與 AI 科學發現公司 Prefrontal 的共同創辦人 James Whittington 均認為，真正的 AI 主權應具備各層級的選擇權，重點不在於將歐洲變成一個封閉的泡泡，而是要在全球網絡中發揮貢獻與競爭力。\n\n在基礎設施層面，歐洲新創正強調「可靠性」勝過「規模」。隨著 AI 應用從模型預訓練轉向推論（inference）階段，企業對於實時運算的穩定性需求大增。Prefrontal 公司選擇在 Nebius 的運算叢集上訓練模型，而非使用美國大型供應商，即是出於對穩定性與掌控權的考量。Whittington 強調，歐洲的競爭優勢在於深度科研人才，透過開發更高效的架構與演算法，能夠在有限的算力下創造出比單純追求規模更強大的產出。\n\n數據主權也是歐洲新創的核心戰略。與通用的網路數據不同，物理 AI 所需的高價值數據往往深埋在歐洲的工廠、研究實驗室與電網系統中，這些是外部競爭對手難以複製的獨特資產。Prefrontal 專注於開發自有演算法與評估基準，協助製藥、材料科學與能源產業分析這些專有數據，進而推動科學領域的突破。若將數據交由國外模型處理，恐導致歐洲最珍貴的創新資產流向他國。\n\n然而，歐洲 AI 生態系仍面臨成長資本（growth capital）缺口。儘管種子輪投資充足，但當企業進入需要大量資金的擴張期時，往往難以獲得國內資金支持，轉而依賴美國資本。業者認為，若能引導風險趨避的歐洲機構資本（如養老基金）投入高成長項目，或由政府採取「首位客戶」身份進行採購，將有助於緩解成長期的瓶頸。\n\n人才流動也是生態系健全與否的體現。雖然歐洲並不缺乏高階研究人才，但許多人因薪資、算力資源與宏大願景轉往美國。業界觀察到，若能提供具備實力且可靠的基礎設施，人才外流的情況已有改善跡象。目前倫敦已成為僅次於美國矽谷與紐約的 AI 獨角獸聚集地，展現出歐洲在基礎研究與產業應用銜接上的潛力。",
-    "link": "https://sifted.eu/articles/european-ai-startups-rethinking-sovereignty-brnd/",
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/14143607/AdobeStock_659844706-scaled.jpeg",
-    "date": "Tue, 15 Dec 2026 11:58:17 GMT",
-    "category": "Insights",
-    "is_manual": false,
-    "_archive_key": "rss:https://sifted.eu/articles/european-ai-startups-rethinking-sovereignty-brnd/",
-    "stable_id": "a-b4ef989bbd577ffe99e3",
-    "permalink": "/articles/a-b4ef989bbd577ffe99e3.html",
-    "id": 48
-  },
-  {
-    "title": "歐盟數位歐元立法進程推進：金融科技產業面臨賽局重組",
-    "summary": "歐盟推動數位歐元立法取得重大進展，預計於 2029 年正式上線。此舉旨在削弱美國支付巨頭 Visa 與 Mastercard 的市場主導地位，儘管為歐洲支付生態帶來變革，但對部分金融科技公司而言，亦伴隨著潛在的市場競爭挑戰。",
-    "content": "歐盟針對「數位歐元」（Digital Euro）的立法計畫於近期取得關鍵突破。隨著歐盟立法者對數位歐元的發展架構提出具體提案，這項旨在強化歐洲金融主權、減少對美國支付巨頭 Visa 與 Mastercard 依賴的計畫，正逐步從政策願景轉向實際部署。根據目前的規劃路徑，數位歐元預計將於 2029 年正式問世，這將成為歐洲支付基礎設施的一大轉捩點。\n\n數位歐元的推行，核心目標在於打破目前由少數大型國際支付機構壟斷支付結算的局面。歐盟長期以來試圖透過科技自主政策，提升境內數位金融體系的獨立性與抗風險能力。數位歐元的出現，被視為能為消費者與商家提供一種由中央銀行背書、且能普及於歐元區各地的數位支付工具，進而降低對境外支付網路的依賴。\n\n然而，這項重大政策變革對歐洲龐大的金融科技（Fintech）生態系而言，並非全然的正向訊號。雖然數位歐元基礎設施有望為支付創新提供新的管道，但並非所有金融科技業者都能從中受益。對於那些依賴現有支付轉帳手續費收入，或是以數位支付中介為核心業務的新創公司而言，數位歐元若作為一種低成本、高效且普及的官方選擇，將直接衝擊既有的商業模式。\n\n市場分析認為，數位歐元的引入將迫使金融科技業者重新檢視其市場定位。在未來數年內，業者將面臨如何在數位歐元共存的環境下，透過加值服務、差異化金融解決方案或提升用戶體驗來維持競爭力。對於以支付中介為主的業者來說，數位歐元不僅是技術架構上的調整，更是一場關於市場市佔率的結構性挑戰。\n\n目前，數位歐元仍處於立法與規劃階段，後續的實作細節、隱私保護框架以及與現有私部門支付系統的介接機制，仍將是各界密切關注的焦點。對於金融科技業者而言，理解並預判這項基礎設施的變動，將是未來幾年制定發展策略的關鍵。隨著 2029 年時程表的推進，歐洲支付市場正處於從傳統跨境結算轉向中央銀行主導的數位化體系之過渡期。",
-    "link": "https://sifted.eu/articles/what-does-the-digital-euro-mean-for-fintech/",
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/15104224/masood-aslami-tNW_p9KZmjA-unsplash-scaled.jpg",
-    "date": "Tue, 15 Dec 2026 11:00:09 GMT",
-    "category": "Insights",
-    "is_manual": false,
-    "_archive_key": "rss:https://sifted.eu/articles/what-does-the-digital-euro-mean-for-fintech/",
-    "stable_id": "a-88f257036baed6650427",
-    "permalink": "/articles/a-88f257036baed6650427.html",
     "id": 49
   }
 ]
