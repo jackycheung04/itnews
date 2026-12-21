@@ -1,5 +1,5 @@
 ---
-is_pinned: false
+is_pinned: true
 is_hidden: false
 category: Spotlight
 title: AI 攻防進入「機器速度」時代　Fortinet：企業須兼顧 AI 賦能保安與 AI 保安管治
