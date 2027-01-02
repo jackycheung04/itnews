@@ -1,5 +1,35 @@
 [
   {
+    "stable_id": "a-5c5fb091a5262b7d6dd0",
+    "title": "社群平台演進：從被動餵養到AI賦能，用戶如何自主掌控個人動態牆？",
+    "summary": "面對社群平台的推薦演算法疲勞，Instagram、Threads、TikTok與Bluesky等應用程式紛紛推出新工具，讓用戶透過AI與自訂選項主動訓練及掌控自己的動態牆。",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+    "date": "Fri, 01 Jan 2027 18:00:00 +0000",
+    "category": "Pulse",
+    "permalink": "/articles/a-5c5fb091a5262b7d6dd0.html",
+    "author": "",
+    "source": "",
+    "is_manual": false,
+    "is_hidden": false,
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "source_path": ""
+  },
+  {
+    "stable_id": "a-d7252a320fe93e82ca19",
+    "title": "SPAC回歸熱潮：機器人與硬科技新創轉向特殊目的收購公司上市",
+    "summary": "在資金需求龐大的現實考量下，2026年有近十家機器人相關企業透過傳統IPO、反向合併與SPAC上市，展現資本市場的新動向。",
+    "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+    "date": "Fri, 01 Jan 2027 17:00:00 +0000",
+    "category": "Pulse",
+    "permalink": "/articles/a-d7252a320fe93e82ca19.html",
+    "author": "",
+    "source": "",
+    "is_manual": false,
+    "is_hidden": false,
+    "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+    "source_path": ""
+  },
+  {
     "stable_id": "a-2ac72b924de787ce996b",
     "title": "聯邦航空總署取得AI新創ASI認股權證，推動政府參股引發矽谷爭議",
     "summary": "美國聯邦航空總署在年底前取得AI新創Air Space Intelligence最高10%股份的認股權證，引發矽谷投資界對於政府直接參股科技新創的兩極評價。",
@@ -42,6 +72,21 @@
     "is_manual": false,
     "is_hidden": false,
     "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source_path": ""
+  },
+  {
+    "stable_id": "a-c1179f5836dd73cde501",
+    "title": "跨入 2027 年持續抗罪：Theranos 創辦人伊莉莎白·霍姆斯力求翻案",
+    "summary": "Theranos 創辦人伊莉莎白·霍姆斯邁入 2027 年之際仍持續為其詐欺罪定罪進行法律戰，其新律師團隊以超過 2,800 萬份實驗室數據檔案為由要求撤銷定罪，但遭聯邦檢方與當事人質疑。",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024",
+    "date": "Thu, 31 Dec 2026 18:13:23 +0000",
+    "category": "Pulse",
+    "permalink": "/articles/a-c1179f5836dd73cde501.html",
+    "author": "",
+    "source": "",
+    "is_manual": false,
+    "is_hidden": false,
+    "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
     "source_path": ""
   },
   {
@@ -406,8 +451,8 @@
   },
   {
     "stable_id": "a-f5308301f119a8fb1c8e",
-    "title": "TechCrunch 公布 Disrupt 2026 決賽入圍名單：21 家消費電子、教育科技與社會創新新創亮相",
-    "summary": "TechCrunch 發表 2026 年 Disrupt Startup Battlefield 前 200 強名單中的消費電子、教育科技與社會創新新創，涵蓋 AI 應用、硬體裝置與教育平台等多元領域。",
+    "title": "TechCrunch 公布 Disrupt 2026 Startup Battlefield 消費、教育與社會影響力類別 21 強名單",
+    "summary": "TechCrunch 揭曉 Disrupt 2026 Startup Battlefield 消費、教育與社會影響力類別的 21 家入選新創名單，展示多元創新應用。",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
     "date": "Sun, 27 Dec 2026 16:00:00 +0000",
     "category": "Ecosystem",
@@ -421,8 +466,8 @@
   },
   {
     "stable_id": "a-d8912aaf7aac5b191c66",
-    "title": "聚焦生命科學創新：TechCrunch Startup Battlefield 揭曉 38 家生技醫療初創亮點",
-    "summary": "TechCrunch 年度 Startup Battlefield 競賽從數千名申請者中，精選出 38 家具指標性的生技、製藥與健康護理初創企業，透過 AI 診斷、數位孿生及非侵入性治療技術，展現醫療產業的技術創新動能。",
+    "title": "TechCrunch Disrupt 2026 揭曉：盤點生醫與健康領域 38 家創新新創",
+    "summary": "TechCrunch 公布 2026 年 Disrupt Startup Battlefield 生物科技與健康領域的 38 家精選新創名單，涵蓋 AI 醫療、癌症治療、穿戴裝置及數位孿生等創新技術。",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
     "date": "Sun, 27 Dec 2026 15:00:00 +0000",
     "category": "Ecosystem",
@@ -706,8 +751,8 @@
   },
   {
     "stable_id": "a-869318800ad652093f95",
-    "title": "2026年歐洲創投風向轉變：晶片、機器人與無人機成最熱門突破性科技領域",
-    "summary": "歐洲新創在2026年融資額大幅成長，投資人不再分散押注，資金高度集中於晶片、機器人及無人機等深科技領域，展現強勁的資本動能。",
+    "title": "晶片、機器人與無人機領軍：歐洲 2026 年突破性科技領域排行揭曉",
+    "summary": "歐洲 2026 年創投逐漸集中於高成長板塊，其中半導體、機器人與無人機等硬科技領域融資表現亮眼，展現強勁的市場動能。",
     "image": "https://images.sifted.eu/cdn-cgi/image/width=1033,quality=75,fit=cover,format=auto/wp-content/uploads/2025/12/04165816/Screenshot-2025-12-04-at-16.58.11.png",
     "date": "Wed, 23 Dec 2026 05:00:15 GMT",
     "category": "Insights",
@@ -721,8 +766,8 @@
   },
   {
     "stable_id": "a-b397e9f88410d6040cdb",
-    "title": "2026年歐洲創投市場盤點：AI藥物研發與大型股權融資刷新紀錄",
-    "summary": "回顧2026年歐洲科技創投市場，AI驅動的企業融資活動頻傳破紀錄金額，其中Isomorphic Labs更寫下歐洲史上最大規模的創投輪次紀錄。",
+    "title": "2026年歐洲創投市場盤點：AI驅動融資創新高，Isomorphic Labs與H, Bioptimus等新創備受矚目",
+    "summary": "Sifted數據顯示2026年歐洲創投迎來AI主導的融資熱潮，其中Isomorphic Labs與H等新創締造了多筆破紀錄的大型股權融資交易。",
     "image": "https://images.sifted.eu/cdn-cgi/image/width=1920,quality=75,fit=cover,format=auto/wp-content/uploads/2026/02/17164046/Public-funds-EU.jpg",
     "date": "Wed, 23 Dec 2026 05:00:01 GMT",
     "category": "Insights",
@@ -781,8 +826,8 @@
   },
   {
     "stable_id": "a-a7bee7c56a53ef2a5941",
-    "title": "歐洲「十角獸」企業版圖擴張：12 家新創估值突破百億美元大關",
-    "summary": "歐洲科技產業展現強勁成長力道，目前已有 12 家私人企業估值超過 100 億美元，躋身「十角獸」行列。數據顯示，這些企業達到此里程碑的速度正顯著加快，顯示歐洲新創生態系的資金動能與業務擴張正處於高速成長期。",
+    "title": "歐洲百億美元獨角獸加速崛起：12家「Decacorns」企業清單總覽",
+    "summary": "隨著歐洲創投生態系發展成熟，估值突破 100 億美元的「Decacorns」新創企業成長速度創下歷史新高，目前共有 12 家私有企業達到此一里程碑。",
     "image": "https://images.sifted.eu/cdn-cgi/image/width=400,quality=75,fit=cover,format=auto/wp-content/uploads/2025/11/04172948/quantum-systems.jpg",
     "date": "Tue, 22 Dec 2026 14:32:25 GMT",
     "category": "Insights",
@@ -1201,8 +1246,8 @@
   },
   {
     "stable_id": "a-8fb43275837daf18d9ac",
-    "title": "TechCrunch 公布 2027 年活動行事歷：聚焦四大巡迴站與壓軸創新大賽",
-    "summary": "TechCrunch 正式公布 2027 年活動日程，串聯美多個城市的創辦人、投資人與創新者，並以舊金山年度旗艦盛會 Disrupt 作為壓軸。",
+    "title": "TechCrunch 公布 2027 年活動日曆：造訪 Google 月球工廠、聚焦四大巡迴站與壓軸 Disrupt",
+    "summary": "TechCrunch 正式公布 2027 年活動藍圖，涵蓋 Google X 總會、多個城市的 Road to Disrupt 巡迴及壓軸的舊金山旗艦盛會。",
     "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800",
     "date": "Fri, 18 Dec 2026 19:29:10 +0000",
     "category": "Ecosystem",
